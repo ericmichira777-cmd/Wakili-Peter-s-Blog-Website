@@ -1,21 +1,8 @@
-#title: Chuka Legal Magazine
-#description: A blog sharing ideas on law, knowledge and stories that make law more than statutes.
-#url: ""
-#baseurl: ""
-
-#markdown: kramdown
-#permalink: /:categories/:year/:month/:day/:title/
-
-#collections:
-#  posts:
-#    output: true
-    
-
 title: Chuka Legal Magazine
 description: Legal insights, analysis, news and perspectives.
 
-url: "https://ericmichira777-cmd.github.io"
-baseurl: "/Wakili-Peter-s-Blog-Website"
+url: "https://chukalegal.co.ke"
+baseurl: ""
 
 markdown: kramdown
 permalink: /:categories/:year/:month/:day/:title/
