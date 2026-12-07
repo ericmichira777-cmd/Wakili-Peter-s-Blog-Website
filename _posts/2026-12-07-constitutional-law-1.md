@@ -2,7 +2,7 @@
 title: CONSTITUTIONAL LAW 1
 date: 2026-12-07T08:41:00.000+03:00
 read_time: 400
-image: W
+image: /uploads/1000085562.jpg
 author: WAKILI KEBASO
 category: LEARNING NOTES
 ---
