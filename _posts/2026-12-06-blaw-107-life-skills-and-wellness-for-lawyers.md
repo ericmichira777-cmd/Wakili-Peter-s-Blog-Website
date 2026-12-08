@@ -2,7 +2,7 @@
 title: BLAW 107 - LIFE SKILLS AND WELLNESS FOR LAWYERS
 date: 2026-12-06T23:17:00.000+03:00
 read_time: 400
-image: u
+image: /uploads/1000085562.jpg
 author: wakili kebaso
 category: "LECTURE_NOTES_LIFE_SKILLS_AND_WELLNESS_FOR_LAWYERS "
 ---
