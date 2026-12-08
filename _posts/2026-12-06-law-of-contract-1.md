@@ -4,7 +4,7 @@ date: 2026-12-06T23:07:00.000+03:00
 read_time: 400
 image: g
 author: Wakili Kebaso
-category: Learning Notes
+category: Learning_Notes
 ---
 **THE LAW OF CONTRAC**T
 
