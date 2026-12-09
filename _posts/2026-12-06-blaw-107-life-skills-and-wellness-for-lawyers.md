@@ -4,7 +4,7 @@ date: 2026-12-06T23:17:00.000+03:00
 read_time: 400
 image: /uploads/1000085562.jpg
 author: wakili kebaso
-category: "LECTURE_NOTES_LIFE_SKILLS_AND_WELLNESS_FOR_LAWYERS "
+category: Lecture_Notes
 ---
 **Wellness is not a "soft" topic — it is directly linked to professional competence and ethics.** An exhausted, impaired, or emotionally dysregulated advocate cannot properly serve a client, honour the Advocates' Oath, or uphold the standards set under the Advocates Act (Cap 16) and the LSK's professional conduct instruments.
 
