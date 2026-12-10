@@ -4,7 +4,7 @@ date: 2026-12-06T15:16:00.000+03:00
 read_time: 300
 image: /uploads/1000081145.jpg
 author: Wakili Kebaso
-category: Notes
+category: Blaw_111
 ---
 \     ** Session 1**
 
