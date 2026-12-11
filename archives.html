@@ -4,16 +4,38 @@ title: Archives
 permalink: /archives/
 ---
 
+<style>
+.chip {
+  flex-shrink: 0; font-size: 14px;
+  border: 1px solid #e6e6e6; border-radius: 999px;
+  padding: 8px 16px; background: #fff;
+  transition: background .15s ease, border-color .15s ease;
+}
+.chip:hover { border-color: #242424; background: #f7f4ed); }
+.chip.active { background: #f7f4ed; border-color: #242424; }
+</style>
+
 <main style="max-width:850px; margin:40px auto; padding:0 20px;">
 
     <h1 style="font-family:Georgia,serif; font-size:36px;">
-        Article Archives
+        Chuka Legal Article Archives
     </h1>
 
     <p style="color:#777; margin:12px 0 30px;">
         Explore legal insights, analysis, news and perspectives
         published by Chuka Legal Magazine.
     </p>
+
+ <hr />
+    <div class="archive-filters" style="display:flex; gap:5%; flex-wrap:wrap; margin:25px 0;">
+
+    <button class="chip" onclick="filterPosts('all')">All</button>
+    <button class="chip" onclick="filterPosts('notes')">Notes</button>
+    <button class="chip" onclick="filterPosts('blogs')">Blogs</button>
+    <button class="chip" onclick="filterPosts('news')">News</button>
+
+</div>
+<hr />
 
     {% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
 
@@ -25,7 +47,11 @@ permalink: /archives/
 
         {% for post in year.items %}
 
-            <div style="padding:16px 0; border-bottom:1px solid #e6e6e6;">
+           <!-- <div style="padding:16px 0; border-bottom:1px solid #e6e6e6;">-->
+<div class="archive-post"
+     data-category="{{ post.category | downcase | default: 'uncategorized' }}"
+     style="padding:16px 0; border-bottom:1px solid #e6e6e6;">
+
 
                 <h3 style="font-family:Georgia,serif; margin-bottom:6px;">
                     <a href="{{ post.url | relative_url }}"
@@ -55,3 +81,22 @@ permalink: /archives/
     </p>
 
 </main>
+<script>
+function filterPosts(category) {
+
+    const posts = document.querySelectorAll('.archive-post');
+
+    posts.forEach(post => {
+
+        const postCategory = post.dataset.category;
+
+        if (category === 'all' || postCategory === category) {
+            post.style.display = 'block';
+        } else {
+            post.style.display = 'none';
+        }
+
+    });
+
+}
+</script>
