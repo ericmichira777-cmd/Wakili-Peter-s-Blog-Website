@@ -2,7 +2,7 @@
 title: SOCIAL FOUNDATIONS OF LAW
 date: 2026-12-10T22:53:00.000+03:00
 read_time: 500
-image: /uploads/1000081145.jpg
+image: /uploads/social-foundations-of-law-still-life.png
 author: wakili_kebaso
 category: Notes
 ---
