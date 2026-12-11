@@ -4,7 +4,7 @@ date: 2026-12-10T22:53:00.000+03:00
 read_time: 500
 image: /uploads/1000081145.jpg
 author: wakili_kebaso
-category: Blaw_114
+category: Notes
 ---
 **SOCIAL FOUNDATIONS OF LAW NOTES**  
 
