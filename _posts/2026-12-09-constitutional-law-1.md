@@ -4,7 +4,7 @@ date: 2026-12-09T08:19:00.000+03:00
 read_time: 501
 image: /uploads/1000086687.jpg
 author: wakili_kebaso
-category: BLAW_114
+category: Notes
 ---
 **CONSTITUTIONAL LAW I POINTS**  
 
