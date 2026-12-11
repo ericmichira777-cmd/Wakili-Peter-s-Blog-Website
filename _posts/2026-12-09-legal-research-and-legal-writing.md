@@ -4,7 +4,7 @@ date: 2026-12-09T23:18:00.000+03:00
 read_time: 501
 image: /uploads/1000085562.jpg
 author: wakili_kebaso
-category: BLAW_115
+category: Notes
 ---
 **CLASS NOTES: ADDITIONAL NOTES** 
 
