@@ -13,4 +13,4 @@ defaults:
       type: posts
     values:
       layout: post
-include:["archives.html"]
+include: ["archives.html"]
