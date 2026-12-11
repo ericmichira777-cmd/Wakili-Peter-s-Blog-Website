@@ -2,7 +2,7 @@
 title: "BLAW 113: LAW OF CONTRACT 1"
 date: 2026-12-06T23:07:00.000+03:00
 read_time: 400
-image: /uploads/1000081145.jpg
+image: /uploads/professional-contract-signing.png
 author: Wakili Kebaso
 category: Notes
 ---
