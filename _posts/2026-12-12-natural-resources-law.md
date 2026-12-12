@@ -2,7 +2,7 @@
 title: NATURAL RESOURCES LAW
 date: 2026-12-12T07:15:00.000+03:00
 read_time: 500
-image: h
+image: /uploads/natural-resources-law-poster.png
 author: Emelda
 category: Notes
 ---
