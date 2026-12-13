@@ -2,7 +2,7 @@
 title: ADMINISTRATIVE LAW
 date: 2026-12-12T12:04:00.000+03:00
 read_time: 500
-image: g
+image: /uploads/administrative-law-on-the-desk.png
 author: wakili_kebaso
 category: Notes
 ---
