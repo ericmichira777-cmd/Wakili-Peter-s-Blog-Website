@@ -24,4 +24,5 @@ collections:
       - { label: "Featured Image", name: "image", widget: "image" }
       - { label: "Author", name: "author", widget: "string" }
       - { label: "Category", name: "category", widget: "string" }
+      - { label: "PDF Attachment(optional)", name: "pdf", widget: "file", required: false}
       - { label: "Article Content", name: "body", widget: "markdown" }
