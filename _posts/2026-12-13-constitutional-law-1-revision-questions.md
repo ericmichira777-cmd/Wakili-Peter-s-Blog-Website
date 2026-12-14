@@ -61,3 +61,43 @@ Samara is a young woman and is well known in ‘Gen Z’ social media groups as 
 **(a) (20 MARKS)** The structure and the respective roles of Senate, National Assembly and County Assembly. **(**
 
 **b) (20 MARKS)** Her rival – Milka, a student of law, is arguing in those social media spaces, that what is needed is the practice of constitutionalism and not a generational war with their seniors. She has been labelled ‘a sellout’ as a result. As a student of Constitutional Law yourself, and a member of Samara’s team, explain to her the mentioned principle so that she can prepare an informed reply.
+
+**QUESTION EIGHT**
+
+**1.** What do you understand by the concept of the Rule of Law and in what way is it safeguarded in the Constitution of Kenya? Are there any limitations to Dicey’s conception of the Rule of Law in modern times? If so, what are they? 
+
+**2.** Describe the Doctrine of Separation of Powers and critically examine the extent to which it applies in Kenya. Does this Doctrine have any significance in contemporary society? 
+
+**3.** It has been argued that the Doctrine of Constitutional Supremacy has not been protected by Kenyan Courts and most of these courts have ignored or given little emphasis to this concept enshrined in the Kenyan Constitution. Discuss this submission and provide case-law and specific provisions in the Kenyan Constitution, to support your answer. 
+
+**4.** “There is no such thing as an independent judiciary anywhere. The judiciary has always been created by the politics of the economic base and not vice versa.” – Dani Nabudere. Discuss this statement. Is the Kenyan Judiciary independent? 
+
+**5.** In what ways is citizenship acquired in Kenya? Are there instances where a person may be deprived of citizenship in Kenya, once this has been granted?
+
+**QUESTION NINE**
+
+**a.** Discuss the powers and functions of the President and the Prime Minister as well as their relationship with the Legislature in Kenya, including reforms which have been proposed or implemented under the Constitution of Kenya 2010. (30 marks) 
+
+**b.** Discuss the meaning and significance of fusion of powers, separation of powers, checks and balances with regard to the Judiciary and or Judicial Service Commission (JSC) in Kenya. (30 marks) 
+
+**c.** Discuss proposals regarding the number and delimitation of constituencies and/or the composition and structure of the Legislature under the Building Bridges Initiative’s (BBI’s) Constitution of Kenya (Amendment) Bill 2020. (20 marks) 
+
+**d.** Discuss the challenges and prospects of power sharing, coalition building and/or alliance formation in Kenya. (20 marks) 
+
+**e.**Discuss some of the challenges and reforms that are necessary or that have been proposed or implemented under the Constitution of Kenya 2010 under any two (2) of the following in Kenya: 
+
+(A) Sovereignty of the people (10 marks) 
+
+(B) Ethnic antagonism and competition (10 marks)
+
+ (C) Supremacy of the Constitution (10 marks) 
+
+(D) Divisive elections and Presidential succession (10 marks) 
+
+(E) Constitutional Commissions and Independent Offices (10 marks) 
+
+**f.** Discuss the reform proposals regarding devolution under the post-2010 constitutional dispensation. (20 marks) 
+
+**QUESTION TEN**
+
+Two Members of parliament are on Citizen TV debating on whether the Constitution of Kenya 2010 should be reviewed. Mr Kaluma supports a review and champions for reintroduction of the position of the prime minister. He argues the Kenyan state being multi-cultural nation, it needs the position as a way of strengthening democracy and embedding ethnic inclusivity. Mr Kipchumba opposes this view arguing the new constitution, being the grundnorm, was intended to move Kenya away from an imperial presidency and this has been achieved. Your mum is watching the debate and seeks your views on various issues being canvassed by the two legislators. Proceed to advise her by: **(a)** Defining and explaining the meaning of the terms **democracy; state; nation; constitution** and **grundnorm**. (10 marks)
