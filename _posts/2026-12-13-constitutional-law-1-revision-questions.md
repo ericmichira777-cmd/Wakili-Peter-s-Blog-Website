@@ -47,3 +47,17 @@ b) Does the Constitution of Kenya use ‘constitutionalism’ to restrain democr
 **QUESTION FIVE** 
 
 Discuss the constitutional history of Kenya, and in each phase, explain the persons and entities who were involved, and the role each played. **(20 Marks)**
+
+**QUESTION SIX**
+
+Discuss the constitutional history of Kenya, and in each phase, explain the persons and entities who were involved, and the role each played. 
+
+**QUESTION SEVEN**
+
+Samara is a young woman and is well known in ‘Gen Z’ social media groups as ‘Fire mama’. She is currently championing the ‘niko kadi’ movement that is mobilizing students in universities to register as voters. Under the slogan ‘Vijana Power’, she intends to have the youth vie for every political seat in Kenya. She wants to ‘bring change’. She has been advised that the seat of the Member of County Assembly (MCA) is very powerful because lots of monies have been devolved to the grassroots. Others have advised her that the seat of Member of Parliament is better because they (MPs) have control of National Government Constituencies Development Funds (NG-CDF) and make many laws. Others have advised her that being a senator is better because she will not have lots of work to do – this can assist her to handle other private tasks. Still others are encouraging her to contest the seat of Woman Representative as she is a woman herself. She is confused and hence she comes to your office for advice.
+
+ **Please advise her on:** 
+
+**(a) (20 MARKS)** The structure and the respective roles of Senate, National Assembly and County Assembly. **(**
+
+**b) (20 MARKS)** Her rival – Milka, a student of law, is arguing in those social media spaces, that what is needed is the practice of constitutionalism and not a generational war with their seniors. She has been labelled ‘a sellout’ as a result. As a student of Constitutional Law yourself, and a member of Samara’s team, explain to her the mentioned principle so that she can prepare an informed reply.
