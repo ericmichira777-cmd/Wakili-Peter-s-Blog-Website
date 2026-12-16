@@ -1,7 +1,7 @@
 ---
 title: THE LAW OF BUSINESS ASSOCIATION
 date: 2026-12-15T08:07:00.000+03:00
-read_time: 7005
+read_time: 700
 image: /uploads/business-associations-law-desk-scene.png
 author: Downloaded by wafula mungale
 category: Notes
