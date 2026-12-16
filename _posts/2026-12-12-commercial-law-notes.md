@@ -1,7 +1,7 @@
 ---
 title: COMMERCIAL LAW NOTES
 date: 2026-12-12T06:04:00.000+03:00
-read_time: 499
+read_time: 500
 image: /uploads/commercial-law_-contracts-and-justice.png
 author: wakili_kebaso
 category: Notes
