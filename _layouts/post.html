@@ -45,8 +45,13 @@ layout: default
 
 </article>
 <footer style="text-align:center; padding:30px 15px; margin-top:40px; border-top:1px solid #e6e6e6; font-size:14px;">
-    <p>© 2026 Chuka Legal Magazine</p>
+    <p>© <span id="year"> </span> Chuka Legal Journal</p>
     <a href="{{ '/' | relative_url }}" style="color:#b98a2f; text-decoration:none;">
-        Back to Homepage
+       < Back to Homepage
     </a>
 </footer>
+<script type="text/javascript" charset="utf-8">
+const yearEl = document.querySelector("#year");
+if (yearEl) yearEl.textContent = new Date().getFullYear()
+    
+</script>
