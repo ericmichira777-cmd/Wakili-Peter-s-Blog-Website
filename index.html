@@ -6,8 +6,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Law Student — Stories and notes on law</title>
-<meta name="description" content="The Law Student — a blog on legal stories, case notes, and ideas for anyone studying law.">
+<title>Chuka Legal Journal</title>
+<meta name="description" content="Chuka Legal Journal — a blog on legal stories, case notes, and ideas for anyone studying law.">
 <style>
 
 :root {
@@ -315,7 +315,7 @@ input, textarea, select {
   <div class="wrap">
     <a class="brand" href="#">
       <span class="brand-mark"><img src="{{'/assets/clmlogo.png' | relative_url }}" alt="Chuka Legal"></span>
-      Chuka Legal Magazine
+      Chuka Legal Journal
     </a>
     <div class="ham">
       <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
@@ -329,26 +329,28 @@ input, textarea, select {
       <a class="nav-link" href="#about">About </a>
       <a class="nav-link" href="#contact">Contact Us</a>
        <a class="nav-link" href="{{ '/archives/' | relative_url }}">Archives</a>
+<a class="nav-link" href="{{ '/profiles/' | relative_url }}">Our Team</a>
       </nav>
   </header>
     <nav class="nav-menu">
       <a class="nav-link" href="#about">About </a>
       <a class="nav-link" href="#contact">Contact Us</a>
       <a class="nav-link" href="{{ '/archives/' | relative_url }}">Archives</a>
+<a class="nav-link" href="{{ '/profiles/' | relative_url }}">Our Team</a>
     </nav>
     
 <section class="hero">
   <div class="wrap">
     <div>
       <h1>Law is learned in <em>stories,</em> not just statutes.</h1>
-      <p class="sub">Welcome to The Chuka Legal Magazine. Case notes, exam strategy, and plain-English explainers — written by students of the law, for students of the law.</p>
+      <p class="sub">Welcome to The Chuka Legal Journal. Case notes, exam strategy, and plain-English explainers — written by students of the law, for students of the law.</p>
       <div class="cta-row">
         <a href="#wrap"class="btn primary">Start reading</a>
         <!--<a class="more" href="#">Already studying law? Sign in</a>-->
       </div>
     </div>
     <div class="hero-art" aria-hidden="true"><!--<img src="assets/clm.jpg" alt="">-->
-    <img src="{{ '/assets/clm.jpg' | relative_url }}" alt="Chuka Legal Magazine">
+    <img src="{{ '/assets/clm.jpg' | relative_url }}" alt="Chuka Legal Journal">
   </div>
 </section>
 
@@ -420,7 +422,7 @@ input, textarea, select {
 {% endif %}
 
 <div class="post-list">
-    {% for post in site.posts offset:1 %}
+    {% for post in site.posts offset:1 limit:8 %}
     <article class="post">
         <div>
             <div class="post-meta">
@@ -454,6 +456,8 @@ input, textarea, select {
     </article>
     {% endfor %}
 </div>
+   <a href="{{ '/archives/' | relative_url }}" class="btn primary">Read more blogs</a>
+
 
 
       </div>
@@ -463,7 +467,7 @@ input, textarea, select {
       <div class="topics-cloud">
         <h3 id="about" class="section-title">About Chuka Legal</h3>
         <span class="under"></span>
-     <p>Chuka Legal Magazine is an independent legal publication dedicated to providing insightful legal analysis, updates and notes on matters law and justice.<br>Our goal is to make legal information accessible, informative and relevant to everyone, while promoting legal awareness and critical thinking.<br> We discuss emerging issues and provide perspectives that contribute to a better understanding of the law for the benefit and success of the students of law.<br><span style="color:var(--gold);"> Chuka legal by Chuka students of Law ,For Chuka students of Law.</span>
+     <p>Chuka Legal Journal is an independent legal publication dedicated to providing insightful legal analysis, updates and notes on matters law and justice.<br>Our goal is to make legal information accessible, informative and relevant to everyone, while promoting legal awareness and critical thinking.<br> We discuss emerging issues and provide perspectives that contribute to a better understanding of the law for the benefit and success of the students of law.<br><span style="color:var(--gold);"> Chuka legal by Chuka students of Law ,For Chuka students of Law.</span>
      </p>
 
       </div>
@@ -479,8 +483,8 @@ input, textarea, select {
 
       <form  action="https://formspree.io/f/mqpqypka" method="POST" id="contact-form">
         
-        <input required type="text" name="name" placeholder="e.g Paul Kagia" />
-        <input required type="text" name="email" placeholder="e.g yourname22@gmail.com">
+        <input required type="text" name="name" placeholder="Your Name: e.g Paul Kagia" />
+        <input required type="text" name="email" placeholder="Your Email: e.g yourname22@gmail.com">
         <input type="tel" name="phone" placeholder="Phone number: +254 7********" />
         
         
@@ -514,13 +518,19 @@ input, textarea, select {
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="brand" href="#"><span class="brand-mark"><img src="{{'/assets/clmlogo.png' | relative_url }}" alt="Chukalegal"></span> Chuka Legal Magazine</div>
-    <nav>
+    <!--<div class="brand" href="#"><span class="brand-mark"><img src="{{'/assets/clmlogo.png' | relative_url }}" alt="Chukalegal"></span> Chuka Legal Magazine</div>-->
+    <nav style="display: flex;flex-direction: column; align-content: left;">
       <a href="#about">About</a>
       <a href="#contact">Contact Us</a>
       <a href="{{ '/archives/' | relative_url }}">Archives</a>
+      <a class="nav-link" href="{{ '/profiles/' | relative_url }}">Our Team</a>
       
     </nav>
+<div style="text-align: center;" class="container">
+    
+   © <span id="year"> </span> <strong>Chuka Legal Journal. </strong><span> All rights reserved.</span>
+  </div>
+
   </div>
 </footer>
 <script>
@@ -540,6 +550,8 @@ input, textarea, select {
     });
   });
 }
+const yearEl = document.querySelector("#year");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 </script>
 </body>
 </html>
