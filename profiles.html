@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chuka Legal Journal:The Team</title>
+<style>
+:root{
+  --gold:#e8b030;
+  --green:#1a8a1a; 
+  --ink:#232323; 
+  --muted:#6b6b6b;
+  --bg:#ffffff; 
+  --card:#faf6ea; 
+  --line:#e4dcc4;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#171717;--card:#222;--ink:#f3f3f3;--muted:#b5b5b5;--line:#3a3a3a;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#171717;--card:#222;--ink:#f3f3f3;--muted:#b5b5b5;--line:#3a3a3a;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5;min-height:100vh;display:flex;flex-direction:column}
+
+header,footer{background:var(--card);coor:#fff;padding:14px 15px;display:flex;align-items:center;gap:12px}
+header{border-bottom:2px solid var(--gold);position: sticky;top:0;z-index: 10;}
+footer{border-top:2px solid var(--gold);background:var(--muted);justify-content: space-between; margin-top:auto}
+:root[data-theme="dark"] header,:root[data-theme="dark"] footer{background:#000}
+.logo{width:44px;height:44px;border-radius:50%;object-fit:cover;background:var(--gold)}
+.brand{font-size:1.4rem;font-weight:700}
+.brand span{color:var(--gold)}
+main{max-width:860px;width:100%;margin:0 auto;padding:32px 20px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.15;margin:0 0 6px}
+h1 em{color:var(--gold)}
+.lead{color:var(--muted);margin:0 0 28px}
+.row{display:grid;gap:20px;margin-bottom:20px}
+.row.one{grid-template-columns:minmax(0,1fr);max-width:400px;margin-inline:auto}
+.row.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--green);border-radius:10px;padding:22px 16px;text-align:center}
+.pic{width:110px;height:110px;border-radius:50%;object-fit:cover;border:1px solid var(--gold);margin:0 auto 12px;display:block;background:var(--line)}
+.card h2{font-size:1.1rem;margin:0}
+.role{color:var(--green);font-size:.85rem;font-weight:700;margin:2px 0 8px}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+/*footer a{color:#fff;background:var(--green);padding:8px 18px;border-radius:6px;text-decoration:none;font-weight:700}
+footer a:hover{background:var(--gold);color:#232323}*/
+footer small{color:#bbb}
+@media (max-width:480px){.row.two{gap:12px}.pic{width:80px;height:80px}.card{padding:16px 10px}.card p{font-size:.82rem}}
+</style>
+</head>
+<body>
+<header>
+  
+  <img class="logo" id="logo" alt="Logo" src="{{'/assets/clmlogo.png' | relative_url }}">
+  <div class="brand">Our <span>Team</span></div>
+</header>
+
+<main>
+  <h1>Meet the <em>people</em> behind the law at Chuka Legal.</h1>
+  <p class="lead">A short look at the profiles in our school and behind Chuka Legal Journal.</p>
+  
+<div style="border: 2px solid var(--line);border-radius: 10px;padding: 9px;">
+<blockquote style="font-family: 'Times New Roman';">"Chuka Legal was established with a commitment to advancing legal education by providing clear, structured, and accessible study resources for students. The platform seeks to support academic excellence and promote a deeper understanding of the law. Through this initiative, the focus remains on <strong>service, accuracy,</strong> and empowering the next generation of <strong>legal professionals.</strong>"
+</blockquote>
+
+ <div style="text-align: right;font-family: cursive;">
+   <span >By Wakili Kebaso <br> <small class="role">Founder</small></span>
+ </div>
+ </div>
+ <hr />
+  <section class="row one">
+    <article class="card">
+    
+      <img class="pic" alt="Prof Wycliffe" src="{{ '/assets/prof.jpg' | relative_url }}">
+      <h2>Prof. Wycliffe Nyachoti Otiso</h2><div class="role">Dean School of Law</div>
+      <p>Works as an Associate Professor and Dean of the School of Law at Chuka University. He is an Advocate of the High Court of Kenya and a Certified Professional Mediator.</p>
+    </article>
+  </section>
+
+  
+  <section class="row two">
+    <article class="card">
+      <img class="pic" alt="Dr. Allan" src="{{ '/assets/prof2.jpg' | relative_url }}">
+      <h2>Dr. Allan Oduor Owuor</h2><div class="role">Chairman Department of Law</div>
+      <p>Works as a lecturer and the Chairman of the Department of Law within the School of Law at Chuka University.</p>
+    </article>
+    
+    <article class="card">
+      <img class="pic" alt="Mr. Samuel" src="{{ '/assets/prof3.jpg' | relative_url }}">
+      <h2>Mr. Samuel Mwai</h2><div class="role">Representative-Directorate of Research</div>
+      <p>He is the Representative of the school of law on the board of the Directorate of Research, Publication  and Extension.</p>
+    </article>
+    </section>
+    
+    
+    <section class="row two">
+    <article class="card">
+      <img class="pic" alt="Wakili Kebaso" src="{{ '/assets/baso.jpg' | relative_url }}">
+      <h2>Peter Kebaso</h2><div class="role">Founder Chuka Legal</div>
+      <p>Wakili Peter Kebaso is a law student at Chuka University and the Founder of Chuka Legal Journal. He is passionate about advancing legal education and supporting academic excellence.</p>
+    </article>
+    
+    <article class="card">
+      <img class="pic" alt="Tech Lead Eric" src="{{ '/assets/eric.jpg' | relative_url }}">
+      <h2>Eric Michira</h2><div class="role">Co-Founder/Tech Lead</div>
+      <p>Eric Michira is the founder of Cypheric and co-founder Chuka Legal Journal. He is the Technical Lead Chuka Legal Journal. Driven by a passion for technology, innovation, and knowledge sharing, he has been key in building the journal's digital platform.</p>
+    </article>
+  </section>
+  <div style="border: 2px solid var(--line);border-radius: 10px;padding: 9px;">
+<blockquote style="font-family: Cambria 'Times New Roman',Georgia;">"Being part of Chuka Legal Journal as a Co-Founder and Tech Lead is more than just a role to me,it is an opportunity to make easier the pursuit of legal knowledge. I am committed to continuously improving our digital presence and helping shape a journal that leaves a lasting mark in the legal community while maintaining its <strong>unmissable SIMPLICITY</strong>."
+</blockquote>
+<div style="text-align: right;font-family: cursive;">
+   <span >By Eric Michira <br> <small class="role">Co-Founder</small></span>
+ </div>
+</div>
+</main>
+
+<footer>
+  <small>© <span id="year"> </span> Chuka Legal Journal. </small>
+  <!--<a href="{{ '/' | relative_url }}">Back</a>-->
+  <p style="margin-top:35px;">
+        <a href="{{ '/' | relative_url }}"
+           style="color:#b98a2f; text-decoration:none;">
+            < Back to Homepage
+        </a>
+    </p>
+</footer>
+<script>
+  const yearEl = document.querySelector("#year");
+if (yearEl) yearEl.textContent = new Date().getFullYear()
+</script>
+</body>
+</html>
