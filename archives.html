@@ -22,8 +22,8 @@ permalink: /archives/
     </h1>
 
     <p style="color:#777; margin:12px 0 30px;">
-        Explore legal insights, analysis, news and perspectives
-        published by Chuka Legal Magazine.
+        Explore all legal insights, analysis, news and perspectives
+        published by Chuka Legal Journal.
     </p>
 
  <hr />
@@ -76,11 +76,22 @@ permalink: /archives/
     <p style="margin-top:35px;">
         <a href="{{ '/' | relative_url }}"
            style="color:#b98a2f; text-decoration:none;">
-            ← Back to Homepage
+            < Back to Homepage
         </a>
     </p>
 
 </main>
+ <hr>
+<footer>
+    <p>© <span id="year"> </span> Chuka Legal Journal.All rights reserved.</p>
+    <p style="margin-top:35px;">
+        <a href="{{ '/' | relative_url }}"
+           style="color:#b98a2f; text-decoration:none;">
+            < Back to Homepage
+        </a>
+    </p>
+
+</footer>
 <script>
 function filterPosts(category) {
 
@@ -99,4 +110,6 @@ function filterPosts(category) {
     });
 
 }
+const yearEl = document.querySelector("#year");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 </script>
