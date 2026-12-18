@@ -2,7 +2,7 @@
 title: FAMILY LAW
 date: 2026-12-18T06:51:00.000+03:00
 read_time: 213
-image: d
+image: /uploads/chuka_legal_journal_family_law.jpg
 author: "wakili "
 category: Notes
 ---
