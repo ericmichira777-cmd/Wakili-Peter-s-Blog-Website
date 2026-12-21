@@ -2,7 +2,7 @@
 title: ALTERNATIVE DISPUTE RESOLUTION 312
 date: 2026-12-21T03:23:00.000+03:00
 read_time: 53
-image: H
+image: /uploads/chuka-legal-journal_-adr-solutions.png
 author: "JOSEPH "
 category: Notes
 ---
