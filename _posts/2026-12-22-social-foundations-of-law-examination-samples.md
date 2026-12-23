@@ -9,49 +9,33 @@ category: Notes
 *The Case of the Speluncean Explorers* (Lon L. Fuller, 1949) Jurisprudence, Legal Theory & Legal Process The following are the principal examination-style questions most likely to appear in Kenyan university law examinations. 
 
 1. Outline the material facts of *The Case of the Speluncean Explorers*. 
-
 2. State the exact wording of the Newgarth murder statute and the sentence it prescribed. 
-
 3. List the five judges of the Supreme Court of Newgarth and briefly indicate the decision each reached (affirm, reverse, or withdraw). 
-
 4. Explain the procedural effect of Justice Tatting’s withdrawal on the final outcome of the appeal. 
-
 5. Identify the two real historical cases that inspired Fuller’s hypothetical and state one key difference between each and the Speluncean facts. 
 
 **SECTION B** 
 
 6. Critically analyse the judgment of Chief Justice Truepenny. What legal philosophy does it represent, and is his call for executive clemency a satisfactory judicial response? 
-
 7. Justice Foster offers two independent grounds for reversing the convictions. Explain each ground and evaluate its persuasiveness. 
-
 8. Compare and contrast the reasoning of Justice Keen and Justice Handy. Which approach better upholds the separation of powers? Give reasons. 
-
 9. Why does Justice Tatting withdraw from the case? What does his withdrawal reveal about the limits of legal reasoning when competing philosophies collide? 
-
 10. “Handy J’s opinion is pure legal realism and has no place in a system committed to the rule of law.” Discuss. 
 
 **SECTION C**
 
 11. To what extent does *The Case of the Speluncean Explorers* illustrate the tension between legal positivism and natural law theory? Support your answer with reference to at least three of the judicial opinions. 
-
 12. Assess the strength of the argument that once the explorers were sealed inside the cave they returned to a “state of nature” and the positive law of Newgarth ceased to apply. 
-
 13. Critically evaluate the defence of necessity in light of the Speluncean Explorers. Should necessity ever operate as a complete defence to intentional killing? 
-
 14. “Fuller’s hypothetical remains the single best teaching tool for introducing the main schools of legal philosophy.” Critically discuss this claim. 
-
 15. “The deadlock in the Supreme Court of Newgarth demonstrates that legal reasoning is ultimately indeterminate.” Critically evaluate this statement.
 
  **SECTION D** 
 
 16. Would a Kenyan court applying the Constitution of Kenya 2010 (particularly Articles 10, 26, 50 and 159) and the Penal Code be likely to uphold or quash convictions on facts identical to those in the Speluncean Explorers? Give a fully reasoned answer. 
-
 17. Discuss the relevance of the Speluncean Explorers case to contemporary Kenyan debates on judicial activism versus judicial restraint under the 2010 Constitution. 
-
 18. Assume the Speluncean facts occur in present-day Kenya. The four survivors are charged with murder. Draft the principal arguments available to the defence and the prosecution’s likely replies. Conclude with the decision you would expect from a Kenyan appellate court. 
-
 19. Critically assess whether a mandatory death sentence, of the kind contained in the Newgarth statute, would survive constitutional scrutiny in Kenya in light of Article 26 and current death-penalty jurisprudence. 
-
 20. Write a short reasoned judgment as if you were a sixth judge of the Supreme Court of Newgarth. State clearly whether you would affirm or reverse the convictions and ground your decision in a coherent legal philosophy. 
 
  **QUESTION 1** 
@@ -155,6 +139,68 @@ Notably, Kenya is undergoing a period of legislative and institutional reform wi
 **Q4.** Law is imbued with myth. Discuss this statement and explain the role played by myth in the Kenyan legal system if at all. \[20 marks] 
 
 **Q5.** Distinguish between Government and Governance, following which explain the relevance of Governance as a model for managing affairs in the State of Kenya. \[20 marks] 
+
+**QUESTION 1** 
+
+(a) You have been employed as an intern in one of the leading socio-legal policy institution. As part of your initial assignment, you are supposed to advice on how the law can be used as a tool of social change. Please discuss how the law is a tool of social change using social engineering theory of Roscoe Pound and highlight advantages and disadvantages of the law as a tool of social change. (20 marks) 
+
+(b) The social foundation of law is a relevant unit for the future of a lawyer. Define the concept of social foundation of law and discuss four ways (importance) that this course will assist you as a lawyer. (10 marks) 
+
+**QUESTION 2** 
+
+The legal system reflects and reinforces a male perspective. Patriarchy runs deep in our society and it is for this reason that the feminists have insurmountable challenge of dismantling patriarchy. This is compounded by emergence of different types of feminists. Discuss the feminism legal theory identifying the content, types of feminism and achievements of this movement.(20 marks) 
+
+**QUESTION 3** 
+
+Write short notes on the following 
+
+(i) The pure theory and grund norm (5 marks)
+
+(ii) Modern natural law school thoughts (10 marks) 
+
+(iii) John Austin’s command theory (5 marks) 
+
+**QUESTION 4** 
+
+(a) The Hart- Fuller Debate is one of the monumental legal debates. The questions in that debate have lingered in the minds of many legal scholars covering contemporary issues in jurisprudence. Despite the revisiting of this debate in modern day the arguments in the original debates remain crucial. Critically analyze the Hart Fuller Debate and its relevant in the contemporary understanding of the law. (13 marks) 
+
+(b) Utilitarianism continues to influence decision makers such as legislators, judges or policy makers in different ways. Using contemporary examples explain the theory of utilitarianism and its relevance today. (7 marks) 
+
+**QUESTION 5** 
+
+‘When we study law we are not studying a mystery but a well-known profession. We are studying what we shall want in order to appear before judges, or to advise people in such a way as keep them out of court. The reason why it is a profession, why people will pay lawyers to argue for them or to advise them, is that in societies like ours the command of the public force is in trusted to the judges in certain cases and the whole power of the state will be put forth, if necessary, to carry out their judgments and decrees. People want to know under what circumstances and how far they will run the risk of coming against what is so much stronger than themselves and hence it becomes a business to find out when this danger is to be feared. The object of our study, then, is prediction, the prediction of the incidence of the public force through the instrumentality of the courts’ **The Path of the Law by Oliver Wendell Holmes, Jr. 10 Harvard Law Review 457 (1897)** 
+
+Critically evaluate the above statement and discuss prediction theory of Oliver Wendell Holmes. (20 marks) 
+
+**Questions 1** 
+
+**(a)** Explain in detail what you understand by the term social stratification and its effects in society (10 marks)
+
+**(b)** Explain how society and the role of law are viewed in the different social conceptions (10marks) 
+
+**(c)** Law is seen as a social phenomenon and over the years scholars have struggled with the social of the origins of the law. Many have been propounded in an attempt to explain this. Explain the two broad categories in which these theories have been classified. (10 marks) 
+
+**Question 2** 
+
+The legal system reflects and reinforces a male perspective and patriarchy runs deep in our society and it is for this reason that the feminists have insurmountable challenge of dismantling patriarchy. This is compounded by emergence of different types of feminists. Discuss the feminism legal theory identifying the content, types of feminism and achievements of this movement. (20 marks) 
+
+**Question 3** 
+
+The Hart-Fuller debate is an exchange between H.L.A Hart and Lon Fuller on morality and law. Law and morality are two different words with different meanings, yet they influence each other and are often seen as overlapping. 
+
+Discuss the Hart-Fuller debate and its impact in law-making in the society. 
+
+**Question 4 (a)** 
+
+For centuries there has been heavy influence of natural law theory. However, from the 19th century onwards, this idea was displaced by legal positivism and historical schools. Please explain the following: 
+
+i) Natural law theory 
+
+ii) Legal positivism 
+
+iii) Historical schools. (13 marks) 
+
+**(b)** Utilitarianism continues to influence decision makers such as legislators, judges, or policy makes in different ways. Using contemporary examples explain the theory of utilitarianism and its relevance today. (7 marks) 
 
 **EXAMINATION GUIDANCE:** 
 
