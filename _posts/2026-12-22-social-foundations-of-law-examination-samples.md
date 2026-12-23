@@ -202,6 +202,46 @@ iii) Historical schools. (13 marks)
 
 **(b)** Utilitarianism continues to influence decision makers such as legislators, judges, or policy makes in different ways. Using contemporary examples explain the theory of utilitarianism and its relevance today. (7 marks) 
 
+1. Having worked hard in their studies, a group of five law students converge at James’ room of Gani Paradise Hostels to celebrate the end of semester. James’ room is on the ground floor. While enjoying their meal and refreshments, they hear a loud bang and building starts to shake and the pillar begin to collapse. James and his friends take cover under the bed and tables to avoid being hit by the falling blocks and debris. The collapse stops but they soon realise that Ndagani Paradise Hostels collapsed and they are trapped in the building. Unfortunately, Bahati was hit by one of the blocks and suffers a fracture on one of his legs but the rest of them have minor injuries. 
+
+A team comprising Gani Police, Gani University Fire Department and Gani community begin rescue efforts in earnest. On the day 3 of the rescue mission, the students remain trapped in the building and have exhausted all the food provisions and water. All their mobile phones except for James’ phone are off. James through his friend in Humanities contacts the head of rescue operations, Dr. Tumaini, inquiring when they will be rescued and how long they can survive without food and water. Dr. Tumaini informs James that the rescue will take another 5 days (Day 8) and that their chances of survival are minimal after Day 5. 
+
+The students are rescued on Day 8. The rescuers note that only James and his other 3 friends emerged from the building. When Dr. Tumaini asks about the whereabouts of his other friend (Bahati), James explains as follows:
+
+After, the phone call with Dr. Tumaini, James and his friends deliberated on what they would do to survive until Day 8. Due to excessive bleeding, Bahati who was frail could not participate in the deliberations. James and his friends then decided to eat Bahati because he will not survive to Day 8. 
+
+You have been appointed as a researcher in the High Court. The case of *Gani 5* is brought to you’re the Judge you have been assigned to for determination. The Judge directs you to write a draft judgment on: 
+
+a. What is the source of law?        (10 Marks)
+
+b. What is justice?         (10 Marks) 
+
+c. What is the role of judges?        (10 Marks)
+
+ 
+
+2. Distinguish between legal positivism as advanced by Hart and Austin, explaining the assumptions and demerits of each theorist       (20 Marks)
+
+3. “The relationship between law and society, and the role of law in society can be understood through a lens of conflict or consensus” (Annon.)
+
+Discuss this statement.        (20 Marks)
+
+ 
+
+4. Explain the scope of natural law theory using approaches under
+
+a. Aquinas’ Natural law         (8 marks)
+
+b. Fuller’s Procedural Naturalism       (8 Marks)
+
+c. Jules Coleman         (4 Marks)
+
+ 
+
+5. Discuss the main principles of justice under Rawls Theory    (20 Marks)
+
+………………………………………………………………………………………………….
+
 **EXAMINATION GUIDANCE:** 
 
 * Identify the legal philosophy behind each opinion: formalism/positivism {Truepenny & Keen}, natural law {Foster}, legal realism/pragmatism {Handy}, and intellectual indecision {Tatting}.
