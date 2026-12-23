@@ -2,7 +2,7 @@
 title: SOCIAL FOUNDATIONS OF LAW EXAMINATION SAMPLES
 date: 2026-12-23T02:19:00.000+03:00
 read_time: 2
-image: H
+image: /uploads/social-foundations-of-law-still-life.png
 author: wakili_kebaso
 category: Notes
 ---
