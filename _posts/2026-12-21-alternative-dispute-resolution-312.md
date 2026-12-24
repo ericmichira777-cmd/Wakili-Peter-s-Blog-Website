@@ -2,7 +2,7 @@
 title: ALTERNATIVE DISPUTE RESOLUTION 312
 date: 2026-12-22T04:04:00.000+03:00
 read_time: 53
-image: y
+image: /uploads/chuka-legal-journal_-adr-solutions.png
 author: "JOSEPH "
 category: Notes
 ---
@@ -4037,44 +4037,33 @@ challenged in the High Court pursuant to Section 35 of the Act.
 An arbitration agreement is separate from the main contract in which it is contained. This means 
 that the arbitration clause in a contract survives the termination of the contract.
 
-
 
 This concept was illustrated many years ago in the case of Heyman vs. Darwin \[1942] A.C 356
 
-
 **CASE**
 
-
 **Heyman vs. Darwin \[1942] A.C 356**
-
 
 The court observed “It survives for the purpose of measuring the claims arising out of the breach, and 
 the arbitration clause survives for determination the mode of their settlement .The purposes of the 
 contract have failed but the arbitration clause is not one of the purposes of the contract”. 
 
-
 
 In a leading case of the Union of India vs. McDonnel Douglas Corporation \[1992]Lloyd 48
 
-
 **CASE**
 
-
 **Union of India vs. McDonnel Douglas Corporation \[1992]Lloyd 48**
-
 
 Saville J noted “An arbitration clause in a commercial contract….is an agreement inside an agreement. 
 The parties make their commercial bargain but in addition agree on a private tribunal to resolve any 
 issues that may arise”. 
 
-
 
 This concept is captured at section 17 (1) of the Act where it is provided that 
 
-
 a) An arbitration clause which forms part of a contract shall be treated as an independent 
 agreement of the other terms of the contract and 
-
 
 b) A decision of the arbitral tribunal that the contract is null and void shall not itself 
 invalidate the arbitration clause. 
@@ -4084,10 +4073,8 @@ invalidate the arbitration clause.
 1. The arbitral tribunal may rule on its own jurisdiction, including ruling on any objections with 
    respect to the existence or validity of the arbitration agreement, and for that purpose— 
 
-
    a) an arbitration clause which forms part of a contract shall be treated as an agreement 
    independent of the other terms of the contract; and 
-
 
    b) a decision by the arbitral tribunal that the contract is null and void shall not itself 
    invalidate the arbitration clause. 
@@ -4110,16 +4097,12 @@ invalidate the arbitration clause.
    take effect until the application is decided and such award shall be void if the application is 
    successful.
 
-
    
    See Glaxosmithkline vs Department of Health \[2007] EWAC 1470
 
-
 **CASE**
 
-
 **GlaxoSmithKline vs. Department of Health \[2007] EWAC 1470**
-
 
 So broad is the concept that it was accepted in this case,that even if the underlying contract never came 
 into existence, the arbitration agreement may still be binding .In this case it was alleged that the plaintiff 
@@ -4128,18 +4111,15 @@ The arbitration agreement it was alleged was no more binding than the larger con
 formed part. The court found that there was no agreement between the parties that the award should 
 not be final and binding effectively holding that the resultant award was binding and enforceable. 
 
-
 
 The doctrine underscores the breadth of an arbitration agreement because it establishes that 
 arbitration has a separate life of its own from the underlying contract for which it provides the 
 means of resolving disputes.
 
-
 
 Therefore even if the underlying contract is terminated e.g by repudiation or frustration, the 
 arbitration agreement continues to exist in order to deal with any disputes in respect of 
 liabilities under the material contract arising by or after the termination.
-
 
 
 At times arbitration agreements become ineffective due to failure to distinguish between 
@@ -4147,21 +4127,17 @@ different categories or types of disputes resolution mechanisms available.
 
 1. **VALIDITY OF ARBITRATION AGREEMENT** 
 
-
 
 There is no arbitration unless both parties to a dispute have agreed to submit the matter to 
 arbitration.
-
 
 
 Disputes relating to the existence and validity of the arbitration agreement are ideally resolved 
 at the initial stage of the arbitral process.
 
-
 
 The question of the jurisdiction of hearing such disputes depends on the forum at which the 
 question first arises.
-
 
 I. Firstly the tribunal has jurisdiction to interpret and resolve any issues raised as to the 
 validity of the agreement. Section 17 of the Act provides that the arbitral tribunal may 
@@ -4174,7 +4150,6 @@ validity of the agreement. In so doing the arbitral tribunal would have to find 
 arbitration agreement is capable of being enforced exists. If the dispute is barred by 
 statute of limitation then the tribunal will not have jurisdiction to arbitrate. See Telkom 
 Kenya Limited and Another vs Kam Consult Limited
-
 
 II. Secondly in view of Section 10 of the Act the court should not interfere with the matters 
 that are provided for in the Act. One school of thought is that the court has no 
@@ -4199,10 +4174,8 @@ arbitrators.
    or otherwise acknowledges the claim against which the stay of proceedings is sought, stay the 
    proceedings and refer the parties to arbitration unless it finds— 
 
-
    a) that the arbitration agreement is null and void, inoperative or incapable of being 
    performed; or 
-
 
    b) that there is not in fact any dispute between the parties with regard to the matters 
    agreed to be referred to arbitration. 
@@ -4212,7 +4185,6 @@ arbitrators.
    effect that an award is a condition precedent to the bringing of legal proceedings in respect of 
    any matter is of no effect in relation to those proceedings.
 
-
 III. Thirdly the arbitration agreement is subject to the Limitation of Actions Act. Therefore 
 the tribunal has no jurisdiction when the claim is time-barred. Also when parties agree 
 on a limitation of time within which to make a reference then they are bound by their 
@@ -4221,25 +4193,19 @@ Milimani No 1249 of 2000]
 
 **5. MANDATE OF TRIBUNAL AND COURT IN ENFORCING THE AGREEMENT** 
 
-
 
 The arbitration agreement should be as broad as possible to enhance ease in enforceability.
-
 
 
 The parties may agree on the nature which the agreement will be enforced.
 
-
 
 The arbitral tribunal’s mandate is to enforce the agreement at all levels.
-
 
 
 The court however should assists where there is need to do so. It does this through
 
-
 **I. Stay Of Proceedings** 
-
 
 
 Recourse to the court is normally through formal application.
@@ -4248,11 +4214,9 @@ Recourse to the court is normally through formal application.
 Section 6 of the Act provides that the court may stay proceedings and refer the 
 parties to arbitration.
 
-
 
 For the court to stay proceedings the arbitration agreement must be null and 
 void.
-
 
 
 Where one party has commenced proceedings in court in breach of the 
@@ -4260,30 +4224,23 @@ arbitration agreement the other party can make application to court for stay of
 proceedings brought in breach. In most cases the stay proceedings will bar the 
 suit and compel the party in breach to arbitrate.
 
-
 
 The defendant must not enter appearance or file a defence before making an 
 application for stay of proceedings. See Peter Muema Kahoro and Another vs 
 Benson Maina Githechuki \[2006] HCCC No.1295 of 2005.
 
-
 CASE
-
 
 Peter Muema Kahoro and Another vs. Benson Maina Githechuki \[2006] HCCC No.1295 of 2005.
 
-
 It was held that once appearance has been entered and a defence has been filed an application to stay 
 proceedings and refer the matter to arbitration may be a tactic for delay. 
-
 
 
 See also Niazsons (K) Limited vs. China Road and Bridge Corporation Ltd \[2001] 
 KLR 12
 
-
 **CASE : Niazsons (K) Limited vs. China Road and Bridge Corporation Ltd \[2001] KLR 12**
-
 
 The Court of Appeal held inter alia that as long as an application for stay of proceedings under Section 6 
 (1) of the Act is brought promptly the court is obliged to consider only three things 
@@ -4299,9 +4256,7 @@ The Court of Appeal held inter alia that as long as an application for stay of p
    a stay.” The impediments may inter alia include whether there is a valid arbitration agreement whether 
    the dispute is within the scope of the arbitration agreement. 
 
-
    II. Interim Measures by Court 
-
 
    
    Section 7 of the Act empowers the court to grant interim orders to a party 
@@ -4317,32 +4272,25 @@ The Court of Appeal held inter alia that as long as an application for stay of p
    tribunal has already ruled on any matter relevant to the application, the High Court shall treat the ruling or any finding of fact made in the course of the ruling as conclusive for the purposes 
    of the application. 
 
-
    
    In instances where it is important to preserve the assets that are subject to the 
    arbitral proceedings the court will grant an interim injunction to the party ,by so 
    doing the court is enforcing the agreement. See the following two cases.
 
-
    **CASE: Don-wood Co.Ltd vs Kenya Pipeline Ltd \[HCCC No.104 of 2004] (Ojwang J)**
-
 
    The defendant had declined to arbitrate. The judge granted the orders and found that the jurisdiction to grant 
    injunctive relief under Section 7 of the Arbitration Act was intended to preserve the subject matter of the suit 
    pending determination of the issues between the parties in accordance with the agreement. 
 
-
    **CASE: Mugoya Construction & Engineering Limited National Social Security Fund Board of Trustees &Another 
    \[2005] eKLR**
-
 
 Ransley J (Following Ojwang J in Don wood) held inter alia that in order to succeed the applicant must show it 
 has a prima facie case with a probability of success pending the hearing and completion of the arbitration 
 proceedings. 
 
-
 **III. Interim Orders of Protection Within The Arbitration Proceedings** 
-
 
 
 The arbitral tribunal or a party with the approval of the arbitral tribunal or any 
@@ -4356,15 +4304,12 @@ necessary in respect of the subject-matter of the dispute.
 
 1. Unless the parties otherwise agree, an arbitral tribunal may, on the application of a party— 
 
-
    a) order any party to take such interim measure of protection as the arbitral tribunal may 
    consider necessary in respect of the subject matter of the dispute, with or without an 
    ancillary order requiring the provision of appropriate security in connection with such a 
    measure; or 
 
-
    b) order any party to provide security in respect of any claim or any amount in dispute; 
-
 
    c) order a claimant to provide security for costs. 
 2. The arbitral tribunal or a party with the approval of the arbitral tribunal may seek assistance 
@@ -4381,11 +4326,9 @@ necessary in respect of the subject-matter of the dispute.
    property or the subject matter of the dispute pending hearing and 
    determination of the dispute.
 
-
    
    This in effect means that the party seeks the assistance of the High Court which 
    has jurisdiction to enforce interim measures of protection .
-
 
    
    Section 18 (3) –These measures do not bar the tribunal from proceeding with 
@@ -4393,15 +4336,12 @@ necessary in respect of the subject-matter of the dispute.
 
 **6. CHALLENGES IN ENFORCING THE ARBITRATION AGREEMENT.** 
 
-
 
 The scope of an arbitration agreement is largely deduced from its construction.
-
 
 
 Where there is a dispute relating to the scope of the agreement a broader 
 interpretation is preferred.
-
 
 
 Under Section 29 of the Act the tribunal will not extend its jurisdiction unless allowed to 
@@ -4423,24 +4363,19 @@ do so by the rules and procedure agreed upon by the parties.
    contract and shall take into account the usages of the trade applicable to the particular 
    transaction. 
 
-
 
 Vide Section 17 of the Act the jurisdiction to determine the effect and interpretation of 
 the arbitration agreement lies with the arbitrators.
-
 
 
 When parties opt to go to court in spite of the agreement to arbitrate they vacate the 
 arbitration agreement giving it no effect (See Kenya Shell Limited vs Kobil Petroleum 
 Limited (2006) 2 EA 132)
 
-
 
 See Stellar Shipping Co LLC vs. Hudson Shipping Lines \[2010] EWHC 2985 (Comm)
 
-
 **CASE: Stellar Shipping Co LLC vs. Hudson Shipping Lines \[2010]**
-
 
 There was a dispute as to whether an arbitration clause in a contract of affreightment extended also to a 
 separate guarantee given by a third party which formed a part of the contract of affreightment.Hamblen 
@@ -4448,10 +4383,8 @@ J ruled that the arbitration clause, properly construed, applied to both agreeme
 
 **DRAFTING OF AN ARBITRATION CLAUSE** 
 
-
 
 Section 4 (2) of the Arbitration Act requires that the Arbitration Agreement be in writing.
-
 
  P**ART II-GENERAL PROVISONS**
 
@@ -4462,13 +4395,10 @@ Section 4 (2) of the Arbitration Act requires that the Arbitration Agreement be 
 2. An arbitration agreement shall be in writing. 
 3. An arbitration agreement is in writing if it is contained in— 
 
-
    a) a document signed by the parties;
-
 
    b) an exchange of letters, telex, telegram, facsimile, electronic mail or other means of 
    telecommunications which provide a record of the agreement; or 
-
 
    c) an exchange of statements of claim and defence in which the existence of an agreement 
    is alleged by one party and not denied by the other party. 
@@ -4476,30 +4406,23 @@ Section 4 (2) of the Arbitration Act requires that the Arbitration Agreement be 
    arbitration agreement if the contract is in writing and the reference is such as to make that 
    arbitration clause part of the contract. \[Act No. 11 of 2009, s. 3.]
 
-
 
 Section 4 (3) (a-c) of the Arbitration Act stipulates the requirements that are met if the 
 Arbitration Agreement is to be in writing and that is
 
-
 a) It is contained in a document signed by the parties.
-
 
 b) It is contained in an exchange of letters, telex, telegram, fax, e-mail or any other 
 telecommunication which provides a record of the agreement.
 
-
 c) It is contained in an exchange of statement of claim and defence in which the 
 Arbitration agreement is alleged by one party and not denied by the other.
-
 
 
 To have a legal effect the Arbitration Agreement must be in writing. See Ransley J in Pan African 
 Builders & Contractors Limited vs N.S.S.F Board of Trustees \[2006] eKLR
 
-
 **CASE: Pan African Builders & Contractors Limited vs N.S.S.F Board of Trustees 2006 eKLR**
-
 
 
 The Arbitration Agreement Should Contain 
@@ -4524,27 +4447,19 @@ The Arbitration Agreement Should Contain
 5. Vide Section 20 of the Arbitration Act What is the procedure to be followed? There are 
    various methods and procedures e.g
 
-
 i. Look and sniff
-
 
 ii. Documents only
 
-
 iii. Submissions
-
 
 iv. Documents and submissions
 
-
 v. Full hearing (oral) with discovery
-
 
 vi. Expert Evidence
 
-
 vii. Expert exchange of documents
-
 
 viii. Or a full blown hearing.
 
@@ -4565,11 +4480,9 @@ viii. Or a full blown hearing.
 5. The tribunal may direct that a party or witness shall be examined on oath or affirmation and 
    may for that purpose administer or take the necessary oath or affirmation.
 
-
 
 The procedure does not have to be an adversarial e.g when the dispute is a quality issue or 
 where the arbitrator is an expert, or when sending a sample is sufficient.
-
 
 
 If the procedure is not agreed between the parties then vide section 20 (2) the Arbitral Tribunal 
@@ -4577,17 +4490,14 @@ is free to choose a procedure taking into account desirability of avoiding unnec
 delay and at the same time affording the parties a fair and reasonable opportunity to present 
 their case.
 
-
 
 The parties or Arbitral Tribunal can also reference to Institutional Rules (Chartered Institute of 
 Arbitration) etc to get the procedure.
-
 
 
 The procedure will also include the procedure for appointment of the Arbitrators and the 
 Number of Arbitrators (The Default position is every party can chose one).Section 12 of the 
 Arbitration Act stipulates the rules of Appointment of Arbitrators. 
-
 
 **12. Appointment of Arbitrators**
 
@@ -4596,25 +4506,19 @@ Arbitration Act stipulates the rules of Appointment of Arbitrators.
 2. The parties are free to agree on a procedure of appointing the arbitrator or arbitrators and any 
    chairman and failing such agreement— 
 
-
    a) in an arbitration with three arbitrators, each party shall appoint one arbitrator and the 
    two arbitrators so appointed shall appoint the arbitrator;
 
-
    b) in an arbitration with two arbitrators, each party shall appoint one arbitrator; and 
-
 
    c) in an arbitration with one arbitrator, the parties shall agree on the arbitrator to be 
    appointed. 
 3. Unless the parties otherwise agree, where each of two parties to an arbitration agreement is to 
    appoint an arbitrator and one party (“the party in default”)— 
 
-
    a) has indicated that he is unwilling to do so; 
 
-
    b) fails to do so within the time allowed under the arbitration agreement; or 
-
 
    c) fails to do so within fourteen days (where the arbitration agreement does not limit the 
    time within which an arbitrator must be appointed by a party), the other party, having 
@@ -4623,9 +4527,7 @@ Arbitration Act stipulates the rules of Appointment of Arbitrators.
 4. If the party in default does not, within fourteen days after notice under subsection (3) has been 
    given— 
 
-
    a) make the required appointment; and 
-
 
    b) notify the other party that he has done so, the other party may appoint his arbitrator as 
    sole arbitrator, and the award of that arbitrator shall be binding on both parties as if he 
@@ -4646,10 +4548,9 @@ Arbitration Act stipulates the rules of Appointment of Arbitrators.
    other than those of the parties. 
 
    6. Limitation Period. See the case of Telkom Kenya Limited vs. Kam Consult Ltd \[2001] 2 
-   EA 574
+      EA 574
 
    **CASE : Telkom Kenya Limited vs. Kam Consult Ltd \[2001] 2 EA 574**
-
 
 T brought a reference from an arbitrator’s decision pursuant to Section 17 of the Arbitration Act 4 of 
 1995 seeking an order that the arbitrator had no jurisdiction to hear a claim brought by K for breach of 
@@ -4658,7 +4559,6 @@ awarding contracts for various aspects of a building project. The letters incorp
 entitled “Conditions of Engagement” which provided for arbitration in certain circumstances.T stopped 
 work on the projects in 1994.In 1996 more than one year later, K made its claims and subsequently 
 engaged T in correspondence.T subsequently acknowledged the claims and made part payment. 
-
 
 Subsequently K initiated arbitration proceedings to settle its claims.T objected to the jurisdiction of the 
 arbitrator on the grounds that the arbitration clause had not been incorporated into the agreement 
@@ -4669,18 +4569,14 @@ the supplementary question of whether the agreement in question was contrary to 
 exceeding the statutory powers of the Managing Director of Kenya Posts and Telecommunication (KPTC) 
 arose. 
 
-
 On the issue of Limitation of Time Ringera J (as he was then) stated that the arbitrator did not have 
 jurisdiction to handle a claim that is statute-barred. It is important to note that the arbitration award 
 can be set aside on grounds of public policy if the claim is time barred. 
 
-
 
 See also Kenya Railways vs. Antares Co.PLC Ltd (The Antares) 1987 1 Llyod’s Rep 424
 
-
 **CASE: Kenya Railways vs. Antares Co.PLC Ltd (The Antares) 1987 1 Llyod’s Rep 424**
-
 
 Where the court also held that the tribunal has no jurisdiction to entertain disputes that are time 
 barred. 
@@ -4688,13 +4584,10 @@ barred.
 1. Cost
 2. Appeals
 
-
 ARBITRABILITY (SUBJECT MATTER OF THE ARBITRATION AGREEMENT) 
-
 
 
 Arbitrability deals with the issue of what can be referred to arbitration and what can not. 
-
 
 
 The question of whether a particular dispute can be referred to arbitration (Arbitrability) should 
@@ -4702,13 +4595,11 @@ not be confused with the question of what disputes fall within the terms of a pa
 arbitration agreement (the scope of arbitration agreement).The latter is a matter of 
 interpretation of a particular arbitration clause.
 
-
 
 The issue of arbitrability rarely comes up especially in jurisdictions with large number of 
 arbitration business such as UK because they deal with a huge range of different disputes 
 referred to them and the procedures adopted which inhibit any attempt to limit arbitrability at 
 least in the commercial field.
-
 
 
 The issue of arbitrability can arise at three stages in an arbitration
@@ -4726,76 +4617,56 @@ The issue of arbitrability can arise at three stages in an arbitration
    refused if the court finds that the subject of the difference is “not capable of 
    settlement by arbitration under the law of that country”.
 
-
 
 In general the following matters are not arbitrable in many jurisdictions
 
-
 i. Criminal Matters (But see Mohammed Abdow vs Republic)
-
 
 ii. Patent Regulation (validity of trademarks and patents)
 
-
 iii. Some times the issues of Bankruptcy
-
 
 iv. Some matters of family law (child custody matters)
 
-
 v. Matters that will have great impact on third parties.
-
 
 vi. Matters that will have consequences on the public domain (Public Interest Cases)
 
-
 vii. Human Rights issues
-
 
 viii. Mandatory Provisions –The terms of arbitration agreement may be overridden in whole 
 or in part by mandatory provisions of the Law.(e.g. Section 88 of the Consumer 
 Protection Act 46 of 2012)
 
-
 
 In Kenya however the Arbitration Act does not say what is arbitrable and what is not.
-
 
 
 For example Section 37 of the Act which provides indirectly that enforcement of an award will 
 be refused if the subject matter of the dispute
 
-
 i. Is not capable of settlement by Arbitration under the laws of Kenya.
 
-
 ii. If the recognition and enforcement would be contrary to public policy in Kenya.
-
 
  **PART VII – RECOGNITION AND ENFORCEMENT OF AWARDS** 
 
 37. Grounds for refusal of recognition or enforcement 
+38. The recognition or enforcement of an arbitral award, irrespective of the state in which it was 
+    made, may be refused only— 
 
-1. The recognition or enforcement of an arbitral award, irrespective of the state in which it was 
-   made, may be refused only— 
-
-
-   a) at the request of the party against whom it is invoked, if that party furnishes to the High 
-   Court proof that— 
-
+    a) at the request of the party against whom it is invoked, if that party furnishes to the High 
+    Court proof that— 
 
 i. a party to the arbitration agreement was under some incapacity; or 
-
 
 ii. the arbitration agreement is not valid under the law to which the parties have 
 subjected it or, failing any indication of that law, under the law of the state 
 where the arbitral award was made; 
 
-
 iii. the party against whom the arbitral award is invoked was not given proper 
 notice of the appointment of an arbitrator or of the arbitral proceedings or was 
 otherwise unable to present his case; or 
-
 
 iv. the arbitral award deals with a dispute not contemplated by or not falling within 
 the terms of the reference to arbitration, or it contains decisions on matters 
@@ -4804,28 +4675,22 @@ on matters referred to arbitration can be separated from those not so referred,
 that part of the arbitral award which contains decisions on matters referred to 
 arbitration may be recognized and enforced; or 
 
-
 v. the composition of the arbitral tribunal or the arbitral procedure was not in 
 accordance with the agreement of the parties or, failing any agreement by the 
 parties, was not in accordance with the law of the state where the arbitration 
 took place; or 
 
-
 vi. the arbitral award has not yet become binding on the parties or has been set 
 aside or suspended by a court of the state in which, or under the law of which, 
 that arbitral award was made; or 
 
-
 vii. the making of the arbitral award was induced or affected by fraud, bribery, 
 corruption or undue influence or 
 
-
 b) if the High Court finds that— 
-
 
 i. the subject-matter of the dispute is not capable of settlement by arbitration 
 under the law of Kenya; or 
-
 
 ii. the recognition or enforcement of the arbitral award would be contrary to the 
 public policy of Kenya. 
@@ -4835,16 +4700,547 @@ public policy of Kenya.
    decision and may also, on the application of the party, claiming recognition or enforcement of 
    the arbitral award, order the other party to provide appropriate security. 
 
-
    
    Section 35 of the Act dealing with setting aside arbitral awards has similar provisions. Basically 
    the High court can set aside an award if the subject matter is one that is not capable of 
    settlement by arbitration under Kenyan law.
 
-
     **PART VI – RECOURSE TO HIGH COURT AGAINST ARBITRAL AWARD**
+2. Application for setting aside arbitral award 
+3. Recourse to the High Court against an arbitral award may be made only by an application for 
+   setting aside the award under subsections (2) and (3). 
+4. An arbitral award may be set aside by the High Court only if— 
 
-35. Application for setting aside arbitral award 
+a) the party making the application furnishes proof— 
+
+i. that a party to the arbitration agreement was under some incapacity; or 
+
+ii. the arbitration agreement is not valid under the law to which the parties have 
+subjected it or, failing any indication of that law, the laws of Kenya; or 
+
+iii. the party making the application was not given proper notice of the 
+appointment of an arbitrator or of the arbitral proceedings or was otherwise 
+unable to present his case; or 
+
+iv. the arbitral award deals with a dispute not contemplated by or not falling within 
+the terms of the reference to arbitration or contains decisions on matters 
+beyond the scope of the reference to arbitration, provided that if the decisions 
+on matters referred to arbitration can be separated from those not so referred, 
+only that part of the arbitral award which contains decisions on matters not 
+referred to arbitration may be set aside; or 
+
+v. the composition of the arbitral tribunal or the arbitral procedure was not in 
+accordance with the agreement of the parties, unless that agreement was in 
+conflict with a provision of this Act from which the parties cannot derogate; or 
+failing such agreement, was not in accordance with this Act; or 
+
+vi. the making of the award was induced or affected by fraud, bribery, undue 
+influence or corruption; 
+
+b) the High Court finds that— 
+
+i. the subject-matter of the dispute is not capable of settlement by arbitration 
+under the law of Kenya; or 
+
+ii. the award is in conflict with the public policy of Kenya. 
+
+3. An application for setting aside the arbitral award may not be made after 3 months have 
+   elapsed from the date on which the party making that application had received the arbitral 
+   award, or if a request had been made under section 34 from the date on which that request had 
+   been disposed of by the arbitral award. 
+4. The High Court, when required to set aside an arbitral award, may, where appropriate and if so 
+   requested by a party suspend the proceedings to set aside the arbitral award for such period of 
+   time determined by it in order to give the arbitral tribunal an opportunity to resume the arbitral 
+   proceedings or to take such other action as in the opinion of the arbitral tribunal will eliminate 
+   the grounds for setting aside the arbitral award. 
+
+
+Arbitrability can be divided into two
+
+i. Objective-This would deal with what matters can be arbitrated upon and which ones 
+can not.
+
+ii. Subjective-This would deal with who can take their disputes to arbitration and who can 
+not e.g Minors or in some countries government
+
+
+Article 159 of the Constitution widens the scope of Arbitration. 
+
+
+Article 159 (2) (c) suggest that ADR can be used in all cases. Refer to the Judgment in 
+Mohammed Abdow vs Republic
+
+**JUDICIAL AUTHORITY**
+
+I. Judicial authority is derived from the people and vests in, and shall be exercised by, the courts 
+and tribunals established by or under this Constitution. 
+
+II. In exercising judicial authority, the courts and tribunals shall be guided by the following 
+principles— 
+
+a) justice shall be done to all, irrespective of status; 
+
+b) justice shall not be delayed; 
+
+c) alternative forms of dispute resolution including reconciliation, mediation, arbitration 
+and traditional dispute resolution mechanisms shall be promoted, subject to clause 
+(3); 
+
+d) justice shall be administered without undue regard to procedural technicalities; and 
+
+e) the purpose and principles of this Constitution shall be protected and promoted. 
+
+III. Traditional dispute resolution mechanisms shall not be used in a way that— 
+
+a) contravenes the Bill of Rights; 
+
+b) is repugnant to justice and morality or results in outcomes that are repugnant to justice 
+or morality; or 
+
+c) is inconsistent with this Constitution or any written law.
+
+
+Civil Procedure Act Section 59 and Order 46 with the issue of Arbitrability in Civil Matters only. 
+
+**Part VI - Special Proceedings**
+
+Arbitration 
+
+59. All references to arbitration by an order in a suit, and all proceedings thereunder, shall be governed 
+    in such manner as may be prescribed by rules. 
+
+**ORDER 46**
+
+**ARBITRATION UNDER ORDER OF A COURT AND OTHER ALTERNATIVE DISPUTE RESOLUTION** 
+
+\[Order 46, rule 1.] Parties to a suit may apply for arbitration. 
+
+1. Where in any suit all the parties interested who are not under disability agree that any matter in 
+   difference between them in such suit shall be referred to arbitration, they may,at any time before 
+   judgment is pronounced, apply to the court for an order of reference.
+
+
+The opposition of ADR especially in criminal matters is well documented see (Owen Fiss 
+Article).He argues that arbitration may achieve the peace but the society will be left without a 
+remedy. 
+
+
+Section 88 of the Consumer Protection Act 46 of 2012 specifically declares that any clause that 
+seeks to oust the jurisdiction of the High Court in consumer related dispute would be invalid. 
+
+**THE JURISDICTION AND POWER OF THE ARBITRATOR (By Mohammed Nyaoga**) 
+
+
+In the context of arbitration jurisdiction refers to the power of the arbitrator to make decisions 
+that are binding on the parties to a contract.
+
+
+Given the consensual nature of arbitration it is important that the jurisdiction of the arbitrator is 
+understood by the disputants and is properly defined by either the arbitral tribunal or court of 
+law.
+
+
+In Kenya and most of the common law countries it is well settled that lack of jurisdiction on the 
+part of the arbitral tribunal renders proceedings invalid. And arbitral awards have been set aside 
+where courts have adjudged that the arbitral tribunal either exceeded its powers by making 
+arbitral determination on matters canvassed before it or rendered an award seeking to bind 
+persons not party to arbitration.
+
+**TYPES OF JURISDICTION** 
+
+
+There are various types of jurisdiction that are recognized e.g 
+
+a) Jurisdiction Determined by the Parties 
+
+
+It is well settled that only parties to the arbitration agreement can consent to 
+arbitration.
+
+
+See Structural Construction Company Limited vs International Islamic Relief \[2006] 
+eKLR
+
+**CASE: Structural Construction Company Limited vs International Islamic Relief \[2006] eKLR**
+
+The High Court of Kenya declined to enforce an award against a party that had not participated in the 
+arbitral proceedings. The Court held that the arbitral tribunal has no power to make an award that binds 
+third parties. 
+
+b) Jurisdiction Determined by the Subject Matter of the Dispute 
+
+
+The jurisdiction of the arbitral is also limited to the dispute referred to the tribunal.
+
+
+The subject matter of the dispute is contained in the arbitration agreement which may 
+either be a substantive agreement or clause in the commercial agreement. See the 
+significance of subject matter in Blue Limited vs. Jaribu Credit Traders Limited \[2008] 
+eKLR
+
+**CASE: Blue Limited vs. Jaribu Credit Traders Limited [2008**] eKLR
+
+The court emphasized that an arbitration clause operates as distinct contract.It creates an obligation to 
+the contracting parties to arbitrate 
+
+c) Jurisdiction Determined by Reference to Territory (Section 2 and 3 of the Act) 
+
+
+Jurisdiction may also be determined by reference to territory. 
+
+
+The arbitration Act recognizes “International arbitration” where 
+
+a) Parties are no resident in Kenya 
+
+b) The seat of the tribunal is outside the country 
+
+c) The place where the obligation will be substantially be performed is outside 
+Kenya. (Section 2 (domestic) and Section 3 (International) 
+
+
+ Parties may also expressly agree to have the dispute relate to more than one state. 
+
+**GROUNDS FOR CHALLENGING THE JURISDICTION OF THE ARBITRAL TRIBUNAL** 
+
+
+Parties may base their objection on a wide range of grounds common grounds are 
+
+1. Procedure 
+
+   
+   A party may allege that an essential step has not been taken before the appointment of 
+   an arbitrator.
+
+   
+   Other arbitration clauses may provide for compulsory mediation to precede arbitration.
+
+   
+   Others may provide for issuance of mandatory notices.
+
+   
+   Courts will likely enforce such requirements if they are part of the arbitration 
+   agreement.
+
+2. Invalidity of Arbitration Agreement 
+
+
+
+A party may contend that the Arbitration agreement is not binding due to the existence 
+of vitiating factors such as fraud, misrepresentation, mistake, undue influence etc.
+
+
+
+However the doctrine of separability may render such objections invalid (in so far as the 
+objection on jurisdiction are based on the validity of the underlying contract, the 
+arbitration clause cannot be invalidated).
+
+
+
+However if there is overwhelming evidence that the arbitration agreement or award 
+was procured by fraud, courts of law are more likely than not to declare the arbitration 
+process a nullity.
+
+
+
+See the American Case of Medina vs. Foundation Reserve Insurance Co.Inc
+
+
+**CASE**
+
+
+**Medina vs. Foundation Reserve Insurance Co.Inc**
+
+
+The Supreme Court of New Mexico vacated an arbitration award and ordered a rehearing before a new 
+panel of arbitrators on the ground that the award was procured by Medina’s Fraud, corruption, and 
+undue means. The court explained the issues as follows: 
+“Substantial evidence in the record supports the district court’s findings of fact and application of law,
+taking all evidence in the light most favorable to upholding the arbitration award…substantial evidence 
+is that evidence which is relevant and which a reasonable mind could accept as adequate to support a 
+conclusion”. 
+
+3. Limitation 
+
+
+
+Objections may also be raised on the grounds that the reference to arbitration is time –
+barred.
+
+
+
+Contractual time limits are usually strictly applied. However parties can extend the 
+prescribed timelines by mutual agreement.
+
+
+
+See Sebhan Enterprises vs.Westermount Power (Kenya) Limited \[HCCC No.239 of 2005]
+
+**CASE: Sebhan Enterprises vs.Westermount Power (Kenya) Limited \[HCCC No.239 of 2005]**
+
+
+The High Court dismissed an application by a party who sought to challenge the award of the arbitral 
+tribunal on the grounds that it lacked jurisdiction to determine the dispute, the reference to the 
+arbitration having been made out of the contractually prescribed time limits. 
+
+
+4. Partiality and Competence of the Arbitral Tribunal 
+
+
+
+Some parties have lodged challenges based on the partiality and competence of the 
+arbitral tribunal; such challenges are made even when both parties have participated in 
+the appointment of the arbitrator.
+
+
+
+However there may be situations where the arbitral tribunal though voluntarily 
+appointed by the parties, display partiality during the course of proceedings.
+
+
+
+Conflicts of interest may also arise which were not known or disclosed prior to the 
+appointment.
+
+**5. Jurisdiction** 
+
+
+
+Some parties have successfully challenged the conduct of the arbitration on the grounds 
+that the arbitrator acted outside the scope of his terms of reference.
+
+
+
+See the following three cases.
+
+
+**CASE: Mairi vs. Ngonyoro “B” and Another \[1986] KLR 488**
+
+
+Where it was stated that the arbitral tribunal must finalize the arbitral proceedings within the time 
+prescribed .The legal requirements as to time of completing the award has since then been consistently 
+applied by the Courts in Kenya. 
+
+
+**CASE: Nyangau vs Nyakwara \[1986] KLR**
+
+
+The Court of Appeal affirmed the decision in Mairi vs. Ngonyoro “B” and Another held that in 
+arbitration proceedings conducted under order of the court (Order 46 of CPR 2010) the arbitrator must 
+act within the stipulated time or extended by agreement. In this case the Superior Court had ordered 
+the arbitration to be conducted within 90 days. 
+
+
+The tribunal did not comply with the order and did not seek an extension of time. The Court of Appeal 
+upheld the Superior Court’s decision to set aside the award on the grounds that the arbitrator acted 
+outside the terms of reference. The Court of Appeal said :”It is clear that if an arbitrator was to conduct
+the arbitration process outside the time set by the court or even if he has to file an award outside the 
+time specified, the proceedings or the award would be a nullity”. 
+
+
+**CASE: M-Link Communications Company Limited vs. Communications Commission of Kenya and Another**
+
+
+Fred Ochieng J in enforcing strict requirements as to time held as follows 
+“Since the time for the arbitration proceedings lapsed on 15th December 2002 it would not be possible 
+for the arbitrators to conduct any proceedings until and unless the parties consented to extend time 
+through a written agreement, alternatively until and unless the court did extend the period. 
+
+**6. No Dispute to Refer to Arbitration** 
+
+
+
+The jurisdiction of the arbitrator may also be challenged on the grounds that no dispute 
+ha arisen to refer the matter to arbitration or that the dispute is not under purview of 
+the arbitration agreement. 
+
+
+
+Disputes like this raises questions of fact and are best resolved by interpretation of the 
+arbitration agreemet. 
+
+**POWERS OF THE ARBITRAL TRIBUNAL TO RULE ON THE QUESTION OF ITS JURISDICTION** 
+
+
+
+The right of an arbitral tribunal to rule on its own jurisdiction is generally accepted through out 
+the world.
+
+
+
+It is normally captured in the doctrine of Kompetenz-Kompetenz. 
+
+
+
+In Kenya this is captured by Section 17 of the Act. 
+
+17. Competence of arbitral tribunal to rule on its jurisdiction
+
+1. The arbitral tribunal may rule on its own jurisdiction, including ruling on any objections with 
+   respect to the existence or validity of the arbitration agreement, and for that purpose— 
+
+
+   a) an arbitration clause which forms part of a contract shall be treated as an agreement 
+   independent of the other terms of the contract; and 
+
+
+   b) a decision by the arbitral tribunal that the contract is null and void shall not itself invalidate 
+   the arbitration clause. 
+2. A plea that the arbitral tribunal does not have jurisdiction shall be raised not later than the 
+   submission of the statement of defence, however, a party is not precluded from raising such a 
+   plea because he has appointed, or participated in the appointment of, an arbitrator. 
+3. A plea that the arbitral tribunal is exceeding the scope of its authority shall be raised as soon as 
+   the matter alleged to be beyond the scope of its authority is raised during the arbitral 
+   proceedings. 
+4. The arbitral tribunal may, in either of the cases referred to in subsection (2) or (3) admit a later 
+   plea if it considers the delay justified. 
+5. The arbitral tribunal may rule on a plea referred to in subsections (2) and (3) either as a 
+   preliminary question or in an arbitration award on the merits. 
+6. Where the arbitral tribunal rules as a preliminary question that it has jurisdiction, any party 
+   aggrieved by such ruling may apply to the High Court, within 30 days after having received 
+   notice of that ruling, to decide the matter. 
+7. The decision of the High Court shall be final and shall not be subject to appeal. 
+8. While an application under subsection (6) is pending before the High Court the parties may 
+   commence, continue and conclude arbitral proceedings, but no award in such proceedings shall 
+   take effect until the application is decided and such award shall be void if the application is 
+   successful. 
+
+
+
+The power of the arbitral tribunal to decide on its own jurisdiction is made legally possible in a 
+number of ways: 
+
+
+i. Firstly the fact that the arbitration process is inherently consensual means that parties 
+can expressly confer jurisdiction on the arbitrator to determine the jurisdiction of the 
+tribunal. 
+
+
+ii. Secondly the concept of separability, dilatory tactics would allow parties to use 
+allegations of contract invalidity to delay arbitration until courts ruled on whether a 
+valid contract of arbitration existed. Under the doctrine of separability the reference to 
+arbitration remains intact unless the allegations are directed specifically towards the 
+invalidity of the arbitration clause. 
+
+
+
+Incorporation of the doctrine of Kompetenz-Kompetenz in Section 17 of the Act in clear and 
+succinct terms has reduced the number of disputes that seek to challenge the application of the 
+
+
+
+The High Court recognized and applied the doctrine in the case of Kamconsult Limited vs 
+Telkom Kenya and Another \[2001] 2 EA 574 (CCK)
+
+
+Once the question of jurisdiction is raised it must be addressed before any substantive issues 
+are decided. The authority for this is the Court of Appeal case of Owners of the Motor Vessel 
+“Lillian S” vs. Caltex Oil (Kenya) Ltd \[1986-1989] 1 EA 305 CAK
+
+
+**WHAT IS THE COURT’S ROLE IN THE DETERMINATION OF ARBITRABILITY IN KEN**YA? 
+
+
+
+Section 6 of the Act expressly requires that applications concerning decisions on arbitrability by 
+the arbitral tribunal to be filed in the High Court, it makes no mention of the standard of review 
+courts should apply when reviewing the arbitral tribunal’s ruling on its own jurisdiction. The 
+matter is solely at the discretion of the court.
+
+
+
+See Kamconsult Limited vs Telkom Kenya and Another \[2001] 2 EA 574 (CCK)
+
+
+**CASE: Kamconsult Limited vs Telkom Kenya and Another \[2001] 2 EA 574 (CCK)**
+
+
+In an application to review the decision of the High Court under section 17 (6) of the Act, Ringera J ruled 
+that once a decision has been made under the section, there is no room for appeal or review. The judge 
+further held it was highly improper to ground an application for review under Order 44 of the Civil 
+Procedure Rules 
+
+
+**WHEN SHOULD THE COURTS BE ABLE TO RULE ON THE QUESTION OF ARBITRABILTY?** 
+
+
+
+The Arbitration Act requires an application to challenge the arbitral tribunal’s ruling to be made 
+to the High Court within 30 days of the notice of the ruling. However there is no legal 
+impediments to bring the before, during or after final award.
+
+
+
+Under Section 6 of the Act the courts may be faced with arbitrability issue under an application 
+to compel a party to arbitrate.
+
+**6. Stay of legal proceedings**
+
+1. A court before which proceedings are brought in a matter which is the subject of an arbitration 
+   agreement shall, if a party so applies not later than the time when that party enters appearance 
+   or otherwise acknowledges the claim against which the stay of proceedings is sought, stay the 
+   proceedings and refer the parties to arbitration unless it finds— 
+
+
+   a) that the arbitration agreement is null and void, inoperative or incapable of being 
+   performed; or 
+
+
+   b) that there is not in fact any dispute between the parties with regard to the matters 
+   agreed to be referred to arbitration. 
+2. Proceedings before the court shall not be continued after an application under subsection (1) 
+   has been made and the matter remains undetermined. 
+3. If the court declines to stay legal proceedings, any provision of the arbitration agreement to the 
+   effect that an award is a condition precedent to the bringing of legal proceedings in respect of 
+   any matter is of no effect in relation to those proceedings. 
+
+
+
+Section 6 of the Act governs proceedings to compel or stay court proceedings. In such a 
+proceeding the party seeking to compel or stay court proceeding must show that an agreement 
+to arbitrate exists and that the other party refuses to participate in the arbitration process. 
+Upon a party’s application to compel or stay arbitration, a court must determine two things
+
+i. Whether there is a valid written agreement to arbitrate and
+
+
+ii. Whether the agreement covers the disputed issue.
+
+
+
+See the following two cases
+
+
+**CASE: Esmailjy vs. Mistry Shamji Lalji \[1985] KLR 150**
+
+
+The Court of Appeal made the decision that the High Court has discretionary power to determine 
+application for stay of proceedings leaves room for parties to raise jurisdictional challenges under 
+Section 6 of the Arbitration Act. 
+
+
+**CASE: Lofty vs. Bedouin Enterprises Limited**
+
+
+The Court of Appeal emphasized that the High Court may reject an application for stay of proceedings if 
+such application is not made at the time of entering the appearance or if no appearance is entered at 
+the time of filing any pleading or the time of taking any step in the proceedings. 
+
+
+This is an obvious restatement of the principle that the arbitral tribunal does not have jurisdiction to 
+determine disputes filed in a court of law. 
+
+
+
+Another entry point for the High Court is where application are made after award is entered. 
+
+
+
+The High Court may contemplate the arbitrability issue after a final decision of the arbitral 
+tribunal under an application to vacate the award in accordance with Section 35 of the Act that 
+provides: 
+
+**35. Application for setting aside arbitral award**
 
 1. Recourse to the High Court against an arbitral award may be made only by an application for 
    setting aside the award under subsections (2) and (3). 
@@ -4884,7 +5280,7 @@ vi. the making of the award was induced or affected by fraud, bribery, undue
 influence or corruption; 
 
 
-b) the High Court finds that— 
+b) the High Court finds  that—
 
 
 i. the subject-matter of the dispute is not capable of settlement by arbitration 
@@ -4892,7 +5288,6 @@ under the law of Kenya; or
 
 
 ii. the award is in conflict with the public policy of Kenya. 
-
 
 3. An application for setting aside the arbitral award may not be made after 3 months have 
 elapsed from the date on which the party making that application had received the arbitral 
@@ -4907,2355 +5302,2584 @@ the grounds for setting aside the arbitral award.
 
 
 
-Arbitrability can be divided into two
+See the case of Mehican Investment Limited and 3 Others vs. Giovani and 79 Others \[Misc.Appl 
+No 792 of 2004]
 
 
-i. Objective-This would deal with what matters can be arbitrated upon and which ones 
-can not.
+**CASE: Mehican Investment Limited and 3 Others vs. Giovani and 79 Others \[Misc.Appl No 792 of 2004]**
 
 
-ii. Subjective-This would deal with who can take their disputes to arbitration and who can 
-not e.g Minors or in some countries government
+The High Court of Kenya declined to set aside an award on the ground that the award was strictly in 
+accordance with the tenor of the terms of reference to arbitration. From an analytical standpoint the 
+foregoing grounds of setting aside all revolve around the issue of jurisdiction. 
 
 
-
-Article 159 of the Constitution widens the scope of Arbitration. 
+**KOMPETENZ-KOMPETENZ IN INTERNATIONAL ARBITRATION** 
 
 
-
-Article 159 (2) (c) suggest that ADR can be used in all cases. Refer to the Judgment in 
-Mohammed Abdow vs Republic
+**Article 16 of UNCITRAL Model Law and Article 21 of UNCITRAL Rules of Arbitration**
 
 
-**JUDICIAL AUTHORITY**
-
-I. Judicial authority is derived from the people and vests in, and shall be exercised by, the courts 
-and tribunals established by or under this Constitution. 
+The arbitrator has the power to determine the validity of objections to his jurisdiction including those 
+objections relating to the existence and validity of the arbitration agreement. 
 
 
-II. In exercising judicial authority, the courts and tribunals shall be guided by the following 
-principles— 
+**Article 8 of the International Chambers of Commerce (ICC) Rules of Arbitration**
 
 
-a) justice shall be done to all, irrespective of status; 
+There is a two stage process for determining jurisdiction .If the validity or existence of an arbitration 
+agreement is challenged, once the court is satisfied as to the prima facie existence of such an agreement
+then any decision as to the arbitrator’s jurisdiction shall be taken by the arbitrators himself. 
 
 
-b) justice shall not be delayed; 
+Article 41 (1) of the International Centre for Settlement of Investment Disputes Convention (ICSID)
 
 
-c) alternative forms of dispute resolution including reconciliation, mediation, arbitration 
-and traditional dispute resolution mechanisms shall be promoted, subject to clause 
-(3); 
+States that the tribunal shall be the judge of its own competence. 
 
 
-d) justice shall be administered without undue regard to procedural technicalities; and 
-
-
-e) the purpose and principles of this Constitution shall be protected and promoted. 
-
-
-III. Traditional dispute resolution mechanisms shall not be used in a way that— 
-
-
-a) contravenes the Bill of Rights; 
-
-
-b) is repugnant to justice and morality or results in outcomes that are repugnant to justice 
-or morality; or 
-
-
-c) is inconsistent with this Constitution or any written law.
+**RATIONALE FOR THE DOCTRINE OF KOMPETENZ-KOMPETENZ** 
 
 
 
-Civil Procedure Act Section 59 and Order 46 with the issue of Arbitrability in Civil Matters only. 
+The assumption of many commentators that most challenges to the competence of an 
+arbitrator are in bad faith. 
 
 
-**Part VI - Special Proceedings**
+
+If dilatory tactics were permitted arbitration runs a risk of being perceived as an expensive 
+prelude to litigation. 
+
+
+Similarly parties lose an element of certainty in their litigation for an arbitrability issue, 
+beginning in arbitration may then be argued before High Court only to be returned to an 
+arbitrator. 
 
 
-Arbitration 
-
-59. All references to arbitration by an order in a suit, and all proceedings thereunder, shall be governed 
-in such manner as may be prescribed by rules. 
-
-**ORDER 46**
+
+The complexity and specialized nature of certain arbitral proceedings often lead parties to seek 
+arbitral rather than judicial dispute resolution in the first place. 
 
 
-**ARBITRATION UNDER ORDER OF A COURT AND OTHER ALTERNATIVE DISPUTE RESOLUTION** 
+
+Nevertheless there are many situations in which there is a genuine doubt as to the jurisdiction 
+of an arbitral tribunal .In these circumstances the initial reference of arbitrability issues to the 
+tribunal itself can be wasteful. 
 
 
-\[Order 46, rule 1.] Parties to a suit may apply for arbitration. 
+
+It should be noted however that courts can often actually complement and legitimize the 
+arbitral process e.g. a court may review a tribunal’s decision on a lack of jurisdiction decide it 
+was incorrect and commence new tribunal proceedings thereby favoring the reference to 
+arbitration. 
+
+
+
+More often a court may aid the process by appointing arbitrators ordering discovery or issuing 
+an order to compel arbitration, in these circumstances the court is encouraged to intervene as 
+opposed to being blamed for being too distrustful of arbitration. 
+
+
+
+Admittedly there must be some balance between intervention and co-operation. 
+
+
+**THE VARIOUS STAGES AT WHICH THE COURT MAY INTERVENE**
+
+
+**A) INTERIM COURT RULING ON ARBITRABILITY** 
+
+
+
+The most common approach is for the arbitrator to make an interim ruling during the 
+arbitral proceedings
+
+
+
+The approach allows the parties to know where they stand at the earliest opportunity 
+and prevents the loss of time and costs. This bolsters the argument that the tribunal 
+should rule on its arbitrability.
+
+
+
+The court may thereafter uphold or reverse such ruling. If the arbitral tribunal makes an 
+interim ruling it usually can but need not be appealed to the High Court.
+
+
+**B) STAY OF ARBITRAL PROCEEDINGS** 
+
+
+
+Interim rulings raise a parallel issue of whether the court can or should stay arbitral 
+proceedings until it rules on the validity of the interim ruling. 
+
+
+
+The Arbitration Act does not require the stay of arbitral proceedings pending a decision 
+on arbitrability.
+
+
+
+The result of staying arbitral proceedings until a court review is completed is usually a 
+delay. For this reason it is argued that arbitration should automatically come to a halt 
+merely because one of the parties challenges the jurisdiction of the arbitrator, 
+otherwise there would be a premium on unmeritorious challenges.
+
+
+
+Nevertheless there is no reason as to why the arbitral tribunal may not stay its own 
+proceedings pending the court’s ruling.
+
+
+
+Practically once an application is made to the High Court arbitrators do frequently stay 
+proceedings unless the purpose is clearly to cause delay.
+
+
+**C) IMMEDIATE INTERVENTION** 
+
+
+
+Legislation on arbitration usually provides for parties to challenge the jurisdiction of the 
+arbitral tribunal by recourse to a competent court when the arbitral process 
+commences.
+
+
+
+The party would then move for an order to halt the arbitration from proceeding.
+
+
+This ability to seek court review has given rise to proposal that the forum of the initial 
+proceeding should resolve the issue of jurisdiction first.
+
+
+
+Article 16 (3) of the UNCITRAL Model Law has one distinctive caveat to its Kompetenz￾Kompetenz provisions: time limitation on jurisdictional challenges to interim rulings.
+
+
+**Article 16 (3) of the UNCITRAL Model Law**
+
+
+“If the arbitral tribunal rules as a preliminary question that it has jurisdiction, any party may request, 
+within 30 days….the court to decide on the matter…… 
+
+
+
+The caveat is important in the sense that it attempts to vitiate the use of jurisdictional 
+challenges as an instrument of delay.
+
+
+
+Thus this language promotes immediate resolution so as to avoid a wasted arbitration 
+while attempting to minimize the use of objections for dilatory purposes.
+
+
+**D) WITH FINAL AWARD ON THE MERITS** 
+
+
+
+This approach involves postponing the review until the tribunal has given an award on 
+the merits.
+
+
+
+This may result is a waste of time and costs if it is ruled that the tribunal incorrectly 
+exercised its jurisdiction.
+
+
+
+The proponents of this approach look to keep interference to a minimum so that the 
+court ruling is less likely to influence the tribunal’s on the merits
+
+
+
+The risk of the influence of the court on a tribunal therefore may mean that a 
+postponement of the review is preferable especially if the facts on arbitrability are 
+closely intertwined with the merits of the case.
+
+
+
+Acknowledging these considerations the Arbitration Act has given maximum flexibility to 
+the parties themselves, allowing them to seek preliminary ruling, raise the objection to 
+the tribunal itself, or protest the matter to a court after the award has been rendered.
+
+
+
+Article 16 of the UNCITRAL Model Law has been captured in Section 6 and 17 of the Act.
+
+
+
+What this means is that an arbitral tribunal may rule on a plea either as a preliminary 
+question or in a final award on the merits. If the tribunal rules as a preliminary question 
+that it has jurisdiction any party may apply for the high court to finally decide the 
+matter. While such a request is pending, the arbitral tribunal may continue the arbitral 
+proceedings and make an award.
+
+
+**POWERS OF THE ARBITRATOR** 
+
+
+
+In addition to the powers to rule on their own jurisdiction and unless the parties agree 
+otherwise the Arbitration Act provides the arbitrator with the following powers:
+
+
+a) Vide Section 29 (3) –The power to decide the choice of law-where the parties 
+are not agreed on the choice of law the arbitral tribunal applies the law it 
+considers to be appropriate given all the circumstances of the dispute.
+
+
+b) Vide Section 21 (2)- The power to determine the place of arbitration-The 
+arbitrator may determine the place of arbitration. Such determination must 
+have regard to the circumstances of the case and the convenience of the 
+parties.
+
+
+c) Vide Section 12 (2) (a)- The power to appoint arbitrators-in arbitration with two 
+arbitrators already appointed by the parties the arbitrators may appoint a third 
+arbitrator. This power is available only where the parties have not agreed 
+otherwise.
+
+d) Vide Section 24 (1) –The power to determine the timetable for proceeding-The 
+arbitrator has the power where parties are not agreed to determine the 
+timetable for the filing of pleadings and documents. The arbitrator may also 
+refuse to amend pleadings where there is delay (Section 24 (3)). The tribunal 
+may also decide on the date on which arbitral proceedings will commence
+(Section 22).
+
+
+e) Vide Section 20 (2)- The power to make orders on the procedural and 
+evidentiary matters. Failing agreement by the parties, the arbitrator has the
+power to determine the conduct of the proceedings (In exercising such power 
+the Arbitrator must have regard to the desirability of avoiding unnecessary 
+delay and expense while at the same time affording the parties a fair and 
+reasonable opportunity to present their cases).Where parties are not agreed to 
+determine the language of proceedings (Section 23 (1)).The arbitral tribunal has 
+powers also to determine the admissibility,relevance,materiality and weight of 
+any evidence (Section 20 (3)).The arbitrator also has powers to decide whether 
+its going to be an oral hearing or documents only proceeding, unless the 
+parties agree otherwise (Section 25 (1).The arbitrator may also apply to High 
+Court for assistance in taking of the evidence.(Section 28).
+
+
+f) Vide Section 27 (1) (a) –The power to appoint experts or require expert 
+evidence to be provided to it. Unless otherwise agreed by the parties the 
+tribunal is able to appoint one or two more experts to report to it on specific 
+issues. A tribunal may also require a party to give the expert any relevant 
+information or to produce or provide access to any relevant documents, goods 
+or other property for inspection. (Section 27 (1) (b)). 
+
+
+g) Vide Section 18 (1) – The power to order interim measures of protection. The 
+tribunal when so requested by a party may order any party to make interim 
+measures of protection in respect of the subject matter of the dispute. The 
+tribunal may also require any party to provide security in connection with such 
+measure. With the 2009 Amendments now allow the arbitrator to order any 
+party to provide security in respect of any claim or amount in dispute (Section 
+18 (1) (b)).Notably the tribunal is also empowered to apply to the high court for 
+assistance in the exercise of these powers (Section 18 (2)-A party with approval 
+of the arbitral tribunal may also make such application for assistance.
+
+
+h) Vide Section 18 (1) (c)-The power to make orders for security for costs (brought 
+about by the 2009 amendments), they are also empowered to seek assistance 
+from the courts.
+
+
+i) Vide Section 26 (a)-The power to terminate proceedings where a claimant fails 
+to submit a Statement of Claim, the tribunal has the powers to terminate the 
+proceedings. Such powers however must be exercised with due regard to the 
+provisions on equal treatment that is each party must be given a fair and 
+reasonable opportunity to present their case.(See section 19 prior to the 
+amendment the arbitrator was required to give each party a “full opportunity” 
+of representing their case. Proceedings may also be terminated where the 
+claimant withdraws his claim (See Section 33 (2) (a) –This power may however 
+not be exercised when the respondent objects to the order and there is a 
+legitimate interest in obtaining a final settlement of the dispute .One obvious 
+example would be where there is a counter claim).The power is also exercised 
+where the parties agree to settle (See Section 33 (2) (b)-Due to the principle of 
+party autonomy the parties’ agreement to terminate proceedings would leave 
+the arbitrator with no choice but to terminate the proceedings. Such an 
+agreement would effectively terminate the arbitrators’ mandate. Or where the 
+tribunal finds that the continuation of the proceedings has for any other reason 
+become unnecessary or impossible.
+
+
+j) Vide Section 26 (b)- The power to proceed ex parte-The arbitrator may proceed 
+ex parte in two instances
+
+
+i. Where the respondent fails to communicate his statement of defence 
+within the agreed time frame. Whilst the arbitrator may proceed ex 
+parte he is not entitled to treat such failure as an admission of the 
+claimant’s allegations.
+
+
+ii. The second instance is where a party does not attend the hearing (See 
+Section 26 (c)).In this situation the arbitrator is entitled to continue the 
+proceedings and make an award on the evidence before it.(An 
+arbitrator is also entitled to make an award on the evidence before it 
+where a party fails to produce documentary evidence).
+
+
+k) Vide Section 27 (d)-The power to dismiss a claim this power is available to the 
+arbitrator where the claimant fails to prosecute his claim..The arbitrator may 
+also give directions with or without conditions for the speedy determination of 
+the claim.
+
+
+l) Vide Section 34 (a) (b)-The power to correct an award-The arbitrator may 
+correct any errors (computational, typographical or clerical) in his award either 
+on application of the parties or on his own motion (See Section 34 (3)). 
+
+
+m) Vide Section 32C-The power to award interest-The arbitrator may award 
+interest either in simple or compound.
+
+
+n) Vide Section 32 B (1)-The power to determine and apportion cost and expenses 
+(Taxation)-This is as a result of the 2009 amendments. Notably the arbitrator 
+also has powers to exercise a lien over the award until full payment of the fees 
+and costs are made. (See Section 32 B (3)). 
+
+ **THE ROLE OF THE COURTS IN ARBITRATION PROCEEDINGS-BY GITHU MUIGAI** 
+
+
+
+There are three key phases of the arbitral process permissible scope of court’s intervention 
+
+
+i. The Court’s role before the commencement of the arbitration process. 
+
+
+ii. Secondly its role during the pendency of the arbitration particularly by way of 
+considering the regularity and legality of the award 
+
+
+iii. Thirdly its enforcement if appropriate. 
+
+
+
+See the case of Coppe Lavalin SA/NV vs.Ken-Ren Chemicals and Fertilizers Limited \[1994] 2 ALL 
+ER 465
+
+
+**CASE: Coppe Lavalin SA/NV vs.Ken-Ren Chemicals and Fertilizers Limited \[1994] 2 ALL ER 465**
+
+
+The House of Lords drew a distinction which is relevant in this regard between three groups of measures 
+that involve courts in arbitration. 
+
+
+I. First are measures that involve purely procedural steps and which the arbitral tribunal cannot 
+order and/or enforce e.g issuing witness summons to a third party or stay of proceedings 
+commenced in breach of the arbitration agreement. 
+
+
+II. Measures meant to maintain the status quo like granting of interim injunction or orders for 
+preservation of the subject matter of the arbitration. 
+
+
+III. Lastly are such matters as give the award the intended effect by providing means of 
+enforcement of the award or challenging the same. 
+
+
+
+Under the Kenyan laws there are two types of arbitration proceedings 
+
+
+i. Those concluded under the Arbitration Act 1995 
+
+
+ii. Those concluded under the supervision of the court under Civil Procedure Act 
+
+
+
+The involvement of the court in both under both procedures is quite different. 
+
+
+**THE JURISDICTION OF THE COURT UNDER THE ARBITRATION ACT** 
+
+
+
+The scope of the Court’s intervention in the arbitral process under the Act is circumscribed by 
+the general principle set out in Section 10 of the Act.
+
+**10. Extent of court intervention**
+
+
+Except as provided in this Act, no court shall intervene in matters governed by this Act. 
+
+
+
+The limitation of the court’s intervention as stipulated in Section 10 of the Act was reiterated in 
+the case of Anne Mumbi Hinga vs. Victoria Njoki Gathara \[2009] eKLR
+
+
+
+The Act limits the role of the court to a few specified circumstances which are: 
+
+1. Determination of the enforceability of arbitration agreement. 
+2. Stay of court proceedings (Section 6) 
+3. Interim measures of protection (Section 7) 
+4. Appointment of Arbitrators (Section 12) 
+5. Termination of an arbitrator’s mandate (Section 15) 
+6. Determination of arbitrator’s jurisdiction (Section 17) 
+7. Assistance to the tribunal exercise powers conferred on it (Section 18) 
+8. Assistance in taking evidence (Section 28) 
+9. Setting arbitral awards (Section 35) 
+10. Enforcement of awards (Section 36 and 37) 
+11. Appeals (Section 39) 
+
+**1. Court Intervention before Commencement of Proceedings:** 
+
+
+a) Enforceability of the Arbitration Agreement 
+
+
+
+Where properly drafted the arbitration agreement normally contains both the agreement to 
+arbitrate and the procedure by which this is to be done. 
+
+
+
+In principle the breach of an agreement to arbitrate may give rise to a claim for damages but is 
+in practice unlikely that any loss would have been suffered other than the costs of applying to 
+the court for a stay. 
+
+
+
+The Doctrine of Separability expressed by section 17 (a) of the Act states that the arbitration 
+agreement is independent of the main contract and is treated as such in case of a dispute 
+arising, therefore even where a contract is alleged to have been procured fraudulently the 
+arbitration agreement may still be valid and capable of being performed. See Premium Nafta 
+Products Limited and Other vs. Fili Shipping Company Limited and Others \[2007] UKHL
+
+
+**CASE: Premium Nafta Products Limited and Other vs. Fili Shipping Company Limited and Others \[2007] UKHL**
+
+
+The House of Lords stated “The principle of separability enacted in Section 7 (which is in pari material to
+the Kenyan Section 17 (1) (a) means that the invalidity or recission of the main contract does not 
+necessarily entail the invalidity or recission of the arbitration agreement. The arbitration agreement 
+must be treated as “distinct agreement” and can be void or voidable only on the grounds which relate 
+directly to the arbitration…..” 
+
+
+
+See also the Kenyan Case (Court of Appeal) Adopt-A-Light vs. Magnate Ventures Ltd and 3 
+Others \[2009] eKLR
+
+
+**CASE: Adopt-A-Light vs. Magnate Ventures Ltd and 3 Others \[2009] eKLR**
+
+
+In this case the applicant (Adopt-A-Light) sought interim orders in the High Court under inter alia Section
+7 of the Arbitration Act restraining arbitrators from proceeding with the hearing of the arbitration in 
+respect of a contract between the applicant and the City Council of Nairobi. The interim measures were 
+to last until the High Court determined whether the arbitrator was seized of jurisdiction ,considering 
+that the 2nd and 3rd respondents were not parties to the agreement that formed the substratum of the 
+arbitration .The High Court declined to grant Application and ordered that the arbitration proceeds with 
+the involvement of the 2nd and 3rd respondent. The appellant appealed to the Court of Appeal. 
+
+
+The Court stated “In view of the elaborate provisions set out in section 17 of the Arbitration Act, we 
+doubt whether the learned judge could have made any such order. Under the section:”the arbitral 
+tribunal may rule on its own jurisdiction, including ruling on any objections with respect to the existence 
+or validity of the arbitration agreement and for that purpose 
+
+
+a) An arbitration clause which forms part of the contract shall be treated as an independent 
+agreement of the other terms of the contract. 
+
+
+b) A decision by the arbitral tribunal that the contract is null and void shall not invalidate the 
+arbitration clause. 
+
+It is clear under the section that an arbitrator has power to rule on the issue of his own jurisdiction and 
+on validity or otherwise of the agreement the subject of the arbitration and may even rule that the 
+contract is null and void”. 
+
+
+**b) Arbitrability** 
+
+
+
+Where any party raises the issue of whether or not a dispute has arisen, or whether the dispute 
+ought to proceed to arbitration, the issue then becomes one of interpretation of the contract 
+and in this respect the court has inherent jurisdiction to determine the matter. Even where the 
+parties have agreed that no action will be commenced until an award has been made i.e. that 
+arbitration is a condition precedent nothing would stop an action being commenced save that it 
+would be a defence that an award has yet to be made.
+
+
+
+If the issue is raised in the tribunal it has jurisdiction to determine the issue save for the fact an 
+aggrieved party can approach the court within 30 days in this case the court has powers to 
+review the determination. (Section 17 of the Act).
+
+
+
+Similarly the court also has powers to set aside an arbitral award
+
+
+i. If it is satisfied that the award dealt with a dispute not contemplated by or 
+
+
+ii. not falling within the terms of the reference to arbitration or
+
+
+iii. contains decisions on matters beyond the scope of the reference to arbitration
+
+
+
+Provided that if the decisions on matters referred to arbitration can be separated from those 
+not so referred only that part of the arbitral award which contains decisions on matters not 
+referred to arbitration may be set aside.(Section 35 of the Act). 
+
+
+**STAY PROCEEDINGS** 
+
+
+
+One of the most important interventions that the Court can make in aid of the arbitration 
+process is to stay proceedings filed before it, pending the setting up of an arbitral tribunal. As a 
+general rule Courts will not decline to assume jurisdiction over a matter merely because of the 
+existence of an arbitration agreement.
+
+
+
+There is also a duty on any of the parties to the arbitration agreement to object to the matter 
+proceeding in court. Upon this happening the court is seized of jurisdiction to stay the 
+proceeding arbitration. See the case of University of Nairobi vs. N.K Brothers Limited \[2009] 
+eKLR
+
+
+**CASE: University of Nairobi vs. N.K Brothers Limited \[2009] eKLR**
+
+
+The parties entered into a contract under which the respondent was to construct three separate entities 
+at one of the appellant’s campuses. The contract had an arbitration clause. A dispute arose as to the 
+authenticity of payments made by architects under the contracts and the appellant halted the payments 
+to the respondent. The respondent instituted a suit (vide a plaint) in Court to enforce the payments. The
+appellant entered appearance in the suit and immediately filed a Notice of Motion under a Certificate of 
+Urgency seeking stay of the suit and reference of the dispute to arbitration. 
+
+
+The High Court dismissed the application on the grounds that the authenticity of payments involved 
+Architect, not the respondent and not a “dispute” within the meaning of the arbitration clause, thus not 
+subject to arbitration. 
+
+
+The appellant appealed to the Court of Appeal ,which overruled the holding of the High Court on the ground that the issue of payment affected rights both of the respondent and appellant and so dell 
+within the definition of a “dispute” under the arbitration clause. The matter was referred to arbitration. 
+
+
+
+Where a suit is instituted by the plaintiff in disregard of a binding arbitration agreement clearly 
+designating an arbitral tribunal as the proper forum of resolving the dispute the power of the 
+court to stay pending proceedings may be revoked. 
+
+
+
+In this situation the defendant may apply to stay the court action unless he wishes to submit to 
+the court’s jurisdiction and repudiate the arbitration agreement. 
+
+
+
+While the court has no power to force parties into arbitration (Except under Order 45 of the Civil 
+Procedure Rules, Civil Procedure Act), it is obliged to uphold the arbitration agreement by 
+refusing audience to the plaintiff and referring the parties to their contractual dispute resolution 
+mechanism which is arbitration. 
+
+
+
+See the following case 
+
+
+**CASE: Joab Henry Onyango Omino vs Lalji Meghji Patel and Company Civil Appeal No.119 of 1997 
+Unreported**
+
+
+The court settled the above principle it stated as follows ' Once parties to anagreement have chosen to 
+determine their disputes or differences through a domestic forum other than resorting to the ordinary 
+courts of law, that choice should not be brushed aside 
+
+
+
+In addition where a court proceedings have been brought in breach of an arbitration agreement, 
+a stay of court proceedings may be sought in order to prevent concurrent proceeding. This 
+prohibition is also contained in Section 6 of Civil Procedure Act. 
+
+
+**Stay of suit.**
+
+6. No court shall proceed with the trial of any suit or proceeding in which the matter in issue is also 
+directly and substantially in issue in a previously instituted suit or proceeding between the same parties, 
+or between parties under whom they or any of them claim, litigating under the same title, where such 
+suit or proceeding is pending in the same or any other court having jurisdiction in Kenya to grant the 
+relief claimed. 
+
+
+Explanation.—The pendency of a suit in a foreign court shall not preclude a court from trying a suit in 
+which the same matters or any of them are in issue in such suit in such foreign court. 
+
+
+
+See Naizsons (K) Ltd vs. China Road and Bridge Corporation Kenya Limited \[Civil Appeal No 157 
+of 2000]
+
+
+**CASE: Naizsons (K) Ltd vs. China Road and Bridge Corporation Kenya Limited \[Civil Appeal No 157 of 2000]**
+
+
+Bosire J (as he was then) stated that “it is the policy of the law that concurrent proceedings before two
+or more fora is disapproved”. 
+
+
+Application to stay suit for purposes of referral of the dispute to arbitration. The defendant’s admission 
+of the jurisdiction of the court in a defense is a complete bar to the matter being referred to arbitration. 
+For a party to benefit from a stay of proceedings for purposes of referring a dispute to arbitration he ought to have taken action to initiate the arbitration. The court however has discretion whether or not 
+to grant the stay. Application for stay of proceedings for purposes of referral to arbitration must be 
+made before any steps are taken in the suit. The burden of proving that there was strong cause for stay 
+to be granted was upon the applicant. 
+
+
+
+On the other hand the defendant’s admission of jurisdiction of the court is a complete bar to the 
+matter being referred to arbitration. See Kisumuwalla Oil Industries Ltd vs. Pan Asiatic 
+Commodities PTE Limited and Another \[1997] eKLR
+
+
+**CASE: Kisumuwalla Oil Industries Ltd vs. Pan Asiatic Commodities PTE Limited and Another \[1997] eKLR**
+
+
+The Court of Appeal stated the principle as “The parties can of course expressly agree to ignore or 
+disregard the (arbitration) clause. They may also do so by conduct. Once the parties have submitted to 
+the jurisdiction of the court, they cannot blow hot and cold and subsequently without consent of each 
+other rely upon the condition precedent in the arbitration clause. By not filing an application for stay of
+the legal proceedings, the appellant has disentitled itself of clause 29 of the contract. 
+
+
+**Condition Precedent To The Granting of Stay of Proceedings** 
+
+
+
+Section 6 Provides 
+
+**6. Stay of legal proceedings**
+
+1. A court before which proceedings are brought in a matter which is the subject of an arbitration 
+   agreement shall, if a party so applies not later than the time when that party enters appearance 
+   or otherwise acknowledges the claim against which the stay of proceedings is sought, stay the 
+   proceedings and refer the parties to arbitration unless it finds— 
+   a. That the arbitration agreement is null and void, inoperative or incapable of being 
+   performed; or 
+   b. That there is not in fact any dispute between the parties with regard to the matters 
+   agreed to be referred to arbitration. 
+2. Proceedings before the court shall not be continued after an application under subsection (1) 
+   has been made and the matter remains undetermined. 
+3. If the court declines to stay legal proceedings, any provision of the arbitration agreement to the 
+   effect that an award is a condition precedent to the bringing of legal proceedings in respect of 
+   any matter is of no effect in relation to those proceedings. 
+
+
+
+As such the following conditions must exist before the Court grants a stay of proceedings 
+
+1. **Existence of a Valid Arbitration Agreement** 
+
+
+   
+   Before the Court can entertain an application for stay of proceedings it must 
+
+
+   a) Satisfy itself that a valid arbitration agreement exists
+
+
+   b) Satisfy itself that a dispute contemplated by that agreement has come into 
+   existence.
+
+
+   
+   If an agreement is null and void, inoperative or incapable of being performed then the Court 
+   lacks jurisdiction to stay the proceedings.
+
+   
+   When would the Court deem an arbitration agreement to be null and void? Principally this 
+   would be:
+
+
+   a) The case where the arbitration agreement was never entered into between the 
+   parties in the first place. OR 
+
+
+   b) Where it has become void due to intervening circumstances.
+
+
+   
+   In Kenya the courts have held an arbitration agreement to be null and void where the 
+   agreement purports to oust the jurisdiction of the Courts See:
+
+
+**CASE: Rawal vs The Mombasa Hardware Limited**
+
+
+The court of appeal held that arbitration clause does not oust or limit the jurisdiction of the court to 
+grant the reliefs sought by way of plaint. 
+
+
+
+When would the Courts hold an arbitration agreement to be inoperative or incapable of being 
+performed? The Courts in Kenya have held that the arbitration agreement cannot be enforced if 
+the parties have otherwise submitted to the jurisdiction of the Court; this may be as a result of 
+the defendant failing to seek a stay of proceedings at the appropriate time. 
+
+
+**CASE: Tononoka Steels Limited vs. Eastern and Southern Africa Trade and Development Bank** 
+
+
+The Court of Appeal stated that 
+“the original defendant instead of pleading as it did in paragraph 7 of the Defence that the Kenya Court 
+had no jurisdiction and the suit accordingly should be dismissed for want of jurisdiction, should have 
+made an application under Section 6 of the Arbitration Act 1995 for a stay of proceedings. No such 
+application was made in this case. The respondent followed a wrong procedure and it is manifest from 
+the record that Section 6 of the Arbitration Act was not referred to by counsel and is not referred to by 
+the learned trial judge in his ruling. Indeed it was not mentioned in the arguments on his appeal, but 
+being a matter of jurisdiction is clearly one which should now be taken. If an application had been made 
+at the proper time under section 6, it seems probable that the court would have been satisfied as to the 
+requisite matters set out in the section and would have made an order staying the proceedings. As 
+however no such application was made I am of the opinion that the other made should be quashed”. 
+
+**2. Existence of a Dispute between the Parties with Regard to the Matters Agreed to be referred to Arbitration** 
+
+
+
+The question of whether or not an arbitrable dispute exists between the parties is not as simple 
+as it may first appear. 
+
+
+
+Part of the complexity lies in the definition of a dispute within the context of each case. 
+
+
+
+The courts must be satisfied that a genuine controversy exists which the parties had intended to 
+resolve by way of arbitration. In law not every disagreement between the parties raises an 
+arbitrable controversy. For instances a mere refusal to pay upon claim which is otherwise not in 
+dispute does not necessarily give rise to an arbitrable dispute. See 
+
+
+**CASE: TM AM Construction Group (Africa) vs. Attorney General**
+
+
+The plaintiff opposed the application for stay inter alia on the basis that the Attorney General was in fact 
+making an application under Section 6 of the Arbitration Act as a delaying tactic as there was in fact not a dispute with regard to the matters agreed to be referred to arbitration. The Court held that a party 
+who is wholly unable to produce the most minute evidence to support an allegation of a dispute in 
+contract has absolutely no right to come to this court to seek a stay of proceedings and reference to 
+arbitration because he for the first time alleges that there is a dispute between the parties. The failure 
+of the appellant to tender evidence showing that there is in fact any dispute between the parties means
+that no basis has been established to show that a dispute in fact exists to justify staying the proceedings 
+and referring the parties to arbitration. 
+
+**3. Other Issues to be Considered by the Court** 
+
+
+
+Having satisfied itself that an arbitration agreement capable of being enforced exists and that a 
+dispute there under has arisen the Court must then turn to the other requirements of Section 6 
+(1).The provisions mandates that the application for stay of court proceedings and reference of 
+the parties to arbitration must be made:
+
+
+a) Not later than the time when the applicant enters appearance or
+
+
+b) Takes the appropriate procedural steps to acknowledge the legal proceedings 
+against that party or
+
+
+c) Takes any other steps in the proceedings
+
+
+
+See the following case 
+
+
+**CASE: Nelliwa Builders and Civil Engineers Ltd vs. Jacob Ngaru Solomon and 3 Others \[2004]eKLR**
+
+
+It was held that an application for stay of proceedings cannot be made after the applicant has made an 
+appearance or otherwise acknowledged the claim against which the stay of proceedings is sought; so 
+that the latest permissible time for making an application for stay of proceedings is the time that the 
+applicant enters an appearance. 
+
+
+An admission by the defendant of the jurisdiction of the court in a defence has been held to be 
+complete bar to the matter being referred to arbitration. 
+
+
+**THE COURT’S ROLE DURING ARBITRATION PROCEEDINGS** 
+
+1. Interim Measures of Protection before Arbitration 
+
+
+   
+   See Section 7 of the Act 
+
+**7. Interim measures by court**
+
+1. It is not incompatible with an arbitration agreement for a party to request from the High Court, 
+   before or during arbitral proceedings, an interim measure of protection and for the High Court 
+   to grant that measure. 
+2. Where a party applies to the High Court for an injunction or other interim order and the arbitral 
+   tribunal has already ruled on any matter relevant to the application, the High Court shall treat 
+   the ruling or any finding of fact made in the course of the ruling as conclusive for the purposes 
+   of the application. 
+
+
+
+In granting interim measures of protection the court does not thereby assume jurisdiction over 
+the matters to be resolved by the arbitral tribunal.
+
+
+It is therefore important to distinguish the courts jurisdiction from that of the arbitral tribunal as 
+the latter has its own powers to grant interim measures of protection under Section 18 of the 
+Act. 
+
+**18. Power of arbitral tribunal**
+
+1. Unless the parties otherwise agree, an arbitral tribunal may, on the application of a party— 
+
+
+   a) Order any party to take such interim measure of protection as the arbitral tribunal may 
+   consider necessary in respect of the subject matter of the dispute, with or without an 
+   ancillary order requiring the provision of appropriate security in connection with such a 
+   measure; or 
+
+
+   b) Order any party to provide security in respect of any claim or any amount in dispute; or 
+
+
+   c) Order a claimant to provide security for costs. 
+2. The arbitral tribunal or a party with the approval of the arbitral tribunal may seek assistance 
+   from the High Court in the exercise of any power conferred on the arbitral tribunal under 
+   subsection (1). 
+3. If a request is made under subsection (2) the High Court shall have, for the purposes of the 
+   arbitral proceedings, the same power to make an order for the doing of anything which the 
+   arbitral tribunal is empowered to order under subsection (1) as it would have in civil 
+   proceedings before that Court, but the arbitral proceedings shall continue notwithstanding that 
+   a request has been made and is being considered by the High Court. 
+
+
+   
+   The law discourages parties from making parallel applications before the arbitral tribunal and or 
+   the High Court. Section 7 (2) enjoins the court to adopt any ruling or finding on any relevant 
+   matter to the application as conclusive.
+
+   2. Court Assistance to Arbitral Tribunal to Enforce Orders For Interim Measures. 
+
+
+   
+   The arbitral tribunal is mandated by Section 18 to grant interim measures of protection as it may 
+   consider necessary in respect of the subject matter of the dispute.
+
+
+   
+   This power extends to requiring any party to provide security in connection with the measures it 
+   deems fit.
+
+
+   
+   In enforcing its orders under this section the arbitral tribunal may seek assistance from the High 
+   Court. As such application is pending arbitral proceedings continue.
+
+   3. Appointment of Arbitrators 
+
+
+
+The arbitration agreement will ordinarily specify the composition and mode of appointment of 
+the arbitral tribunal and hence court intervention in making the appointment is the exception to 
+the rule. 
+
+
+
+Nevertheless Section 12 (2) and (4) contemplates court involvement in the appointment of the 
+arbitral tribunal where 
+
+
+a) the parties are unable to agree on such appointment. 
+
+
+b) the party fails to cooperate in such appointment. 
+
+
+c) The third party institution which may be mandated by the arbitration agreement to appoint 
+the arbitrator fails to do so. 
+
+**12. Appointment of Arbitrators**
+
+1. No person shall be precluded by reason of that person’s nationality from acting as an arbitrator, 
+   unless otherwise agreed by the parties. 
+
+2. The parties are free to agree on a procedure of appointing the arbitrator or arbitrators and 
+   any chairman and failing such agreement— 
+
+
+   d) in an arbitration with three arbitrators, each party shall appoint one arbitrator and the 
+   two arbitrators so appointed shall appoint the arbitrator;
+
+
+   e) in an arbitration with two arbitrators, each party shall appoint one arbitrator; and 
+
+
+   f) in an arbitration with one arbitrator, the parties shall agree on the arbitrator to be 
+   appointed. 
+3. Unless the parties otherwise agree, where each of two parties to an arbitration agreement is to 
+   appoint an arbitrator and one party (“the party in default”)— 
+
+
+   d) has indicated that he is unwilling to do so; 
+
+
+   e) fails to do so within the time allowed under the arbitration agreement; or 
+
+
+   f) fails to do so within fourteen days (where the arbitration agreement does not limit the 
+   time within which an arbitrator must be appointed by a party), the other party, having 
+   duly appointed an arbitrator, may give notice in writing to the party in default that he 
+   proposes to appoint his arbitrator to act as sole arbitrator. 
+4. If the party in default does not, within fourteen days after notice under subsection (3) has 
+   been given— 
+
+
+   c) make the required appointment; and 
+
+
+   d) notify the other party that he has done so, the other party may appoint his arbitrator 
+   as sole arbitrator, and the award of that arbitrator shall be binding on both parties as 
+   if he had been so appointed by agreement. 
+5. Where a sole arbitrator has been appointed under subsection (4), the party in default may, upon 
+   notice to the other party, apply to the High Court within fourteen days to have the appointment 
+   set aside. 
+6. The High Court may grant an application under subsection (5) only if it is satisfied that there was 
+   good cause for the failure or refusal of the party in default to appoint his arbitrator in due time.
+7. The High Court, if it grants an application under subsection (5), may, by consent of the parties or 
+   on the application of either party, appoint a sole arbitrator. 
+8. A decision of the High Court in respect of a matter under this section shall be final and not be 
+   subject to appeal. 
+9. The High Court in appointing an arbitrator shall have due regard to any qualifications required of 
+   an arbitrator by the agreement of the parties and to such considerations as are likely to secure 
+   the appointment of an independent and impartial arbitrator and, in the case of a sole or third 
+   arbitrator, shall take into account the advisability of appointing an arbitrator of a nationality 
+   other than those of the parties. 
+
+**4. Termination of the Arbitrators Mandate** 
+
+
+
+The court can terminate the mandate of an arbitrator on application by a party where the 
+arbitrator
+
+
+a) Unable to perform the functions of his office or for any other reason fails to act without 
+undue delay or
+
+
+b) Withdraws from his office or
+
+
+c) Where the parties agree to the termination of the mandate
+
+
+
+See Section 15 of the Act 
+
+
+15. Failure or impossibility to act
+
+1. The mandate of an arbitrator shall terminate if— 
+
+
+a) he is unable to perform the functions of his office or for any other reason fails to conduct the 
+proceedings properly and with reasonable dispatch; or 
+
+
+b) he withdraws from his office; or 
+
+
+c) the parties agree in writing to the termination of the mandate. 
+
+2. If there is any dispute concerning any of the grounds referred to in subsection (1)(a), a party 
+may apply to the High Court to decide on the termination of the mandate. 
+
+3. A decision of the High Court under subsection (2) shall be final and shall not be subject to 
+appeal. 
+
+4. Where under this section or section 14(2), an arbitrator withdraws from his office or a party 
+agrees to the termination of the mandate of an arbitrator that shall not imply acceptance of the 
+validity of any ground referred to in this section or section 16(3). 
+
+**5. Review of the Arbitral Tribunal’s Ruling on its Jurisdiction** 
+
+
+
+The arbitral tribunal has discretion to rule on its own jurisdiction (Section 17) 
+
+
+
+Where the arbitral tribunal rules that it has jurisdiction any party aggrieved by the tribunal’s 
+ruling may apply to the court to decide the matters.
+
+
+
+Such application must be made within 30 days of the notice of ruling.
+
+**6. Court Assistance in Taking Evidence** 
+
+
+
+The Court may under Section 28 of the Arbitration Act assist the arbitral tribunal in taking 
+evidence.
+
+
+
+Such application may be by the arbitral tribunal or a party with the approval of the tribunal.
+
+
+
+Once such application is made the court may execute the request.
+
+
+
+There is discretion for the court to apply the rules of evidence.
+
+**28.  Court assistance in taking evidence**
+
+
+The arbitral tribunal, or a party with the approval of the arbitral tribunal, may request from the High 
+Court assistance in taking evidence, and the High Court may execute the request within its competence 
+and according to its rules on taking evidence. 
+
+
+**THE ROLE OF THE COURTS AFTER THE ARBITRATION PROCEEDINGS** 
+
+1. Appeals on a Question of Law Arising in Domestic Arbitration 
+
+
+
+Vide Section 39 of the Act-Parties in a domestic arbitration may agree to have appeals on 
+question of law arising in the course of the arbitration or in the award being subjected to an 
+appeal to the High Court. 
+
+39. Questions of law arising in domestic arbitration
+
+1. Where in the case of a domestic arbitration, the parties have agreed that— 
+
+
+   a) an application by any party may be made to a court to determine any question of law 
+   arising in the course of the arbitration; or 
+
+
+   b) an appeal by any party may be made to a court on any question of law arising out of the 
+   award,such application or appeal, as the case may be, may be made to the High Court 
+2. On an application or appeal being made to it under subsection (1) the High Court shall—
+
+
+   a) determine the question of law arising 
+
+
+   b) confirm, vary or set aside the arbitral award or remit the matter to the arbitral tribunal 
+   for re-consideration or, where another arbitral tribunal has been appointed, to that 
+   arbitral tribunal for consideration. 
+3. Notwithstanding sections 10 and 35 an appeal shall lie to the Court of Appeal against a decision 
+   of the High Court under subsection (2)— 
+
+
+   a) if the parties have so agreed that an appeal shall lie prior to the delivery of the arbitral 
+   award; or 
+
+
+   b) the Court of Appeal, being of the opinion that a point of law of general importance is 
+   involved the determination of which will substantially affect the rights of one or more of 
+   the parties, grants leave to appeal, and on such appeal the Court of Appeal may exercise 
+   any of the powers which the High Court could have exercised under subsection (2). 
+4. An application or appeal under this section shall be made within the time limit and in the 
+   manner prescribed by the Rules of Court applicable, as the case may be, in the High Court or the 
+   Court of Appeal. 
+5. When an arbitral award has been varied on appeal under this section, the award so varied shall 
+   have effect as if it were the award of the arbitral tribunal concerned.
+
+
+
+The court may either determine the question of law arising or confirm ,vary or set aside the 
+arbitral award or remit the matter to the arbitral tribunal for re-consideration or where another 
+tribunal has been appointed to the arbitral tribunal for consideration. 
+
+
+
+Unlike under the English Arbitration Act where an appeal to the High Court is as of right under 
+Kenyan law parties wishing to reserve their rights to appeal on a question of law must do so 
+expressly in the arbitration agreement. 
+
+
+
+An appeal to the Court on a point of law is not a review of the entire award as contemplated by 
+Section 35.The Court’s jurisdiction is limited to consideration of the issue of law raised and must 
+accept the facts as found by the arbitrator . 
+
+
+
+When an arbitral award has been varied on appeal the award so varied shall have effect as if it 
+were the award of the arbitral tribunal concerned. 
+
+**2. Setting Aside the Award** 
+
+**35. Application for setting aside arbitral award**
+
+1. Recourse to the High Court against an arbitral award may be made only by an application for 
+   setting aside the award under subsections (2) and (3). 
+2. An arbitral award may be set aside by the High Court only if— 
+
+
+   a) the party making the application furnishes proof— 
+
+
+   i. that a party to the arbitration agreement was under some incapacity; or 
+
+
+   ii. the arbitration agreement is not valid under the law to which the parties have 
+   subjected it or, failing any indication of that law, the laws of Kenya; or 
+
+
+   iii. the party making the application was not given proper notice of the 
+   appointment of an arbitrator or of the arbitral proceedings or was otherwise 
+   unable to present his case; or 
+
+
+   iv. the arbitral award deals with a dispute not contemplated by or not falling within 
+   the terms of the reference to arbitration or contains decisions on matters 
+   beyond the scope of the reference to arbitration, provided that if the decisions  
+   on matters referred to arbitration can be separated from those not so referred, 
+   only that part of the arbitral award which contains decisions on matters not 
+   referred to arbitration may be set aside; or 
+
+
+   v. the composition of the arbitral tribunal or the arbitral procedure was not in 
+   accordance with the agreement of the parties, unless that agreement was in 
+   conflict with a provision of this Act from which the parties cannot derogate; or 
+   failing such agreement, was not in accordance with this Act; or 
+
+
+   vi. the making of the award was induced or affected by fraud, bribery, undue 
+   influence or corruption; 
+
+
+   b) the High Court finds that— 
+
+
+   i. the subject-matter of the dispute is not capable of settlement by arbitration 
+   under the law of Kenya; or 
+
+
+   ii. the award is in conflict with the public policy of Kenya. 
+3. An application for setting aside the arbitral award may not be made after 3 months have 
+   elapsed from the date on which the party making that application had received the arbitral 
+   award, or if a request had been made under section 34 from the date on which that request had 
+   been disposed of by the arbitral award. 
+4. The High Court, when required to set aside an arbitral award, may, where appropriate and if so 
+   requested by a party suspend the proceedings to set aside the arbitral award for such period of 
+   time determined by it in order to give the arbitral tribunal an opportunity to resume the arbitral 
+   proceedings or to take such other action as in the opinion of the arbitral tribunal will eliminate 
+   the grounds for setting aside the arbitral award. 
+
+
+
+Vide Section 35 of the Act-The Court may on application of the party set aside an arbitration 
+award where the parties demonstrates that
+
+
+i. A party to the arbitration agreement was under some incapacity
+
+
+ii. The arbitration agreement is not valid under the law to which the parties have subjected 
+it or failing any indication of the law the law of Kenya (An arbitral award may be asset 
+aside where the High Court finds that the dispute is incapable of settlement by 
+arbitration under the law of Kenya. The Court will also set aside an award that is in 
+conflict with Kenya’s Public policy).See the following two cases:
+
+
+**CASE: Christ For All Nations vs. Apollo Insurance Co Ltd \[2001] KLR 483**
+
+
+The court discussed the defence of public policy against the enforcement of an arbitral awards. It held 
+that an award might conflict with Kenya’s public policy if it was either 
+
+
+a) Inconsistent with the Constitution or other laws of Kenya whether written or unwritten. 
+
+
+b) Inimical to the national interest of Kenya 
+
+
+c) Contrary to justice and morality 
+
+
+The court held that the second category included the interest of national defence and security, good 
+diplomatic relations with friendly nations and the economic prosperity of Kenya. The third category 
+includes considerations whether the award was induced by corruption or fraud or was founded on a 
+contract contrary to public morals. 
+
+
+**CASE: Glencore Grain Ltd vs. Grain Millers Ltd \[2002] KLR 1**
+
+
+The court held that the enforcement of an arbitral award which awarded compensation for a contract 
+the performance of which would have released onto the Kenyan market maize which had been certified as unfit for human consumption was contrary to public policy.
+
+
+iii. The party making the application was not given proper notice of the appointment of an 
+arbitrator or the arbitral proceedings or was otherwise unable to present his case.
+
+
+iv. The arbitral award deals with a dispute not contemplated by or failing within the terms 
+of reference to arbitration or contains decisions on matters beyond the scope of the 
+reference to arbitration, provided that if the decisions on matters referred to arbitration 
+can be separated from those not so referred only that part of the arbitral award which 
+contains decisions on matters not referred to arbitration may be set aside.
+
+
+v. The composition of the arbitral tribunal or the arbitral procedure was not in accordance 
+with the agreement of the parties, unless that agreement was in conflict with the 
+provision of the Act from which the parties cannot derogate; or failing such agreement 
+was not in accordance with the Act.
+
+
+vi. The High Court finds that
+
+
+a) The subject matter of the dispute is not capable of settlement by arbitration 
+under the Kenyan law.
+
+
+b) The award is in conflict with public policy of Kenya.
+
+
+
+An application for setting aside the arbitral award may not be made after 3 months have 
+elapsed from the date on which the party making that application had received the arbitral 
+award or if a request had been made under section 36 from the date on which that request had 
+been disposed of by the arbitral award.
+
+**3. Recognition and Enforcement of Awards** 
+
+
+
+Subject to Section 35 and 37 of the Act an arbitral award irrespective of the state in which it 
+was made shall be recognized as binding and upon application in writing to the High Court shall 
+be enforced as such. The party shall furnish the court with the duly signed original authenticated 
+copy of the award to the court.
+
+
+**CASE: Kundan Singh Construction Ltd vs. Kenya Ports Authority \[HCCC No.794 of 2003]**
+
+
+An application for recognition and enforcement of an arbitral award was struck out for failure to comply 
+with Section 36 (2) of the Arbitration Act. The Court found that there was not a duly authenticated 
+original arbitral award or a duly certified copy of it. Rather the court found that was not the court’s 
+record were photocopies of the arbitral award and arbitration agreement contrary to the requirements 
+of section 36 (2) of the Act which could only be waived upon application which had not been made. 
+
+**4. Refusal of Recognition or Enforcement of the Arbitral Award.** 
+
+
+
+See Section 37 of the Act 
+
+**37. Grounds for refusal of recognition or enforcement**
+
+1. The recognition or enforcement of an arbitral award, irrespective of the state in which it was 
+   made, may be refused only— 
+
+
+   a) at the request of the party against whom it is invoked, if that party furnishes to the High Court proof that—
+
+
+i. a party to the arbitration agreement was under some incapacity; or 
+
+
+ii. the arbitration agreement is not valid under the law to which the parties have 
+subjected it or, failing any indication of that law, under the law of the state 
+where the arbitral award was made; 
+
+
+iii. the party against whom the arbitral award is invoked was not given proper 
+notice of the appointment of an arbitrator or of the arbitral proceedings or was 
+otherwise unable to present his case; or 
+
+
+iv. the arbitral award deals with a dispute not contemplated by or not falling within 
+the terms of the reference to arbitration, or it contains decisions on matters 
+beyond the scope of the reference to arbitration, provided that if the decisions 
+on matters referred to arbitration can be separated from those not so referred, 
+that part of the arbitral award which contains decisions on matters referred to 
+arbitration may be recognized and enforced; or 
+
+
+v. the composition of the arbitral tribunal or the arbitral procedure was not in 
+accordance with the agreement of the parties or,failing any agreement by the 
+parties, was not in accordance with the law of the state where the arbitration 
+took place; or 
+
+
+vi. the arbitral award has not yet become binding on the parties or has been set 
+aside or suspended by a court of the state in which, or under the law of which, 
+that arbitral award was made; or 
+
+
+vii. the making of the arbitral award was induced or affected by fraud, bribery, 
+corruption or undue influence or 
+
+
+b) if the High Court finds that— 
+
+
+i. the subject-matter of the dispute is not capable of settlement by arbitration 
+under the law of Kenya; or 
+
+
+ii. the recognition or enforcement of the arbitral award would be contrary to the 
+public policy of Kenya. 
+
+2. If an application for the setting aside or suspension of an arbitral award has been made to a 
+court referred to in subsection (1) (a) (vi), the High Court may, if it considers it proper, adjourn 
+its decision and may also, on the application of the party, claiming recognition or enforcement 
+of the arbitral award, order the other party to provide appropriate security. 
+
+
+
+The recognition or enforcement of arbitral award irrespective of the state in which it was made 
+may be refused only At the request of the party against whom it is invoked if that party 
+furnishes to the High Court proof that:
+
+
+I. A party to the arbitration agreement was under some incapacity 
+
+
+II. The arbitration agreement is not valid under the law to which the parties have subjected 
+it or failing any indication of that law, the law of the state where the arbitral award was 
+made. 
+
+
+III. The party against whom the arbitral award is invoked was not given proper notice of the 
+appointment of an arbitrator or of the arbitral proceedings or was otherwise unable to 
+present his case
+
+
+IV. The arbitral award deals with a dispute not contemplated by or not falling within the 
+terms of reference to arbitration or contains decisions on matters beyond the scope of 
+the reference to arbitration provided that if the decisions on matters relent to 
+arbitration can be separated from those not so referred that part of the arbitral award which contains decisions on matters referred to arbitration may be recognized and 
+enforced.
+
+
+V. The composition of the arbitral tribunal or the arbitral procedure was not in accordance 
+with the agreement of the parties or failing any agreement by the parties, was not in 
+accordance with the law of the state where the arbitration took place.
+
+
+VI. The arbitral award has not yet become binding on the parties or has been set aside or 
+suspended by the court of the state in which or under the law of which that arbitral 
+award was made
+
+
+VII. If the High Court finds that:
+
+
+a) The subject matter of the dispute is not capable of settlement by arbitration 
+under the law of Kenya or
+
+
+b) The recognition or enforcement of the arbitral award would be contrary to the 
+public policy of Kenya.
+
+
+
+If an application for the setting aside or suspension of an arbitral award has been made to a 
+court referred to in subsection (1) (a) (vi) the High Court may if it considers it proper adjourn its 
+decision and may also on application of the party claiming recognition or enforcement of the 
+arbitral award order the other party to provide appropriate security.
+
+
+
+The criteria observed by Courts in setting aside the award of the arbitral tribunal under Section 
+35 of the Act and refusing to recognize or to enforce the award under Section 37 of the Act have 
+been spelt in two leading Court of Appeal decisions
+
+
+**CASE: Safaricom Limited vs. Ocean view Beach Hotel Limited and 2 Others \[2010] eKLR**
+
+
+Safaricom Ltd (applicant) entered into a lease agreement with Ocean View Beach Hotel (1ST Respondent) 
+over LR No.4709 Section 1 Mainland North, Mombasa for 9 years and 11 months. 
+
+
+The Lease Agreement had an arbitration clause. The lease would enable the applicant to erect on the 
+suit land tower antennae, a dish communication business. The 1st respondent ultimately refused to sign 
+the lease agreement because the 2nd respondent (Salim Sultan Moloo) was a charge over the suit land 
+and refused to consent to the lease. The 2nd respondent issued a notice to vacate to the applicant. 
+
+
+There was also a 3rd Respondent (one Alsai (K) Ltd) which claimed to have a registered lease over the 
+suit land and demanded that the applicant remove its communication tower and other apparatus from 
+the suit land. 
+
+
+The 2nd and 3rd respondents were not parties to the arbitration. Pending arbitration the applicant sought 
+preservatory orders (an injunction) from the High Court under Section 7 of the Arbitration Act. 
+
+
+The Court of Appeal Held that pursuant to section 39 (3) of the Arbitration Act; appeal lies to the Court 
+of Appeal when parties so agree and High Court grants leave to appeal to the Court of Appeal or the 
+Court of Appeal grants special leave to appeal. The jurisdiction of the Court of Appeal is circumscribed to
+determining questions of law arising in the course of arbitration and/or to confirm, vary or set aside 
+arbitral award or remit the matter to arbitral tribunal for reconsideration. 
+
+
+In absence of an agreement by the parties to apply to High Court any matter arising from the arbitration 
+or to appeal to High Court or the Court of Appeal, neither the High Court nor the Court of Appeal has the 
+jurisdiction to entertain the Application or the Appeal. The agreement to appeal against the arbitral award or to make an application to the High Court must be contained in the arbitration agreement itself.
+
+
+**CASE: Anne Mumbi Hinga vs. Victoria Njoki Gathara \[2009] eKLR**
+
+
+The vendor (respondent) vide an agreement dated 14th January 1998,agreed with the appellant to sell 
+the suit property to the appellant for Ksh.1.5M.The appellant paid Ksh 230,000 on execution of the 
+agreement and the balance of Ksh.1,270,000 was to be paid within 60 days of execution of the sale 
+agreement. Parties disagreed on the manner of the payment of the balance of the purchase price and 
+because the sale agreement had an arbitration clause, vide the arbitration, the Chairman of the Law 
+Society appointed a sole arbitrator. 
+
+
+After hearing and giving notice to the parties, the arbitrator made and published his award on 19th
+October 1999.The arbitrator found that the respondent had fully complied with the terms of the sale 
+agreement and that the appellant was in breach. After reading of the final award the arbitrator 
+forwarded copies of the award to the advocates for the parties and served the appellant with the notice 
+of filing the award in court. 
+
+
+The crux of the appeal was that the appellant had been notified of the date of the reading of the award 
+and that its advocate was not notified of the making of the award, Further the appellant contended that 
+a copy of the award was not availed to them. The appellant therefore sought to have the award struck 
+out or not to be enforced or recognized. The High Court dismissed the appeal dismissed the appeal and 
+found as a matter of fact both the notice of the making of the award and the application were duly 
+served as required. The appellant appealed to the Court of Appeal. 
+
+
+The Court of appeal held that the power of the High Court over an arbitral tribunal is exclusively 
+circumscribed in Section 35 and 37 of the Arbitration Act. 
+
+
+The Court further stated that Section 35 of the Arbitration Act bars any challenge of the arbitral award 
+even for a valid reason after 3 months from the date of delivery of the award…………Thus any 
+intervention by the Court of Appeal against the arbitral proceedings or the award can only be valid with 
+prior consent of the parties to the arbitration pursuant to section 39 (2) of the Arbitration .Even where 
+such consent is in existence the consent can only be on questions of law and nothing else. An appeal to 
+the Court of Appeal must be with leave of the High Court or special leave of the Court of Appeal. In 
+absence of all the foregoing preconditions to appealing to the Court of Appeal an appeal to the Court of 
+Appeal is improper and incompetent. 
+
+
+While commenting on the concept of finality of arbitral process, the Court of Appeal held that 
+permitting enhanced court review of arbitral awards opens the door to the “full bore” evidentiary 
+appeals that render informal arbitration merely a prelude to a more cumbersome and time consuming 
+judicial review process. Thus judicial review of the arbitral awards should be limited to specific grounds 
+listed in the statute. The appeal was thus struck out. 
+
+**COURT SUPERVISED ARBITRATION COURT ORDERED ARBITRATION UNDER ORDER 46, CIVIL PROCEDURE CODE** 
+
+
+
+Arbitration proceedings under Order 46 of the Civil Procedure Code are regarded as a court 
+supervised process.
+
+
+
+Thus the court is able to intervene to a greater extent than is provided for by the Arbitration Act.
+
+
+**ORDER 46:ARBITRATION UNDER ORDER OF A COURT AND OTHER ALTERNATIVE DISPUTE RESOLUTION**
+
+
+**\[Order 46, rule 1.] Parties to a suit may apply for arbitration.** 
 
 1. Where in any suit all the parties interested who are not under disability agree that any matter in 
-   difference between them in such suit shall be referred to arbitration, they may,at any time before 
-   judgment is pronounced, apply to the court for an order of reference.
+   difference between them in such suit shall be referred to arbitration, they may,at any time 
+   before judgment is pronounced, apply to the court for an order of reference. 
+
+
+   **\[Order 46, rule 2.] Appointment of arbitrator.** 
+2. The arbitrator shall be appointed in such manner as may be agreed upon between the parties. 
+
+
+   **\[Order 46, rule 3.] Form of order.** 
+3. (1) The court shall, by order, refer to the arbitrator the matter in difference which he is required 
+   to determine, and shall fix such time as it thinks reasonable for the making of the award, and 
+   shall specify such time in the order. 
+
+
+   (2) Where a matter is referred to arbitration, the court shall not, save in the manner and to the 
+   extent provided in this Order, deal with such matter in the suit. 
+
+
+   **\[Order 46, rule 4.] Provisions where two or more arbitrators.** 
+4. (1) Where the reference is to two or more arbitrators provision shall be made in theorder for a 
+   difference of opinion among the arbitrators — 
+
+
+   a) by the appointment of an umpire; or 
+
+
+   b) by declaring that, if the majority of the arbitrators agree, the decision of the majority 
+   shall prevail; or 
+
+
+   c) by empowering the arbitrators to appoint an umpire; or 
+
+
+   d) otherwise as may be agreed between the parties, or, if they cannot agree, as the 
+   courtmay determine. 
+
+
+   (2) Where an umpire is appointed, the court shall fix such time as it thinks reasonable for the 
+   making of his award in case he is required to act. 
+
+
+   **\[Order 46, rule 5.] Power to appoint arbitrator.** 
+5. (1) In any of the following cases, namely — 
+
+
+   a) where the parties cannot agree within thirty days with respect to the appointment of an 
+   arbitrator, or the person appointed refuses to accept the office of arbitrator; or 
+
+
+   b) where the arbitrator or umpire— 
+
+
+   i. dies; or 
+
+
+   ii. refuses or neglects to act or becomes incapable of acting; or 
+
+
+   iii. leaves Kenya in circumstances showing that he will probably not return at an 
+    early date; or
+
+
+   c) where the arbitrators are empowered by the order of reference to appoint an umpire 
+   and fail to do so, any party may serve the other or the arbitrators as the case may be 
+   with a written notice to appoint an arbitrator or umpire. 
+
+
+   (2) If, within seven clear days after such notice has been served or such further time as the court 
+   may in each case allow, no arbitrator or no umpire is appointed, as the case may be, the court 
+   may, on application by the party who gave the notice, and after giving the other party an 
+   opportunity of being heard, appoint an arbitrator or umpire, or make an order superseding the 
+   arbitration, and in such case shall proceed with the suit. 
+
+
+   **\[Order 46, rule 6.] Power of arbitrator or umpire appointed by court.** 
+6. Every arbitrator or umpire appointed under rule 4 or rule 5 shall have the like powers as if his 
+   name had been inserted in the order of reference. 
+
+
+   **\[Order 46, rule 7.] Summoning witnesses and default.** 
+7. (1) The court shall issue the same processes to the parties and witnesses whom the arbitrator or 
+   umpire desires to examine as the court may issue in suits tried before it. 
+
+
+   (2) Persons not attending in accordance with such process or making any other default, or 
+   refusing to give their evidence, or are guilty of any contempt to the arbitrator or umpire during 
+   the investigation of the matters referred, shall be subject to the like disadvantages, penalties, 
+   and punishments, by order of the court on the representation of the arbitrator or umpire, as 
+   they would incur for the 111cc offences in suits tried before the court. 
+
+
+   **\[Order 46, rule 8.] Extension of time for making award.** 
+8. (1) The parties may, by filing an agreement in writing, extend the time for the making of the 
+   award, whether or not at the date of the agreement time has expired, and whether or not an 
+   award has been made since the expiry of the time allowed. 
+
+
+   (2) On application made by a party, arbitrator or umpire on notice, the court may either extend 
+   the time for the making of the award, whether or not at the date of the application time has 
+   expired, and whether or not an award has been made since the expiry of the time allowed, or 
+   make an order superseding the arbitration in which case it shall proceed with the suit. 
+
+
+   **\[Order 46, rule 9.] Where umpire may arbitrate in lieu of arbitrators.** 
+9. Where an umpire has been appointed he may enter on the reference in the place of the 
+   arbitrators — 
+
+
+   a) if they have allowed the appointed time to expire without making an award, or 
+
+
+   b) if they have delivered to the court or to the umpire a notice in writing stating that they 
+   cannot agree. 
+
+
+   **\[Order 46, rule 10.] Award to be signed, dated and filed.** 
+10. Where an award in a suit has been made, the persons who made it shall sign it, date it and cause 
+    it to be filed in court within fourteen days together with any depositions and documents which 
+    have been taken and proved before them. 
+
+    **\[Order 46, rule 11.] Time for reading award may be fixed.**
+11. (1) The registrar shall within fourteen days of filing of the award notify the parties of such filing 
+    and the notice shall specify a date and time for reading the award. 
+
+
+    (2) The award shall be read within thirty days of the notice. 
+
+
+    (3) On the date and at the time fixed by the notice the award shall be read by the registrar to 
+    such of the parties as are present. 
+
+
+    **\[Order 46, rule 12.] Statement of special case by arbitrators or umpire.** 
+12. Upon any reference by an order of the court, the arbitrator or umpire may, and shall if so 
+    directed by the court, state the award as to the whole or any part thereof in the form of a 
+    special case for the opinion of the court, and the court shall deliver its opinion thereon, and shall 
+    order such opinion to be added to and form part of the award. 
+
+
+    **\[Order 46, rule 13.] Costs of arbitration.** 
+13. The court may make such order as it thinks fit in respect of the costs of an arbitration save to 
+    the extent to which an award of costs has been properly made by the arbitrator. 
+
+
+    **\[Order 46, rule 14.] Power to modify or correct award.** 
+14. The court may modify or correct an award— 
+
+
+    a) where it appears that a part of the award is upon a matter not referred to arbitration 
+    and such part can be separated from the other part and does not affect the decision on 
+    the matter referred; 
+
+
+    b) where the award is imperfect in form, or contains an obvious error which can be 
+    amended without affecting such decision; or 
+
+
+    c) where the award contains a clerical mistake or an error arising from an accidental slip or 
+    omission. 
+
+
+    **\[Order 46, rule 15.] Power to remit for reconsideration.** 
+15. (1) The court may remit an award, or any other matter referred to arbitration, for 
+    reconsideration by the same arbitrator or umpire upon such terms as it thinks fit 
+
+
+    a) where the award has left undetermined any of the matters referred to arbitration, or 
+    where it determines any matter not referred to arbitration, unless such matter can be 
+    separated without affecting the determination of the matters referred; 
+
+
+    b) where the award is so indefinite as to be incapable of taking effect; or 
+
+
+    c) where an objection to the legality of the award is apparent on the face of it. 
+
+
+    (2) The order remitting the award shall state the time within which it shall be reconsidered, and 
+    rule 8 shall apply to such reconsideration as it applies to an award. 
+
+
+    **\[Order 46, rule 16.] Grounds for setting aside award.** 
+16. (1) The court may set aside an award on the following grounds only — 
+
+
+    a) corruption or misconduct of the arbitrator or umpire; or 
+
+
+    b) that either party has fraudulently concealed any matter which he ought to have disclosed, or has wilfully misled or deceived the arbitrator or umpire.
+
+
+    (2) An Application under this rule shall be served on the arbitrator or umpire. 
+
+
+    (3) Where an award is set aside under this rule the court shall supersede the arbitration and 
+    shall proceed with the suit. 
+
+
+    **\[Order 46, rule 17.] Time for application.** 
+17. An application may be made under rules 13, 14, 15 and 16 within thirty days of receipt by the 
+    applicant of notice of the filing of the award under rule 10 or, where a date for reading the 
+    award has been fixed by the court under rule 11 within thirty days of that date. 
+
+
+    **\[Order 46, rule 18.] Judgment on award.** 
+18. (1) The court shall on request by any party with due notice to other parties enter judgment 
+    according to the award — 
+
+
+    a) when no application has been made within the time allowed by rule 17; or 
+
+
+    b) when an application under rules 13, 14 or 16 has been heard and determined and no 
+    other application has been made within the time allowed by rule 17; or 
+
+
+    c) when an application under rules 14, 15 and 16 has been heard and refused and no leave 
+    to appeal against such refusal has been granted within fourteen days of that refusal. 
+
+
+    (2) Upon the judgment so entered a decree shall follow and no appeal shall lie from such decree 
+    except in so far as the decree is in excess of, or not in accordance with the award. 
+
+
+    (3) Order 49, rule 2 shall apply to the entry of judgment under sub-rule (1). 
+
+
+    **\[Order 46, rule 19.] Forms.** 
+19. Form Nos. 28 to 32 of Appendix A shall be used for the respective purposes therein mentioned. 
+    \[Order 46, rule 20.] Alternative dispute resolution. 
+20. (1) Nothing under this order may be construed as precluding the court from adopting and 
+    implementing, of its own motion or at the request of the parties, any other appropriate means 
+    of dispute resolution (including mediation) for the attainment of the overriding objective 
+    envisaged under sections 1A and lB of the Act. 
+
+
+    (2) The court may adopt an alternative dispute resolution and shall make such orders or issue 
+    such directions as may be necessary to facilitate such means of dispute resolution. 
+
+
+    (3) Where a court mandated mediation adopted pursuant to this rule fails, the court shall 
+    forthwith set the matter down for hearing and determination in accordance with the Rules. 
 
 
 
-The opposition of ADR especially in criminal matters is well documented see (Owen Fiss 
-Article).He argues that arbitration may achieve the peace but the society will be left without a 
-remedy. 
+From Order 46 of the Civil Procedure Rules above the Court is empowered to do the following 
+under Court Supervised arbitration 
+
+1. Appoint of the arbitrator upon agreement of the parties 
+2. Appointment of arbitrator in the following circumstances 
+
+
+   a) Where the parties can not agree within reasonable time 
+
+
+   b) Where the arbitrator or umpire 
+
+
+   i. Dies 
+
+
+   ii. Refuses or Neglects or incapable of acting 
+
+   iii. Leaves Kenya and may not return 
+3. Appointment of two or more arbitrators or umpire 
+4. Summon witnesses is the arbitrator requests for assistance 
+5. Extension of the time for making award if requested in writing by the parties 
+6. Fixing of the time for making the award. 
+7. Statement of special case by arbitrator or umpire 
+8. Make orders for cost 
+9. Modify or correct the award 
+
+
+   a) Where the award appears to be for matters not referred to arbitration 
+
+
+   b) The award is in imperfect form 
+
+
+   c) Where the award contains clerical mistakes and omissions 
+10. Remit the award for reconsideration 
+
+
+    a) Where the award has left undetermined any matters referred to arbitration. 
+
+
+    b) Where the award is indefinite as to be incapable of taking effect. 
+
+
+    c) Where an objection to the legality of the award is apparent on the face of it. 
+11. Set aside the award 
+
+
+    a) Due to corruption or misconduct of the arbitrator or umpire 
+
+
+    b) Either party fraudulently concealed any matter which he ought to have disclosed or has 
+    willfully misled or deceived the arbitrator. 
+12. Enter judgment according to the award 
+
+
+    a) When no application has been made within 30 days of receipt by the applicant of notice of 
+    the filing of the award. 
+
+
+    b) When an application to determine the cost of arbitration, set aside an award or remit an 
+    award for reconsideration has been heard and determined and no other application has 
+    been within 30 days of receipt by the applicant of notice of the filing of the award. 
+
+
+    c) When every application to determine the cost of arbitration, set aside an award or remit an 
+    award for reconsideration has been heard and refused and no leave to appeal against any 
+    such refusal has been granted within 14 days of the refusal. 
+
+
+    
+    Upon the judgment so entered a decree shall follow and no appeal shall lie from such decree 
+    except in so far as the decree is in excess of or not in accordance with the award. 
+
+    **CLASS NOTES** 
 
 
 
-Section 88 of the Consumer Protection Act 46 of 2012 specifically declares that any clause that 
-seeks to oust the jurisdiction of the High Court in consumer related dispute would be invalid. 
-
-**THE JURISDICTION AND POWER OF THE ARBITRATOR (By Mohammed Nyaoga**) 
+The process of Arbitration is within the party’s’ power.
 
 
 
-In the context of arbitration jurisdiction refers to the power of the arbitrator to make decisions 
-that are binding on the parties to a contract.
+The Arbitral Tribunal must ensure that his appointment is proper and prima facie he has 
+jurisdiction over the process.
 
 
 
-Given the consensual nature of arbitration it is important that the jurisdiction of the arbitrator is 
-understood by the disputants and is properly defined by either the arbitral tribunal or court of 
-law.
+He can do this by checking or if any of the parties raises any doubt then the arbitrator should:
+
+
+i. Have the challenge formulated clearly in writing.
+
+
+ii. He could ask the partys’ to clearly agree to confer jurisdiction upon him or her.
+
+
+iii. If they don’t agree the arbitrator can make a ruling on his jurisdiction.
+
+
+**JURISDICTION OF THE ARBITRAL TRIBUNAL** 
+
+
+**a) CHECKING JURISDICTION** 
 
 
 
-In Kenya and most of the common law countries it is well settled that lack of jurisdiction on the 
-part of the arbitral tribunal renders proceedings invalid. And arbitral awards have been set aside 
-where courts have adjudged that the arbitral tribunal either exceeded its powers by making 
-arbitral determination on matters canvassed before it or rendered an award seeking to bind 
-persons not party to arbitration.
-
-
-**TYPES OF JURISDICTION** 
+If the arbitrator is chosen by the party’s he will check the agreement and other documents.
 
 
 
-There are various types of jurisdiction that are recognized e.g 
-
-
-a) Jurisdiction Determined by the Parties 
-
-
-
-It is well settled that only parties to the arbitration agreement can consent to 
-arbitration.
+If the appointment is by a 3rd party e.g Institution the arbitrator should ensure that the terms of 
+the Arbitration Agreement are correct.
 
 
 
-See Structural Construction Company Limited vs International Islamic Relief \[2006] 
-eKLR
-
-
-**CASE: Structural Construction Company Limited vs International Islamic Relief \[2006] eKLR**
-
-
-The High Court of Kenya declined to enforce an award against a party that had not participated in the 
-arbitral proceedings. The Court held that the arbitral tribunal has no power to make an award that binds 
-third parties. 
-
-
-b) Jurisdiction Determined by the Subject Matter of the Dispute 
+The arbitrator should check whether there are time limits and whether the appointment is 
+within the time limit. This is done by looking at the relevant statute and the limitation of actions 
+statute or the arbitration statute).Normally state bodies have a shorter time limit than other 
+bodies or private institutions.
 
 
 
-The jurisdiction of the arbitral is also limited to the dispute referred to the tribunal.
+The arbitrator will check whether there are any special terms on the scope or authority on the 
+agreement.
 
 
 
-The subject matter of the dispute is contained in the arbitration agreement which may 
-either be a substantive agreement or clause in the commercial agreement. See the 
-significance of subject matter in Blue Limited vs. Jaribu Credit Traders Limited \[2008] 
-eKLR
+It is highly desirable that any issue of jurisdiction is dealt with in the earliest time possible.
 
 
-**CASE: Blue Limited vs. Jaribu Credit Traders Limited [2008**] eKLR
-
-
-The court emphasized that an arbitration clause operates as distinct contract.It creates an obligation to 
-the contracting parties to arbitrate 
-
-
-c) Jurisdiction Determined by Reference to Territory (Section 2 and 3 of the Act) 
+**b) CONTESTING JURISDICTION** 
 
 
 
-Jurisdiction may also be determined by reference to territory. 
+The jurisdiction of the arbitral tribunal can be contested on several grounds
+
+
+i. The agreement is invalid
+
+
+ii. The subject matter is arbitrable or not (The issue of arbitrability)
+
+
+iii. Whether the tribunal meets the minimum qualification 
+
+
+iv. Whether the dispute is within the scope of arbitration agreement. 
+
+
+v. Whether there is a dispute at all to be arbitrated. 
+
+
+vi. Conflict of interest with regard to the tribunal or any member of the tribunal. 
+
+
+**PRINCIPLES OF JURISDICTION** 
 
 
 
-The arbitration Act recognizes “International arbitration” where 
+Two principles that come out of the arbitral tribunal when dealing with the issue of jurisdiction 
+are
 
-
-a) Parties are no resident in Kenya 
-
-
-b) The seat of the tribunal is outside the country 
-
-
-c) The place where the obligation will be substantially be performed is outside 
-Kenya. (Section 2 (domestic) and Section 3 (International) 
+1. **SEPARABILITY** 
 
 
 
- Parties may also expressly agree to have the dispute relate to more than one state. 
-
-**GROUNDS FOR CHALLENGING THE JURISDICTION OF THE ARBITRAL TRIBUNAL** 
+It may be stated for the purpose of determining the jurisdiction the arbitration agreement is a 
+separate and independent of the underlying agreement.
 
 
 
-Parties may base their objection on a wide range of grounds common grounds are 
+The arbitration agreement can be separated from the main agreement and separated from the 
+main contract.
 
-1. Procedure 
-
-
-   
-   A party may allege that an essential step has not been taken before the appointment of 
-   an arbitrator.
+**2. KOMPENTENZ-KOMPENTENZ** 
 
 
-   
-   Other arbitration clauses may provide for compulsory mediation to precede arbitration.
+
+This is based on the German word for the same principle.
 
 
-   
-   Others may provide for issuance of mandatory notices.
+
+The arbitral tribunal has power to rule on its own jurisdiction.
 
 
-   
-   Courts will likely enforce such requirements if they are part of the arbitration 
-   agreement.
-2. Invalidity of Arbitration Agreement 
-   
-   A party may contend that the Arbitration agreement is not binding due to the existence 
-   of vitiating factors such as fraud, misrepresentation, mistake, undue influence etc.
-   
-   However the doctrine of separability may render such objections invalid (in so far as the 
-   objection on jurisdiction are based on the validity of the underlying contract, the 
-   arbitration clause cannot be invalidated).
-   
-   However if there is overwhelming evidence that the arbitration agreement or award 
-   was procured by fraud, courts of law are more likely than not to declare the arbitration 
-   process a nullity.
-   
-   See the American Case of Medina vs. Foundation Reserve Insurance Co.Inc
-   CASE
-   Medina vs. Foundation Reserve Insurance Co.Inc
-   The Supreme Court of New Mexico vacated an arbitration award and ordered a rehearing before a new 
-   panel of arbitrators on the ground that the award was procured by Medina’s Fraud, corruption, and 
-   undue means. The court explained the issues as follows: 
-   “Substantial evidence in the record supports the district court’s findings of fact and application of law,
-   taking all evidence in the light most favorable to upholding the arbitration award…substantial evidence 
-   is that evidence which is relevant and which a reasonable mind could accept as adequate to support a 
-   conclusion”. 
-3. Limitation 
-   
-   Objections may also be raised on the grounds that the reference to arbitration is time –
-   barred.
-   
-   Contractual time limits are usually strictly applied. However parties can extend the 
-   prescribed timelines by mutual agreement.
-   
-   See Sebhan Enterprises vs.Westermount Power (Kenya) Limited \[HCCC No.239 of 2005]
-   CASE
-   Sebhan Enterprises vs.Westermount Power (Kenya) Limited \[HCCC No.239 of 2005]
-   The High Court dismissed an application by a party who sought to challenge the award of the arbitral 
-   tribunal on the grounds that it lacked jurisdiction to determine the dispute, the reference to the 
-   arbitration having been made out of the contractually prescribed time limits. 
-   Page81
-   ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-   THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-4. Partiality and Competence of the Arbitral Tribunal 
-   
-   Some parties have lodged challenges based on the partiality and competence of the 
-   arbitral tribunal; such challenges are made even when both parties have participated in 
-   the appointment of the arbitrator.
-   
-   However there may be situations where the arbitral tribunal though voluntarily 
-   appointed by the parties, display partiality during the course of proceedings.
-   
-   Conflicts of interest may also arise which were not known or disclosed prior to the 
-   appointment.
-5. Jurisdiction 
-   
-   Some parties have successfully challenged the conduct of the arbitration on the grounds 
-   that the arbitrator acted outside the scope of his terms of reference.
-   
-   See the following three cases.
-   CASE
-   Mairi vs. Ngonyoro “B” and Another \[1986] KLR 488
-   Where it was stated that the arbitral tribunal must finalize the arbitral proceedings within the time 
-   prescribed .The legal requirements as to time of completing the award has since then been consistently 
-   applied by the Courts in Kenya. 
-   CASE
-   Nyangau vs Nyakwara \[1986] KLR
-   The Court of Appeal affirmed the decision in Mairi vs. Ngonyoro “B” and Another held that in 
-   arbitration proceedings conducted under order of the court (Order 46 of CPR 2010) the arbitrator must 
-   act within the stipulated time or extended by agreement. In this case the Superior Court had ordered 
-   the arbitration to be conducted within 90 days. 
-   The tribunal did not comply with the order and did not seek an extension of time. The Court of Appeal 
-   upheld the Superior Court’s decision to set aside the award on the grounds that the arbitrator acted 
-   outside the terms of reference. The Court of Appeal said :”It is clear that if an arbitrator was to conduct
-   the arbitration process outside the time set by the court or even if he has to file an award outside the 
-   time specified, the proceedings or the award would be a nullity”. 
-   CASE
-   M-Link Communications Company Limited vs. Communications Commission of Kenya and Another
-   Fred Ochieng J in enforcing strict requirements as to time held as follows 
-   “Since the time for the arbitration proceedings lapsed on 15th December 2002 it would not be possible 
-   for the arbitrators to conduct any proceedings until and unless the parties consented to extend time 
-   through a written agreement, alternatively until and unless the court did extend the period. 
-6. No Dispute to Refer to Arbitration 
-   
-   The jurisdiction of the arbitrator may also be challenged on the grounds that no dispute 
-   ha arisen to refer the matter to arbitration or that the dispute is not under purview of 
-   the arbitration agreement. 
-   
-   Disputes like this raises questions of fact and are best resolved by interpretation of the 
-   arbitration agreemet. 
-   Page82
-   ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-   THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-   POWERS OF THE ARBITRAL TRIBUNAL TO RULE ON THE QUESTION OF ITS JURISDICTION 
-   
-   The right of an arbitral tribunal to rule on its own jurisdiction is generally accepted through out 
-   the world.
-   
-   It is normally captured in the doctrine of Kompetenz-Kompetenz. 
-   
-   In Kenya this is captured by Section 17 of the Act. 
-7. Competence of arbitral tribunal to rule on its jurisdiction
-8. The arbitral tribunal may rule on its own jurisdiction, including ruling on any objections with 
+
+Section 17 (1) of the Arbitration Act provides that the Arbitral Tribunal may rule on its own
+jurisdiction including a ruling on any objection with regard to the existence or validity of the 
+Arbitration Agreement .
+
+
+1. Competence of arbitral tribunal to rule on its jurisdiction
+2. The arbitral tribunal may rule on its own jurisdiction, including ruling on any objections with 
    respect to the existence or validity of the arbitration agreement, and for that purpose— 
-   a) an arbitration clause which forms part of a contract shall be treated as an agreement 
+   c) an arbitration clause which forms part of a contract shall be treated as an agreement 
    independent of the other terms of the contract; and 
-   b) a decision by the arbitral tribunal that the contract is null and void shall not itself invalidate 
+   d) a decision by the arbitral tribunal that the contract is null and void shall not itself invalidate 
    the arbitration clause. 
-9. A plea that the arbitral tribunal does not have jurisdiction shall be raised not later than the 
+3. A plea that the arbitral tribunal does not have jurisdiction shall be raised not later than the 
    submission of the statement of defence, however, a party is not precluded from raising such a 
    plea because he has appointed, or participated in the appointment of, an arbitrator. 
-10. A plea that the arbitral tribunal is exceeding the scope of its authority shall be raised as soon as 
-    the matter alleged to be beyond the scope of its authority is raised during the arbitral 
-    proceedings. 
-11. The arbitral tribunal may, in either of the cases referred to in subsection (2) or (3) admit a later 
-    plea if it considers the delay justified. 
-12. The arbitral tribunal may rule on a plea referred to in subsections (2) and (3) either as a 
-    preliminary question or in an arbitration award on the merits. 
-13. Where the arbitral tribunal rules as a preliminary question that it has jurisdiction, any party 
-    aggrieved by such ruling may apply to the High Court, within 30 days after having received 
-    notice of that ruling, to decide the matter. 
-14. The decision of the High Court shall be final and shall not be subject to appeal. 
-15. While an application under subsection (6) is pending before the High Court the parties may 
-    commence, continue and conclude arbitral proceedings, but no award in such proceedings shall 
-    take effect until the application is decided and such award shall be void if the application is 
-    successful. 
-    
-    The power of the arbitral tribunal to decide on its own jurisdiction is made legally possible in a 
-    number of ways: 
-    i. Firstly the fact that the arbitration process is inherently consensual means that parties 
-    can expressly confer jurisdiction on the arbitrator to determine the jurisdiction of the 
-    tribunal. 
-    ii. Secondly the concept of separability, dilatory tactics would allow parties to use 
-    allegations of contract invalidity to delay arbitration until courts ruled on whether a 
-    valid contract of arbitration existed. Under the doctrine of separability the reference to 
-    arbitration remains intact unless the allegations are directed specifically towards the 
-    invalidity of the arbitration clause. 
-    
-    Incorporation of the doctrine of Kompetenz-Kompetenz in Section 17 of the Act in clear and 
-    succinct terms has reduced the number of disputes that seek to challenge the application of the 
-    
-    The High Court recognized and applied the doctrine in the case of Kamconsult Limited vs 
-    Telkom Kenya and Another \[2001] 2 EA 574 (CCK)
-    Page83
+4. A plea that the arbitral tribunal is exceeding the scope of its authority shall be raised as soon as 
+   the matter alleged to be beyond the scope of its authority is raised during the arbitral 
+   proceedings. 
+5. The arbitral tribunal may, in either of the cases referred to in subsection (2) or (3) admit a later 
+   plea if it considers the delay justified. 
+6. The arbitral tribunal may rule on a plea referred to in subsections (2) and (3) either as a 
+   preliminary question or in an arbitration award on the merits. 
+7. Where the arbitral tribunal rules as a preliminary question that it has jurisdiction, any party 
+   aggrieved by such ruling may apply to the High Court, within 30 days after having received 
+   notice of that ruling, to decide the matter. 
+8. The decision of the High Court shall be final and shall not be subject to appeal. 
+9. While an application under subsection (6) is pending before the High Court the parties may 
+   commence, continue and conclude arbitral proceedings, but no award in such proceedings 
+   shall take effect until the application is decided and such award shall be void if the application 
+   is successful. 
+   
+   Hence Section 17 (1) for that purpose
+   a) An arbitration clause which forms part of a contract shall be treated as an independent 
+   agreement of other terms of the contract 
+   b) A decision by the Arbitral Tribunal that the contract is null and void shall not in itself invalidates 
+   the Arbitration clause. See the following cases 
+   CASE
+   Kenya Telkom Limited vs. Kamconsult Limited \[2001] \[2] EALR (Ringera J)
+   CASE
+   Safaricom Ltd vs. Oceanview Beach Hotel Ltd \[2010] eKLR (Nyamu JJ)
+   APPROACH OF TRIBUNAL ON ISSUE OF JURISDICTION 
+   
+   There are two options
+10. It can make an immediate determination (after hearing the concerned parties)
+11. It may defer the decision on jurisdiction and make it during the award itself while determining 
+    all aspects of the dispute.
+    Page113
     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
+    ASPECTS OF DETERMINATION 
     
-    Once the question of jurisdiction is raised it must be addressed before any substantive issues 
-    are decided. The authority for this is the Court of Appeal case of Owners of the Motor Vessel 
-    “Lillian S” vs. Caltex Oil (Kenya) Ltd \[1986-1989] 1 EA 305 CAK
-    WHAT IS THE COURT’S ROLE IN THE DETERMINATION OF ARBITRABILITY IN KENYA? 
-    
-    Section 6 of the Act expressly requires that applications concerning decisions on arbitrability by 
-    the arbitral tribunal to be filed in the High Court, it makes no mention of the standard of review 
-    courts should apply when reviewing the arbitral tribunal’s ruling on its own jurisdiction. The 
-    matter is solely at the discretion of the court.
-    
-    See Kamconsult Limited vs Telkom Kenya and Another \[2001] 2 EA 574 (CCK)
+    What aspects will go into determination 
+12. Nature of Objection –can it be determined on a preliminary point or must it wait until merits 
+    have been heard.
+13. The Arbitral Tribunal may direct itself to the decision in Mukisa Biscuits vs. West End Ltd \[1969] 
+    EA 696
     CASE
-    Kamconsult Limited vs Telkom Kenya and Another \[2001] 2 EA 574 (CCK)
-    In an application to review the decision of the High Court under section 17 (6) of the Act, Ringera J ruled 
-    that once a decision has been made under the section, there is no room for appeal or review. The judge 
-    further held it was highly improper to ground an application for review under Order 44 of the Civil 
-    Procedure Rules 
-    WHEN SHOULD THE COURTS BE ABLE TO RULE ON THE QUESTION OF ARBITRABILTY? 
+    Mukisa Biscuits vs. West End Ltd \[1969] EA 696
+    The court offered the definition of preliminary objection as “A preliminary objection consists of a point 
+    of law which has been pleaded which arises by clear implication out of the pleadings and which if argued 
+    as a preliminary objection may dispose of the suit”. 
     
-    The Arbitration Act requires an application to challenge the arbitral tribunal’s ruling to be made 
-    to the High Court within 30 days of the notice of the ruling. However there is no legal 
-    impediments to bring the before, during or after final award.
+    The tribunal must establish whether the objection is bona fide or a waste of time. 
     
-    Under Section 6 of the Act the courts may be faced with arbitrability issue under an application 
-    to compel a party to arbitrate.
-16. Stay of legal proceedings
-17. A court before which proceedings are brought in a matter which is the subject of an arbitration 
+    If the objection requires an evidentiary hearing it is perhaps better dealt with as part of the 
+    award itself. 
+    
+    Section 17 (6) of the Act (see above) provides that an aggrieved party can only challenge the 
+    ruling of the Tribunal once they have received notice of the ruling by an application of the High 
+    Court within 30 days. 
+    
+    Section 17 (8) of the Act (see above) provides that when an application to the High Court is 
+    pending the Arbitral Tribunal may continue with the proceeding and make the final award. 
+    
+    Rule 3 of The Arbitration Rules provide that the application under section 17 of the Arbitration 
+    Act shall be made via originating summons. 
+    
+    However the Arbitral Tribunal would want to have in mind the Court of Appeal decision in 
+    Owners of Motor Vessel Lillian S vs. Caltex Oil Kenya Limited \[1986] 289 \[Vol 1] EARL pg 305
+    CASE
+    Owners of Motor Vessel Lillian S vs. Caltex Oil Kenya Limited \[1986] 289 \[Vol 1] EARL pg 305
+    In this case the court famously stated that jurisdiction is everything without it a court has no power to
+    make one more step. Where a court has no jurisdiction there will be no basis of continuing with the 
+    proceeding pending other evidence. 
+    THE ARBITRATION PROCESS 
+    
+    See Barnstein-Various Methods 
+14. Call a preliminary meeting of the parties at a venue convenient to the parties. It would be 
+    practical for the arbitrator to choose the venue in the correspondence.
+15. The letter should include agenda for the meeting (The appointing authority).
+16. In the preliminary meeting the first thing is
+    a. Introduction of the parties (They are properly identified and their representatives)
+    b. Introduction of the tribunal and the tribunal qualifications if any.
+    c. The assumption should not be made that the people are familiar with the Arbitration 
+    process.
+    d. Aspects of procedure will be dealt with i.e. what procedure will be adopted.e.g 
+    document only, look and sniff, expert etc But the arbitrator has the final power on the 
+    procedure (See Section 20 of the Act)
+    Page114
+    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
+    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
+17. Determination of rules of procedure
+18. Subject to the provisions of this Act, the parties are free to agree on the procedure to be 
+    followed by the arbitral tribunal in the conduct of the proceedings. 
+19. Failing an agreement under subsection (1), the arbitral tribunal may conduct the arbitration in 
+    the manner it considers appropriate, having regard to the desirability of avoiding unnecessary 
+    delay or expense while at the same time affording the parties a fair and reasonable opportunity 
+    to present their cases. 
+20. The power of the arbitral tribunal under subsection (2) includes the power to determine the 
+    admissibility, relevance, materiality and weight of any evidence and to determine at what point 
+    an argument or submission in respect of any matter has been fairly and adequately put or made.
+21. Every witness giving evidence and every person appearing before an arbitral tribunal shall have 
+    at least the same privileges and immunities as witnesses and advocates in proceedings before a 
+    court. 
+22. The tribunal may direct that a party or witness shall be examined on oath or affirmation and 
+    may for that purpose administer or take the necessary oath or affirmation. 
+    e. History of the dispute will be narrated (Makes the arbitrator to appreciate the issues).
+    f. Disclosure for any interest by the Tribunal (See Section 13 of the Act).This is a 
+    continuous duty.
+23. Grounds for challenge
+24. When a person is approached in connection with his possible appointment as an arbitrator, he 
+    shall disclose any circumstances likely to give rise to justifiable doubts as to his impartiality or 
+    independence. 
+25. From the time of his appointment and throughout the arbitral proceedings, an arbitrator shall 
+    without delay discloses any such circumstances to the parties unless the parties have already 
+    been informed of them by him. 
+26. An arbitrator may be challenged only if circumstances exist that give rise to justifiable doubts as 
+    to his impartiality and independence, or if he does not possess qualifications agreed to by the 
+    parties or if he is physically or mentally incapable of conducting the proceedings or there are 
+    justifiable doubts as to his capacity to do so. 
+27. A party may challenge an arbitrator appointed by him, or in whose appointment that party has 
+    participated, only for reasons of which he becomes aware after the appointment. 
+    g. Questions of the Tribunal’s Jurisdiction are handled.
+    h. Choice of Law (If it is an International Tribunal)
+    i. What are the Issues and how are the issues going to be determined (Are the parties 
+    going to frame the issues or they are going to plead their issues, the question of 
+    whether the issues can be reduced to the pertinent ones can also be addressed).
+    j. Aspects and issue of confidentiality (What is to be done with all the documents 
+    exchanged).
+    k. Issue of Transcripts, how the transcript is going to be taken or who is going to pay for 
+    the verbatim transcripts? Arbitration instituted under court guidance under order 45 
+    of the Civil Procedure Rules; the tribunal must file its award together with materials in 
+    support of the award. In other decisions the tribunal can file the award only.
+    l. Questions of exhibits and evidence and how they are going to be handled.
+    Page115
+    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
+    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
+    m. Time-tabling (Schedule) for the hearing-mostly done in the afternoon.
+    n. Witness statements-How are these to be taken? Are there witnesses out of the courts 
+    jurisdiction?
+    o. Questions of fees (and deposits to be paid) and agreements of other administrative 
+    matters.(What happens when one of the parties refuses to pay.(Check the CIArb 
+    Rules)
+    p. Issues of cost i.e should they be awarded or not?
+    q. The question of award –The type of award to be given (In the past the practice was 
+    not to give a reasoned award but currently due to limitation of court interference 
+    reasoned awards can be practical).
+28. Communication between the parties all the communication must be copied to all the parties 
+    and the parties can not engage in exparte communication with the arbitrator.
+29. Tribunal would give an order for directions which would capture on what has been agreed on 
+    the preliminary meetings e.g (Statement of claim should be served in X number of days ,the 
+    reply should be fixed in X number of days and reply to dfence to be further filed in so may days 
+    etc).How are the witness statements to be handled and issues of arbitration fees.
+    ARBITRAL TRIBUNAL POWERS 
+    
+    The arbitral tribunal powers stem from the Arbitration Agreement/Statute /Common Law on 
+    arbitration/ Customs of the Trade.
+    
+    See Nyaoga’s Article
+    ARBITRAL PROCEEDINGS 
+    
+    The basic format is that if lawyers are involved it will take the court process format where there 
+    will be written submissions then the arbitrators retires to make the award (He should stick to 
+    the time limits though).
+    
+    Section 6,7 and 18 of the Arbitration Act basically deals with
+    a. The fact that arbitration is a voluntary process
+    b. Arbitration Agreement (Arbitration clause)
+    c. The question that if one of the party, the arbitration clause notwithstanding files the 
+    matter in court. What is the defendant’s cause of action? And what the court can do?
+30. Stay of legal proceedings
+31. A court before which proceedings are brought in a matter which is the subject of an arbitration 
     agreement shall, if a party so applies not later than the time when that party enters appearance 
     or otherwise acknowledges the claim against which the stay of proceedings is sought, stay the 
     proceedings and refer the parties to arbitration unless it finds— 
-    a) that the arbitration agreement is null and void, inoperative or incapable of being 
+    c. That the arbitration agreement is null and void, inoperative or incapable of being 
     performed; or 
-    b) that there is not in fact any dispute between the parties with regard to the matters 
+    d. That there is not in fact any dispute between the parties with regard to the matters 
     agreed to be referred to arbitration. 
-18. Proceedings before the court shall not be continued after an application under subsection (1) 
+32. Proceedings before the court shall not be continued after an application under subsection (1) 
     has been made and the matter remains undetermined. 
-19. If the court declines to stay legal proceedings, any provision of the arbitration agreement to the 
+33. If the court declines to stay legal proceedings, any provision of the arbitration agreement to the 
     effect that an award is a condition precedent to the bringing of legal proceedings in respect of 
     any matter is of no effect in relation to those proceedings. 
-    
-    Section 6 of the Act governs proceedings to compel or stay court proceedings. In such a 
-    proceeding the party seeking to compel or stay court proceeding must show that an agreement 
-    to arbitrate exists and that the other party refuses to participate in the arbitration process. 
-    Upon a party’s application to compel or stay arbitration, a court must determine two things
-    Page84
+    Page116
     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    i. Whether there is a valid written agreement to arbitrate and
-    ii. Whether the agreement covers the disputed issue.
-    
-    See the following two cases
-    CASE
-    Esmailjy vs. Mistry Shamji Lalji \[1985] KLR 150
-    The Court of Appeal made the decision that the High Court has discretionary power to determine 
-    application for stay of proceedings leaves room for parties to raise jurisdictional challenges under 
-    Section 6 of the Arbitration Act. 
-    CASE
-    Lofty vs. Bedouin Enterprises Limited
-    The Court of Appeal emphasized that the High Court may reject an application for stay of proceedings if 
-    such application is not made at the time of entering the appearance or if no appearance is entered at 
-    the time of filing any pleading or the time of taking any step in the proceedings. 
-    This is an obvious restatement of the principle that the arbitral tribunal does not have jurisdiction to 
-    determine disputes filed in a court of law. 
-    
-    Another entry point for the High Court is where application are made after award is entered. 
-    
-    The High Court may contemplate the arbitrability issue after a final decision of the arbitral 
-    tribunal under an application to vacate the award in accordance with Section 35 of the Act that 
-    provides: 
-20. Application for setting aside arbitral award
-21. Recourse to the High Court against an arbitral award may be made only by an application for 
-    setting aside the award under subsections (2) and (3). 
-22. An arbitral award may be set aside by the High Court only if— 
-    a) the party making the application furnishes proof— 
-    i. that a party to the arbitration agreement was under some incapacity; or 
-    ii. the arbitration agreement is not valid under the law to which the parties have 
-    subjected it or, failing any indication of that law, the laws of Kenya; or 
-    iii. the party making the application was not given proper notice of the 
-    appointment of an arbitrator or of the arbitral proceedings or was otherwise 
-    unable to present his case; or 
-    iv. the arbitral award deals with a dispute not contemplated by or not falling within 
-    the terms of the reference to arbitration or contains decisions on matters 
-    beyond the scope of the reference to arbitration, provided that if the decisions 
-    on matters referred to arbitration can be separated from those not so referred, 
-    only that part of the arbitral award which contains decisions on matters not 
-    referred to arbitration may be set aside; or 
-    v. the composition of the arbitral tribunal or the arbitral procedure was not in 
-    accordance with the agreement of the parties, unless that agreement was in 
-    conflict with a provision of this Act from which the parties cannot derogate; or 
-    failing such agreement, was not in accordance with this Act; or 
-    vi. the making of the award was induced or affected by fraud, bribery, undue 
-    influence or corruption; 
-    Page85
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    b) the High Court finds that—
-    i. the subject-matter of the dispute is not capable of settlement by arbitration 
-    under the law of Kenya; or 
-    ii. the award is in conflict with the public policy of Kenya. 
-23. An application for setting aside the arbitral award may not be made after 3 months have 
-    elapsed from the date on which the party making that application had received the arbitral 
-    award, or if a request had been made under section 34 from the date on which that request had 
-    been disposed of by the arbitral award. 
-24. The High Court, when required to set aside an arbitral award, may, where appropriate and if so 
-    requested by a party suspend the proceedings to set aside the arbitral award for such period of 
-    time determined by it in order to give the arbitral tribunal an opportunity to resume the arbitral 
-    proceedings or to take such other action as in the opinion of the arbitral tribunal will eliminate 
-    the grounds for setting aside the arbitral award. 
-    
-    See the case of Mehican Investment Limited and 3 Others vs. Giovani and 79 Others \[Misc.Appl 
-    No 792 of 2004]
-    CASE
-    Mehican Investment Limited and 3 Others vs. Giovani and 79 Others \[Misc.Appl No 792 of 2004]
-    The High Court of Kenya declined to set aside an award on the ground that the award was strictly in 
-    accordance with the tenor of the terms of reference to arbitration. From an analytical standpoint the 
-    foregoing grounds of setting aside all revolve around the issue of jurisdiction. 
-    KOMPETENZ-KOMPETENZ IN INTERNATIONAL ARBITRATION 
-    Article 16 of UNCITRAL Model Law and Article 21 of UNCITRAL Rules of Arbitration
-    The arbitrator has the power to determine the validity of objections to his jurisdiction including those 
-    objections relating to the existence and validity of the arbitration agreement. 
-    Article 8 of the International Chambers of Commerce (ICC) Rules of Arbitration
-    There is a two stage process for determining jurisdiction .If the validity or existence of an arbitration 
-    agreement is challenged, once the court is satisfied as to the prima facie existence of such an agreement
-    then any decision as to the arbitrator’s jurisdiction shall be taken by the arbitrators himself. 
-    Article 41 (1) of the International Centre for Settlement of Investment Disputes Convention (ICSID)
-    States that the tribunal shall be the judge of its own competence. 
-    RATIONALE FOR THE DOCTRINE OF KOMPETENZ-KOMPETENZ 
-    
-    The assumption of many commentators that most challenges to the competence of an 
-    arbitrator are in bad faith. 
-    
-    If dilatory tactics were permitted arbitration runs a risk of being perceived as an expensive 
-    prelude to litigation. 
-    Page86
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    
-    Similarly parties lose an element of certainty in their litigation for an arbitrability issue, 
-    beginning in arbitration may then be argued before High Court only to be returned to an 
-    arbitrator. 
-    
-    The complexity and specialized nature of certain arbitral proceedings often lead parties to seek 
-    arbitral rather than judicial dispute resolution in the first place. 
-    
-    Nevertheless there are many situations in which there is a genuine doubt as to the jurisdiction 
-    of an arbitral tribunal .In these circumstances the initial reference of arbitrability issues to the 
-    tribunal itself can be wasteful. 
-    
-    It should be noted however that courts can often actually complement and legitimize the 
-    arbitral process e.g. a court may review a tribunal’s decision on a lack of jurisdiction decide it 
-    was incorrect and commence new tribunal proceedings thereby favoring the reference to 
-    arbitration. 
-    
-    More often a court may aid the process by appointing arbitrators ordering discovery or issuing 
-    an order to compel arbitration, in these circumstances the court is encouraged to intervene as 
-    opposed to being blamed for being too distrustful of arbitration. 
-    
-    Admittedly there must be some balance between intervention and co-operation. 
-    THE VARIOUS STAGES AT WHICH THE COURT MAY INTERVENE
-    A) INTERIM COURT RULING ON ARBITRABILITY 
-    
-    The most common approach is for the arbitrator to make an interim ruling during the 
-    arbitral proceedings
-    
-    The approach allows the parties to know where they stand at the earliest opportunity 
-    and prevents the loss of time and costs. This bolsters the argument that the tribunal 
-    should rule on its arbitrability.
-    
-    The court may thereafter uphold or reverse such ruling. If the arbitral tribunal makes an 
-    interim ruling it usually can but need not be appealed to the High Court.
-    B) STAY OF ARBITRAL PROCEEDINGS 
-    
-    Interim rulings raise a parallel issue of whether the court can or should stay arbitral 
-    proceedings until it rules on the validity of the interim ruling. 
-    
-    The Arbitration Act does not require the stay of arbitral proceedings pending a decision 
-    on arbitrability.
-    
-    The result of staying arbitral proceedings until a court review is completed is usually a 
-    delay. For this reason it is argued that arbitration should automatically come to a halt 
-    merely because one of the parties challenges the jurisdiction of the arbitrator, 
-    otherwise there would be a premium on unmeritorious challenges.
-    
-    Nevertheless there is no reason as to why the arbitral tribunal may not stay its own 
-    proceedings pending the court’s ruling.
-    
-    Practically once an application is made to the High Court arbitrators do frequently stay 
-    proceedings unless the purpose is clearly to cause delay.
-    C) IMMEDIATE INTERVENTION 
-    
-    Legislation on arbitration usually provides for parties to challenge the jurisdiction of the 
-    arbitral tribunal by recourse to a competent court when the arbitral process 
-    commences.
-    
-    The party would then move for an order to halt the arbitration from proceeding.
-    Page87
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    
-    This ability to seek court review has given rise to proposal that the forum of the initial 
-    proceeding should resolve the issue of jurisdiction first.
-    
-    Article 16 (3) of the UNCITRAL Model Law has one distinctive caveat to its Kompetenz￾Kompetenz provisions: time limitation on jurisdictional challenges to interim rulings.
-    Article 16 (3) of the UNCITRAL Model Law
-    “If the arbitral tribunal rules as a preliminary question that it has jurisdiction, any party may request, 
-    within 30 days….the court to decide on the matter…… 
-    
-    The caveat is important in the sense that it attempts to vitiate the use of jurisdictional 
-    challenges as an instrument of delay.
-    
-    Thus this language promotes immediate resolution so as to avoid a wasted arbitration 
-    while attempting to minimize the use of objections for dilatory purposes.
-    D) WITH FINAL AWARD ON THE MERITS 
-    
-    This approach involves postponing the review until the tribunal has given an award on 
-    the merits.
-    
-    This may result is a waste of time and costs if it is ruled that the tribunal incorrectly 
-    exercised its jurisdiction.
-    
-    The proponents of this approach look to keep interference to a minimum so that the 
-    court ruling is less likely to influence the tribunal’s on the merits
-    
-    The risk of the influence of the court on a tribunal therefore may mean that a 
-    postponement of the review is preferable especially if the facts on arbitrability are 
-    closely intertwined with the merits of the case.
-    
-    Acknowledging these considerations the Arbitration Act has given maximum flexibility to 
-    the parties themselves, allowing them to seek preliminary ruling, raise the objection to 
-    the tribunal itself, or protest the matter to a court after the award has been rendered.
-    
-    Article 16 of the UNCITRAL Model Law has been captured in Section 6 and 17 of the Act.
-    
-    What this means is that an arbitral tribunal may rule on a plea either as a preliminary 
-    question or in a final award on the merits. If the tribunal rules as a preliminary question 
-    that it has jurisdiction any party may apply for the high court to finally decide the 
-    matter. While such a request is pending, the arbitral tribunal may continue the arbitral 
-    proceedings and make an award.
-    POWERS OF THE ARBITRATOR 
-    
-    In addition to the powers to rule on their own jurisdiction and unless the parties agree 
-    otherwise the Arbitration Act provides the arbitrator with the following powers:
-    a) Vide Section 29 (3) –The power to decide the choice of law-where the parties 
-    are not agreed on the choice of law the arbitral tribunal applies the law it 
-    considers to be appropriate given all the circumstances of the dispute.
-    b) Vide Section 21 (2)- The power to determine the place of arbitration-The 
-    arbitrator may determine the place of arbitration. Such determination must 
-    have regard to the circumstances of the case and the convenience of the 
-    parties.
-    c) Vide Section 12 (2) (a)- The power to appoint arbitrators-in arbitration with two 
-    arbitrators already appointed by the parties the arbitrators may appoint a third 
-    arbitrator. This power is available only where the parties have not agreed 
-    otherwise.
-    Page88
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    d) Vide Section 24 (1) –The power to determine the timetable for proceeding-The 
-    arbitrator has the power where parties are not agreed to determine the 
-    timetable for the filing of pleadings and documents. The arbitrator may also 
-    refuse to amend pleadings where there is delay (Section 24 (3)). The tribunal 
-    may also decide on the date on which arbitral proceedings will commence
-    (Section 22).
-    e) Vide Section 20 (2)- The power to make orders on the procedural and 
-    evidentiary matters. Failing agreement by the parties, the arbitrator has the
-    power to determine the conduct of the proceedings (In exercising such power 
-    the Arbitrator must have regard to the desirability of avoiding unnecessary 
-    delay and expense while at the same time affording the parties a fair and 
-    reasonable opportunity to present their cases).Where parties are not agreed to 
-    determine the language of proceedings (Section 23 (1)).The arbitral tribunal has 
-    powers also to determine the admissibility,relevance,materiality and weight of 
-    any evidence (Section 20 (3)).The arbitrator also has powers to decide whether 
-    its going to be an oral hearing or documents only proceeding, unless the 
-    parties agree otherwise (Section 25 (1).The arbitrator may also apply to High 
-    Court for assistance in taking of the evidence.(Section 28).
-    f) Vide Section 27 (1) (a) –The power to appoint experts or require expert 
-    evidence to be provided to it. Unless otherwise agreed by the parties the 
-    tribunal is able to appoint one or two more experts to report to it on specific 
-    issues. A tribunal may also require a party to give the expert any relevant 
-    information or to produce or provide access to any relevant documents, goods 
-    or other property for inspection. (Section 27 (1) (b)). 
-    g) Vide Section 18 (1) – The power to order interim measures of protection. The 
-    tribunal when so requested by a party may order any party to make interim 
-    measures of protection in respect of the subject matter of the dispute. The 
-    tribunal may also require any party to provide security in connection with such 
-    measure. With the 2009 Amendments now allow the arbitrator to order any 
-    party to provide security in respect of any claim or amount in dispute (Section 
-    18 (1) (b)).Notably the tribunal is also empowered to apply to the high court for 
-    assistance in the exercise of these powers (Section 18 (2)-A party with approval 
-    of the arbitral tribunal may also make such application for assistance.
-    h) Vide Section 18 (1) (c)-The power to make orders for security for costs (brought 
-    about by the 2009 amendments), they are also empowered to seek assistance 
-    from the courts.
-    i) Vide Section 26 (a)-The power to terminate proceedings where a claimant fails 
-    to submit a Statement of Claim, the tribunal has the powers to terminate the 
-    proceedings. Such powers however must be exercised with due regard to the 
-    provisions on equal treatment that is each party must be given a fair and 
-    reasonable opportunity to present their case.(See section 19 prior to the 
-    amendment the arbitrator was required to give each party a “full opportunity” 
-    of representing their case. Proceedings may also be terminated where the 
-    claimant withdraws his claim (See Section 33 (2) (a) –This power may however 
-    not be exercised when the respondent objects to the order and there is a 
-    legitimate interest in obtaining a final settlement of the dispute .One obvious 
-    example would be where there is a counter claim).The power is also exercised 
-    where the parties agree to settle (See Section 33 (2) (b)-Due to the principle of 
-    Page89
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    party autonomy the parties’ agreement to terminate proceedings would leave 
-    the arbitrator with no choice but to terminate the proceedings. Such an 
-    agreement would effectively terminate the arbitrators’ mandate. Or where the 
-    tribunal finds that the continuation of the proceedings has for any other reason 
-    become unnecessary or impossible.
-    j) Vide Section 26 (b)- The power to proceed ex parte-The arbitrator may proceed 
-    ex parte in two instances
-    i. Where the respondent fails to communicate his statement of defence 
-    within the agreed time frame. Whilst the arbitrator may proceed ex 
-    parte he is not entitled to treat such failure as an admission of the 
-    claimant’s allegations.
-    ii. The second instance is where a party does not attend the hearing (See 
-    Section 26 (c)).In this situation the arbitrator is entitled to continue the 
-    proceedings and make an award on the evidence before it.(An 
-    arbitrator is also entitled to make an award on the evidence before it 
-    where a party fails to produce documentary evidence).
-    k) Vide Section 27 (d)-The power to dismiss a claim this power is available to the 
-    arbitrator where the claimant fails to prosecute his claim..The arbitrator may 
-    also give directions with or without conditions for the speedy determination of 
-    the claim.
-    l) Vide Section 34 (a) (b)-The power to correct an award-The arbitrator may 
-    correct any errors (computational, typographical or clerical) in his award either 
-    on application of the parties or on his own motion (See Section 34 (3)). 
-    m) Vide Section 32C-The power to award interest-The arbitrator may award 
-    interest either in simple or compound.
-    n) Vide Section 32 B (1)-The power to determine and apportion cost and expenses 
-    (Taxation)-This is as a result of the 2009 amendments. Notably the arbitrator 
-    also has powers to exercise a lien over the award until full payment of the fees 
-    and costs are made. (See Section 32 B (3)). 
-    Page90
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-     THE ROLE OF THE COURTS IN ARBITRATION PROCEEDINGS-BY GITHU MUIGAI 
-    
-    There are three key phases of the arbitral process permissible scope of court’s intervention 
-    i. The Court’s role before the commencement of the arbitration process. 
-    ii. Secondly its role during the pendency of the arbitration particularly by way of 
-    considering the regularity and legality of the award 
-    iii. Thirdly its enforcement if appropriate. 
-    
-    See the case of Coppe Lavalin SA/NV vs.Ken-Ren Chemicals and Fertilizers Limited \[1994] 2 ALL 
-    ER 465
-    CASE
-    Coppe Lavalin SA/NV vs.Ken-Ren Chemicals and Fertilizers Limited \[1994] 2 ALL ER 465
-    The House of Lords drew a distinction which is relevant in this regard between three groups of measures 
-    that involve courts in arbitration. 
-    I. First are measures that involve purely procedural steps and which the arbitral tribunal cannot 
-    order and/or enforce e.g issuing witness summons to a third party or stay of proceedings 
-    commenced in breach of the arbitration agreement. 
-    II. Measures meant to maintain the status quo like granting of interim injunction or orders for 
-    preservation of the subject matter of the arbitration. 
-    III. Lastly are such matters as give the award the intended effect by providing means of 
-    enforcement of the award or challenging the same. 
-    
-    Under the Kenyan laws there are two types of arbitration proceedings 
-    i. Those concluded under the Arbitration Act 1995 
-    ii. Those concluded under the supervision of the court under Civil Procedure Act 
-    
-    The involvement of the court in both under both procedures is quite different. 
-    THE JURISDICTION OF THE COURT UNDER THE ARBITRATION ACT 
-    
-    The scope of the Court’s intervention in the arbitral process under the Act is circumscribed by 
-    the general principle set out in Section 10 of the Act.
-25. Extent of court intervention
-    Except as provided in this Act, no court shall intervene in matters governed by this Act. 
-    
-    The limitation of the court’s intervention as stipulated in Section 10 of the Act was reiterated in 
-    the case of Anne Mumbi Hinga vs. Victoria Njoki Gathara \[2009] eKLR
-    
-    The Act limits the role of the court to a few specified circumstances which are: 
-26. Determination of the enforceability of arbitration agreement. 
-27. Stay of court proceedings (Section 6) 
-28. Interim measures of protection (Section 7) 
-29. Appointment of Arbitrators (Section 12) 
-30. Termination of an arbitrator’s mandate (Section 15) 
-31. Determination of arbitrator’s jurisdiction (Section 17) 
-32. Assistance to the tribunal exercise powers conferred on it (Section 18) 
-33. Assistance in taking evidence (Section 28) 
-34. Setting arbitral awards (Section 35) 
-    Page91
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-35. Enforcement of awards (Section 36 and 37) 
-36. Appeals (Section 39) 
-37. Court Intervention before Commencement of Proceedings: 
-    a) Enforceability of the Arbitration Agreement 
-    
-    Where properly drafted the arbitration agreement normally contains both the agreement to 
-    arbitrate and the procedure by which this is to be done. 
-    
-    In principle the breach of an agreement to arbitrate may give rise to a claim for damages but is 
-    in practice unlikely that any loss would have been suffered other than the costs of applying to 
-    the court for a stay. 
-    
-    The Doctrine of Separability expressed by section 17 (a) of the Act states that the arbitration 
-    agreement is independent of the main contract and is treated as such in case of a dispute 
-    arising, therefore even where a contract is alleged to have been procured fraudulently the 
-    arbitration agreement may still be valid and capable of being performed. See Premium Nafta 
-    Products Limited and Other vs. Fili Shipping Company Limited and Others \[2007] UKHL
-    CASE
-    Premium Nafta Products Limited and Other vs. Fili Shipping Company Limited and Others \[2007] UKHL
-    The House of Lords stated “The principle of separability enacted in Section 7 (which is in pari material to
-    the Kenyan Section 17 (1) (a) means that the invalidity or recission of the main contract does not 
-    necessarily entail the invalidity or recission of the arbitration agreement. The arbitration agreement 
-    must be treated as “distinct agreement” and can be void or voidable only on the grounds which relate 
-    directly to the arbitration…..” 
-    
-    See also the Kenyan Case (Court of Appeal) Adopt-A-Light vs. Magnate Ventures Ltd and 3 
-    Others \[2009] eKLR
-    CASE
-    Adopt-A-Light vs. Magnate Ventures Ltd and 3 Others \[2009] eKLR
-    In this case the applicant (Adopt-A-Light) sought interim orders in the High Court under inter alia Section
-    7 of the Arbitration Act restraining arbitrators from proceeding with the hearing of the arbitration in 
-    respect of a contract between the applicant and the City Council of Nairobi. The interim measures were 
-    to last until the High Court determined whether the arbitrator was seized of jurisdiction ,considering 
-    that the 2nd and 3rd respondents were not parties to the agreement that formed the substratum of the 
-    arbitration .The High Court declined to grant Application and ordered that the arbitration proceeds with 
-    the involvement of the 2nd and 3rd respondent. The appellant appealed to the Court of Appeal. 
-    The Court stated “In view of the elaborate provisions set out in section 17 of the Arbitration Act, we 
-    doubt whether the learned judge could have made any such order. Under the section:”the arbitral 
-    tribunal may rule on its own jurisdiction, including ruling on any objections with respect to the existence 
-    or validity of the arbitration agreement and for that purpose 
-    a) An arbitration clause which forms part of the contract shall be treated as an independent 
-    agreement of the other terms of the contract. 
-    b) A decision by the arbitral tribunal that the contract is null and void shall not invalidate the 
-    arbitration clause. 
-    Page92
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    It is clear under the section that an arbitrator has power to rule on the issue of his own jurisdiction and 
-    on validity or otherwise of the agreement the subject of the arbitration and may even rule that the 
-    contract is null and void”. 
-    b) Arbitrability 
-    
-    Where any party raises the issue of whether or not a dispute has arisen, or whether the dispute 
-    ought to proceed to arbitration, the issue then becomes one of interpretation of the contract 
-    and in this respect the court has inherent jurisdiction to determine the matter. Even where the 
-    parties have agreed that no action will be commenced until an award has been made i.e. that 
-    arbitration is a condition precedent nothing would stop an action being commenced save that it 
-    would be a defence that an award has yet to be made.
-    
-    If the issue is raised in the tribunal it has jurisdiction to determine the issue save for the fact an 
-    aggrieved party can approach the court within 30 days in this case the court has powers to 
-    review the determination. (Section 17 of the Act).
-    
-    Similarly the court also has powers to set aside an arbitral award
-    i. If it is satisfied that the award dealt with a dispute not contemplated by or 
-    ii. not falling within the terms of the reference to arbitration or
-    iii. contains decisions on matters beyond the scope of the reference to arbitration
-    
-    Provided that if the decisions on matters referred to arbitration can be separated from those 
-    not so referred only that part of the arbitral award which contains decisions on matters not 
-    referred to arbitration may be set aside.(Section 35 of the Act). 
-    STAY PROCEEDINGS 
-    
-    One of the most important interventions that the Court can make in aid of the arbitration 
-    process is to stay proceedings filed before it, pending the setting up of an arbitral tribunal. As a 
-    general rule Courts will not decline to assume jurisdiction over a matter merely because of the 
-    existence of an arbitration agreement.
-    
-    There is also a duty on any of the parties to the arbitration agreement to object to the matter 
-    proceeding in court. Upon this happening the court is seized of jurisdiction to stay the 
-    proceeding arbitration. See the case of University of Nairobi vs. N.K Brothers Limited \[2009] 
-    eKLR
-    CASE
-    University of Nairobi vs. N.K Brothers Limited \[2009] eKLR
-    The parties entered into a contract under which the respondent was to construct three separate entities 
-    at one of the appellant’s campuses. The contract had an arbitration clause. A dispute arose as to the 
-    authenticity of payments made by architects under the contracts and the appellant halted the payments 
-    to the respondent. The respondent instituted a suit (vide a plaint) in Court to enforce the payments. The
-    appellant entered appearance in the suit and immediately filed a Notice of Motion under a Certificate of 
-    Urgency seeking stay of the suit and reference of the dispute to arbitration. 
-    The High Court dismissed the application on the grounds that the authenticity of payments involved 
-    Architect, not the respondent and not a “dispute” within the meaning of the arbitration clause, thus not 
-    subject to arbitration. 
-    The appellant appealed to the Court of Appeal ,which overruled the holding of the High Court on the 
-    Page93
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    ground that the issue of payment affected rights both of the respondent and appellant and so dell 
-    within the definition of a “dispute” under the arbitration clause. The matter was referred to arbitration. 
-    
-    Where a suit is instituted by the plaintiff in disregard of a binding arbitration agreement clearly 
-    designating an arbitral tribunal as the proper forum of resolving the dispute the power of the 
-    court to stay pending proceedings may be revoked. 
-    
-    In this situation the defendant may apply to stay the court action unless he wishes to submit to 
-    the court’s jurisdiction and repudiate the arbitration agreement. 
-    
-    While the court has no power to force parties into arbitration (Except under Order 45 of the Civil 
-    Procedure Rules, Civil Procedure Act), it is obliged to uphold the arbitration agreement by 
-    refusing audience to the plaintiff and referring the parties to their contractual dispute resolution 
-    mechanism which is arbitration. 
-    
-    See the following case 
-    CASE
-    Joab Henry Onyango Omino vs Lalji Meghji Patel and Company Civil Appeal No.119 of 1997 
-    Unreported
-    The court settled the above principle it stated as follows “Once parties to an agreement have chosen to 
-    determine their disputes or differences through a domestic forum other than resorting to the ordinary 
-    courts of law, that choice should not be brushed aside 
-    
-    In addition where a court proceedings have been brought in breach of an arbitration agreement, 
-    a stay of court proceedings may be sought in order to prevent concurrent proceeding. This 
-    prohibition is also contained in Section 6 of Civil Procedure Act. 
-    Stay of suit.
-38. No court shall proceed with the trial of any suit or proceeding in which the matter in issue is also 
-    directly and substantially in issue in a previously instituted suit or proceeding between the same parties, 
-    or between parties under whom they or any of them claim, litigating under the same title, where such 
-    suit or proceeding is pending in the same or any other court having jurisdiction in Kenya to grant the 
-    relief claimed. 
-    Explanation.—The pendency of a suit in a foreign court shall not preclude a court from trying a suit in 
-    which the same matters or any of them are in issue in such suit in such foreign court. 
-    
-    See Naizsons (K) Ltd vs. China Road and Bridge Corporation Kenya Limited \[Civil Appeal No 157 
-    of 2000]
-    CASE
-    Naizsons (K) Ltd vs. China Road and Bridge Corporation Kenya Limited \[Civil Appeal No 157 of 2000]
-    Bosire J (as he was then) stated that “it is the policy of the law that concurrent proceedings before two
-    or more fora is disapproved”. 
-    Application to stay suit for purposes of referral of the dispute to arbitration. The defendant’s admission 
-    of the jurisdiction of the court in a defense is a complete bar to the matter being referred to arbitration. 
-    For a party to benefit from a stay of proceedings for purposes of referring a dispute to arbitration he 
-    Page94
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    ought to have taken action to initiate the arbitration. The court however has discretion whether or not 
-    to grant the stay. Application for stay of proceedings for purposes of referral to arbitration must be 
-    made before any steps are taken in the suit. The burden of proving that there was strong cause for stay 
-    to be granted was upon the applicant. 
-    
-    On the other hand the defendant’s admission of jurisdiction of the court is a complete bar to the 
-    matter being referred to arbitration. See Kisumuwalla Oil Industries Ltd vs. Pan Asiatic 
-    Commodities PTE Limited and Another \[1997] eKLR
-    CASE
-    Kisumuwalla Oil Industries Ltd vs. Pan Asiatic Commodities PTE Limited and Another \[1997] eKLR
-    The Court of Appeal stated the principle as “The parties can of course expressly agree to ignore or 
-    disregard the (arbitration) clause. They may also do so by conduct. Once the parties have submitted to 
-    the jurisdiction of the court, they cannot blow hot and cold and subsequently without consent of each 
-    other rely upon the condition precedent in the arbitration clause. By not filing an application for stay of
-    the legal proceedings, the appellant has disentitled itself of clause 29 of the contract. 
-    Condition Precedent To The Granting of Stay of Proceedings 
-    
-    Section 6 Provides 
-39. Stay of legal proceedings
-40. A court before which proceedings are brought in a matter which is the subject of an arbitration 
-    agreement shall, if a party so applies not later than the time when that party enters appearance 
-    or otherwise acknowledges the claim against which the stay of proceedings is sought, stay the 
-    proceedings and refer the parties to arbitration unless it finds— 
-    a. That the arbitration agreement is null and void, inoperative or incapable of being 
-    performed; or 
-    b. That there is not in fact any dispute between the parties with regard to the matters 
-    agreed to be referred to arbitration. 
-41. Proceedings before the court shall not be continued after an application under subsection (1) 
-    has been made and the matter remains undetermined. 
-42. If the court declines to stay legal proceedings, any provision of the arbitration agreement to the 
-    effect that an award is a condition precedent to the bringing of legal proceedings in respect of 
-    any matter is of no effect in relation to those proceedings. 
-    
-    As such the following conditions must exist before the Court grants a stay of proceedings 
-43. Existence of a Valid Arbitration Agreement 
-    
-    Before the Court can entertain an application for stay of proceedings it must 
-    a) Satisfy itself that a valid arbitration agreement exists
-    b) Satisfy itself that a dispute contemplated by that agreement has come into 
-    existence.
-    
-    If an agreement is null and void, inoperative or incapable of being performed then the Court 
-    lacks jurisdiction to stay the proceedings.
-    Page95
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    
-    When would the Court deem an arbitration agreement to be null and void? Principally this 
-    would be:
-    a) The case where the arbitration agreement was never entered into between the 
-    parties in the first place. OR 
-    b) Where it has become void due to intervening circumstances.
-    
-    In Kenya the courts have held an arbitration agreement to be null and void where the 
-    agreement purports to oust the jurisdiction of the Courts See:
-    CASE
-    Rawal vs The Mombasa Hardware Limited
-    The court of appeal held that arbitration clause does not oust or limit the jurisdiction of the court to 
-    grant the reliefs sought by way of plaint. 
-    
-    When would the Courts hold an arbitration agreement to be inoperative or incapable of being 
-    performed? The Courts in Kenya have held that the arbitration agreement cannot be enforced if 
-    the parties have otherwise submitted to the jurisdiction of the Court; this may be as a result of 
-    the defendant failing to seek a stay of proceedings at the appropriate time. 
-    CASE
-    Tononoka Steels Limited vs. Eastern and Southern Africa Trade and Development Bank 
-    The Court of Appeal stated that 
-    “the original defendant instead of pleading as it did in paragraph 7 of the Defence that the Kenya Court 
-    had no jurisdiction and the suit accordingly should be dismissed for want of jurisdiction, should have 
-    made an application under Section 6 of the Arbitration Act 1995 for a stay of proceedings. No such 
-    application was made in this case. The respondent followed a wrong procedure and it is manifest from 
-    the record that Section 6 of the Arbitration Act was not referred to by counsel and is not referred to by 
-    the learned trial judge in his ruling. Indeed it was not mentioned in the arguments on his appeal, but 
-    being a matter of jurisdiction is clearly one which should now be taken. If an application had been made 
-    at the proper time under section 6, it seems probable that the court would have been satisfied as to the 
-    requisite matters set out in the section and would have made an order staying the proceedings. As 
-    however no such application was made I am of the opinion that the other made should be quashed”. 
-44. Existence of a Dispute between the Parties with Regard to the Matters Agreed to be referred to 
-    Arbitration 
-    
-    The question of whether or not an arbitrable dispute exists between the parties is not as simple 
-    as it may first appear. 
-    
-    Part of the complexity lies in the definition of a dispute within the context of each case. 
-    
-    The courts must be satisfied that a genuine controversy exists which the parties had intended to 
-    resolve by way of arbitration. In law not every disagreement between the parties raises an 
-    arbitrable controversy. For instances a mere refusal to pay upon claim which is otherwise not in 
-    dispute does not necessarily give rise to an arbitrable dispute. See 
-    CASE
-    TM AM Construction Group (Africa) vs. Attorney General
-    The plaintiff opposed the application for stay inter alia on the basis that the Attorney General was in fact 
-    making an application under Section 6 of the Arbitration Act as a delaying tactic as there was in fact not
-    Page96
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    a dispute with regard to the matters agreed to be referred to arbitration. The Court held that a party 
-    who is wholly unable to produce the most minute evidence to support an allegation of a dispute in 
-    contract has absolutely no right to come to this court to seek a stay of proceedings and reference to 
-    arbitration because he for the first time alleges that there is a dispute between the parties. The failure 
-    of the appellant to tender evidence showing that there is in fact any dispute between the parties means
-    that no basis has been established to show that a dispute in fact exists to justify staying the proceedings 
-    and referring the parties to arbitration. 
-45. Other Issues to be Considered by the Court 
-    
-    Having satisfied itself that an arbitration agreement capable of being enforced exists and that a 
-    dispute there under has arisen the Court must then turn to the other requirements of Section 6 
-    (1).The provisions mandates that the application for stay of court proceedings and reference of 
-    the parties to arbitration must be made:
-    a) Not later than the time when the applicant enters appearance or
-    b) Takes the appropriate procedural steps to acknowledge the legal proceedings 
-    against that party or
-    c) Takes any other steps in the proceedings
-    
-    See the following case 
-    CASE
-    Nelliwa Builders and Civil Engineers Ltd vs. Jacob Ngaru Solomon and 3 Others \[2004]eKLR
-    It was held that an application for stay of proceedings cannot be made after the applicant has made an 
-    appearance or otherwise acknowledged the claim against which the stay of proceedings is sought; so 
-    that the latest permissible time for making an application for stay of proceedings is the time that the 
-    applicant enters an appearance. 
-    An admission by the defendant of the jurisdiction of the court in a defence has been held to be 
-    complete bar to the matter being referred to arbitration. 
-    THE COURT’S ROLE DURING ARBITRATION PROCEEDINGS 
-46. Interim Measures of Protection before Arbitration 
-    
-    See Section 7 of the Act 
-47. Interim measures by court
-48. It is not incompatible with an arbitration agreement for a party to request from the High Court, 
+34. Interim measures by court
+35. It is not incompatible with an arbitration agreement for a party to request from the High Court, 
     before or during arbitral proceedings, an interim measure of protection and for the High Court 
     to grant that measure. 
-49. Where a party applies to the High Court for an injunction or other interim order and the arbitral 
+36. Where a party applies to the High Court for an injunction or other interim order and the arbitral 
     tribunal has already ruled on any matter relevant to the application, the High Court shall treat 
     the ruling or any finding of fact made in the course of the ruling as conclusive for the purposes 
     of the application. 
-    
-    In granting interim measures of protection the court does not thereby assume jurisdiction over 
-    the matters to be resolved by the arbitral tribunal.
-    Page97
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    
-    It is therefore important to distinguish the courts jurisdiction from that of the arbitral tribunal as 
-    the latter has its own powers to grant interim measures of protection under Section 18 of the 
-    Act. 
-50. Power of arbitral tribunal
-51. Unless the parties otherwise agree, an arbitral tribunal may, on the application of a party— 
-    a) Order any party to take such interim measure of protection as the arbitral tribunal may 
+37. Power of arbitral tribunal
+38. Unless the parties otherwise agree, an arbitral tribunal may, on the application of a party— 
+    a. Order any party to take such interim measure of protection as the arbitral tribunal may 
     consider necessary in respect of the subject matter of the dispute, with or without an 
     ancillary order requiring the provision of appropriate security in connection with such a 
     measure; or 
-    b) Order any party to provide security in respect of any claim or any amount in dispute; or 
-    c) Order a claimant to provide security for costs. 
-52. The arbitral tribunal or a party with the approval of the arbitral tribunal may seek assistance 
+    b. Order any party to provide security in respect of any claim or any amount in dispute; or 
+    c. Order a claimant to provide security for costs. 
+39. The arbitral tribunal or a party with the approval of the arbitral tribunal may seek assistance 
     from the High Court in the exercise of any power conferred on the arbitral tribunal under 
     subsection (1). 
-53. If a request is made under subsection (2) the High Court shall have, for the purposes of the 
+40. If a request is made under subsection (2) the High Court shall have, for the purposes of the 
     arbitral proceedings, the same power to make an order for the doing of anything which the 
     arbitral tribunal is empowered to order under subsection (1) as it would have in civil 
     proceedings before that Court, but the arbitral proceedings shall continue notwithstanding that 
     a request has been made and is being considered by the High Court. 
+    STAY PROCEEDINGS 
     
-    The law discourages parties from making parallel applications before the arbitral tribunal and or 
-    the High Court. Section 7 (2) enjoins the court to adopt any ruling or finding on any relevant 
-    matter to the application as conclusive.
-54. Court Assistance to Arbitral Tribunal to Enforce Orders For Interim Measures. 
+    The courts play a supportive role on the arbitration process.
     
-    The arbitral tribunal is mandated by Section 18 to grant interim measures of protection as it may 
-    consider necessary in respect of the subject matter of the dispute.
+    It is in this spirit that Section 6 of the Arbitration Act provides for the stay of legal proceedings if 
+    one disregards the arbitration process and goes to court.
     
-    This power extends to requiring any party to provide security in connection with the measures it 
-    deems fit.
+    The other party would have a choice of whether to proceed in court or to apply for a stay of 
+    proceedings and have the matter referred to arbitration (It is a conscious choice between the 
+    advantages and disadvantages of arbitration).
     
-    In enforcing its orders under this section the arbitral tribunal may seek assistance from the High 
-    Court. As such application is pending arbitral proceedings continue.
-55. Appointment of Arbitrators 
+    The court will stay the proceedings 
+    i. Unless it is found that the Arbitration Agreement is null and void or inoperative or 
+    incapable of being performed. See Section 6 (1) (a) 
+    ii. Or there is infact no dispute between the parties with regard to matters agreed to be 
+    referred to arbitration.(For example is a mere refusal or inability to pay a debt a 
+    dispute?)
     
-    The arbitration agreement will ordinarily specify the composition and mode of appointment of 
-    the arbitral tribunal and hence court intervention in making the appointment is the exception to 
-    the rule. 
+    The arbitration clause is specific to issues, if the issues are not specified one can go to court 
+    despite the arbitration clause. The requirements are specified under Section 6 of the Act. 
+    TIMING OF THE APPLICATION 
     
-    Nevertheless Section 12 (2) and (4) contemplates court involvement in the appointment of the 
-    arbitral tribunal where 
-    a) the parties are unable to agree on such appointment. 
-    b) the party fails to cooperate in such appointment. 
-    c) The third party institution which may be mandated by the arbitration agreement to appoint 
-    the arbitrator fails to do so. 
-56. Appointment of Arbitrators
-57. No person shall be precluded by reason of that person’s nationality from acting as an arbitrator, 
-    unless otherwise agreed by the parties. 
-    Page98
+    The defendant is supposed to make the stay proceeding immediately before the filing of any 
+    pleading.
+    
+    Any participation in the litigation will defeat the purpose of the stay.
+    
+    It must be made no later than when the parties enter appearance or acknowledges the claim.
+    
+    A dispute is considered a difference of opinion.
+    Page117
     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-58. The parties are free to agree on a procedure of appointing the arbitrator or arbitrators and 
-    any chairman and failing such agreement— 
-    d) in an arbitration with three arbitrators, each party shall appoint one arbitrator and the 
+    
+    Once the application for stay is made the court before which the proceedings are made will 
+    automatically stay the proceedings pending the hearing of the application.
+    
+    Once the application is heard the court will determine whether to stay the proceedings and 
+    refer the matter to arbitration or whether to proceed with the matter in court. (It is the policy of 
+    the law to avoid concurrent proceedings in two different for a).
+    
+    Once the parties have agreed to settle the matter through arbitration rather than the court; that 
+    choice can not be brushed aside.
+    
+    See the following two cases 
+    CASE
+    Job Omino vs. Lalji Patel & Company \[CA 119 OF 1997]
+    CASE
+    Niazsons Kenya Limited vs. China Road & Bridge Co-operation Kenya \[2001] (Vol 2) EALR 502
+    Where the court held that for a court to grant stay of proceeding under Section 6 The court has to 
+    consider three facts
+41. Whether the applicant has taken any steps in the proceedings other than the steps allowed by 
+    the section. 
+42. Whether there are any legal impediments on the validity, operation or performance of the 
+    arbitration agreement. 
+43. Whether the suit indeed refers to a matter agreed to be referred. 
+    
+    The provision is older than the current provisions of the Act. See the words of Madan J in Agip 
+    Kenya Limited vs.Kibutu \[CA 43 of 1981]
+    CASE
+    Agip Kenya Limited vs.Kibutu \[CA 43 of 1981]
+    “The only way in which an application for stay to enforce an arbitration clause can be made is by way of 
+    notice of motion supported by affidavit; it cannot be disguised as a point of law contained in the 
+    pleadings as the application must be made before any step is taken in the suit. It cannot be incorporated
+    in pleadings, delivery of which constitutes a step in the proceedings”. 
+    
+    Under Rule 2 of the Arbitration Rules 1997 it was required that the application for stay be made
+    by Chamber Summons but changes to the Civil Procedure statutes has made it possible to effect 
+    the same using or by notice of motion. 
+    CONSTITUTING THE ARBITRAL TRIBUNAL 
+    
+    It is entirely upon the parties.
+    
+    One could have a sole arbitrator; third party arbitrator can be nominated in the agreement in 
+    practice it is not prudent to mention a specific person.
+    
+    An arbitrator can be selected by the parties.
+    
+    A better method is to have an institution or having a neutral party selecting the arbitrator.
+    
+    Suppose the institution refuses to select an arbitrator what happens? (See case law)
+    
+    The institution can also start interpreting arbitration agreement e.g by stating that there is no 
+    dispute for arbitration.
+    
+    It is also good practice to have a pedigree (The problem is that they might not have the time).
+    Page118
+    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
+    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
+    
+    In some instances each of the parties may appoint an arbitrator and the two arbitrators would 
+    select a third one,the third arbitrator may act as an umpire between the two.
+    
+    If there is failure to appoint-Section 12 (4) of the Arbitration Act provides for a remedy.
+    12(4)-If the party in default does not, within fourteen days after notice under subsection (3) has been 
+    given— 
+    a) make the required appointment; and 
+    b) notify the other party that he has done so, the other party may appoint his arbitrator as sole 
+    arbitraor, and the award of that arbitrator shall be binding on both parties as if he had been so 
+    appointed by agreement. 
+    
+    The party making the appointment will give notice to the other party;if there is default after 14 
+    days of notice .The other party may appoint a sole arbitrator.
+    
+    The party in default may challenge the appointment in the High Court but the court will only 
+    allow the challenge if it is satisfied that there is/was a good cause for the failure or refusal to 
+    appoint the arbitrator.
+    
+    The arbitrator has been appointed Section 13 of the Act requires the arbitrator to disclose any 
+    conflict interest or Interest he may have in the dispute.
+44. Grounds for challenge
+45. When a person is approached in connection with his possible appointment as an arbitrator, he 
+    shall disclose any circumstances likely to give rise to justifiable doubts as to his impartiality or 
+    independence. 
+46. From the time of his appointment and throughout the arbitral proceedings, an arbitrator shall 
+    without delay discloses any such circumstances to the parties unless the parties have already 
+    been informed of them by him. 
+47. An arbitrator may be challenged only if circumstances exist that give rise to justifiable doubts as 
+    to his impartiality and independence, or if he does not possess qualifications agreed to by the 
+    parties or if he is physically or mentally incapable of conducting the proceedings or there are 
+    justifiable doubts as to his capacity to do so. 
+48. A party may challenge an arbitrator appointed by him, or in whose appointment that party has 
+    participated, only for reasons of which he becomes aware after the appointment. 
+    
+    If the interest is such that he may not be neutral then he nust or should decline such 
+    appointment.
+    
+    According to Barnstein the test to be applied is “would a reasonable man in the position of the 
+    other party with the party’s experience of trade and knowledge of the circumstance think that 
+    there was a real risk the arbitrator could not or would not fairly determine the issue”.
+    
+    Sections 11-13 of the Arbitration Act Deals with selection and choice of the arbitrator.
+     PART III – COMPOSITION AND JURISDICTION OF ARBITRAL TRIBUNAL
+49. Determination of number of arbitrators
+50. The parties are free to determine the number of arbitrators. 
+51. Failing such determination, the number of arbitrators shall be one. 
+    Page119
+    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
+    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
+52. Where an arbitration agreement provides that the reference shall be to two arbitrators, then, 
+    unless a contrary intention is expressed in the agreement, the agreement is deemed to include a 
+    provision that the two arbitrators shall appoint a third arbitrator immediately after they are 
+    themselves appointed. 
+53. Appointment of Arbitrators
+54. No person shall be precluded by reason of that person’s nationality from acting as an arbitrator, 
+    unless otherwise agreed by the parties. 
+55. The parties are free to agree on a procedure of appointing the arbitrator or arbitrators and any 
+    chairman and failing such agreement— 
+    a) in an arbitration with three arbitrators, each party shall appoint one arbitrator and the 
     two arbitrators so appointed shall appoint the arbitrator;
-    e) in an arbitration with two arbitrators, each party shall appoint one arbitrator; and 
-    f) in an arbitration with one arbitrator, the parties shall agree on the arbitrator to be 
+    b) in an arbitration with two arbitrators, each party shall appoint one arbitrator; and 
+    c) in an arbitration with one arbitrator, the parties shall agree on the arbitrator to be 
     appointed. 
-59. Unless the parties otherwise agree, where each of two parties to an arbitration agreement is to 
+56. Unless the parties otherwise agree, where each of two parties to an arbitration agreement is to 
     appoint an arbitrator and one party (“the party in default”)— 
-    d) has indicated that he is unwilling to do so; 
-    e) fails to do so within the time allowed under the arbitration agreement; or 
-    f) fails to do so within fourteen days (where the arbitration agreement does not limit the 
+    a) has indicated that he is unwilling to do so; 
+    b) fails to do so within the time allowed under the arbitration agreement; or 
+    c) fails to do so within fourteen days (where the arbitration agreement does not limit the 
     time within which an arbitrator must be appointed by a party), the other party, having 
     duly appointed an arbitrator, may give notice in writing to the party in default that he 
     proposes to appoint his arbitrator to act as sole arbitrator. 
-60. If the party in default does not, within fourteen days after notice under subsection (3) has 
-    been given— 
-    c) make the required appointment; and 
-    d) notify the other party that he has done so, the other party may appoint his arbitrator 
-    as sole arbitrator, and the award of that arbitrator shall be binding on both parties as 
-    if he had been so appointed by agreement. 
-61. Where a sole arbitrator has been appointed under subsection (4), the party in default may, upon 
+57. If the party in default does not, within fourteen days after notice under subsection (3) has been 
+    given— 
+    a) make the required appointment; and 
+    b) notify the other party that he has done so, the other party may appoint his arbitrator as 
+    sole arbitrator, and the award of that arbitrator shall be binding on both parties as if he 
+    had been so appointed by agreement. 
+58. Where a sole arbitrator has been appointed under subsection (4), the party in default may, upon 
     notice to the other party, apply to the High Court within fourteen days to have the appointment 
     set aside. 
-62. The High Court may grant an application under subsection (5) only if it is satisfied that there was 
+59. The High Court may grant an application under subsection (5) only if it is satisfied that there was 
     good cause for the failure or refusal of the party in default to appoint his arbitrator in due time.
-63. The High Court, if it grants an application under subsection (5), may, by consent of the parties or 
+60. The High Court, if it grants an application under subsection (5), may, by consent of the parties or 
     on the application of either party, appoint a sole arbitrator. 
-64. A decision of the High Court in respect of a matter under this section shall be final and not be 
+61. A decision of the High Court in respect of a matter under this section shall be final and not be 
     subject to appeal. 
-65. The High Court in appointing an arbitrator shall have due regard to any qualifications required of 
+62. The High Court in appointing an arbitrator shall have due regard to any qualifications required of 
     an arbitrator by the agreement of the parties and to such considerations as are likely to secure 
     the appointment of an independent and impartial arbitrator and, in the case of a sole or third 
     arbitrator, shall take into account the advisability of appointing an arbitrator of a nationality 
     other than those of the parties. 
-66. Termination of the Arbitrators Mandate 
-    
-    The court can terminate the mandate of an arbitrator on application by a party where the 
-    arbitrator
-    a) Unable to perform the functions of his office or for any other reason fails to act without 
-    undue delay or
-    b) Withdraws from his office or
-    c) Where the parties agree to the termination of the mandate
-    
-    See Section 15 of the Act 
-    Page99
+63. Grounds for challenge
+64. When a person is approached in connection with his possible appointment as an arbitrator, he 
+    shall disclose any circumstances likely to give rise to justifiable doubts as to his impartiality or 
+    independence. 
+    Page120
     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-67. Failure or impossibility to act
-68. The mandate of an arbitrator shall terminate if— 
-    a) he is unable to perform the functions of his office or for any other reason fails to conduct the 
-    proceedings properly and with reasonable dispatch; or 
-    b) he withdraws from his office; or 
-    c) the parties agree in writing to the termination of the mandate. 
-69. If there is any dispute concerning any of the grounds referred to in subsection (1)(a), a party 
-    may apply to the High Court to decide on the termination of the mandate. 
-70. A decision of the High Court under subsection (2) shall be final and shall not be subject to 
-    appeal. 
-71. Where under this section or section 14(2), an arbitrator withdraws from his office or a party 
-    agrees to the termination of the mandate of an arbitrator that shall not imply acceptance of the 
-    validity of any ground referred to in this section or section 16(3). 
-72. Review of the Arbitral Tribunal’s Ruling on its Jurisdiction 
+65. From the time of his appointment and throughout the arbitral proceedings, an arbitrator shall 
+    without delay discloses any such circumstances to the parties unless the parties have already 
+    been informed of them by him. 
+66. An arbitrator may be challenged only if circumstances exist that give rise to justifiable doubts as 
+    to his impartiality and independence, or if he does not possess qualifications agreed to by the 
+    parties or if he is physically or mentally incapable of conducting the proceedings or there are 
+    justifiable doubts as to his capacity to do so. A party may challenge an arbitrator appointed by 
+    him, or in whose appointment that party has participated, only for reasons of which he becomes 
+    aware after the appointment. 
+    INTERIM MEASURES OF PROTECTION OF THE SUBJECT MATTER 
     
-    The arbitral tribunal has discretion to rule on its own jurisdiction (Section 17) 
+    How do you protect the subject matter? Before the appointment of arbitrators and after they 
+    have been appointed.
     
-    Where the arbitral tribunal rules that it has jurisdiction any party aggrieved by the tribunal’s 
-    ruling may apply to the court to decide the matters.
+    The protection is needed to prevent against wastage and deterioration of evidence.
     
-    Such application must be made within 30 days of the notice of ruling.
-73. Court Assistance in Taking Evidence 
+    Section 7 of the Act empowers the court to grant interim orders to the parties before or during 
+    the Arbitral proceedings.
     
-    The Court may under Section 28 of the Arbitration Act assist the arbitral tribunal in taking 
-    evidence.
+    Section 18 (1) of the Act grants the Arbitral Tribunal similar powers but in respect to the subject 
+    matter of the dispute.
+67. Interim measures by court
+68. It is not incompatible with an arbitration agreement for a party to request from the High Court, 
+    before or during arbitral proceedings, an interim measure of protection and for the High Court 
+    to grant that measure. 
+69. Where a party applies to the High Court for an injunction or other interim order and the arbitral 
+    tribunal has already ruled on any matter relevant to the application, the High Court shall treat 
+    the ruling or any finding of fact made in the course of the ruling as conclusive for the purposes 
+    of the application. 
+70. Power of arbitral tribunal
+    d) Unless the parties otherwise agree, an arbitral tribunal may, on the application of a party— 
+    d) Order any party to take such interim measure of protection as the arbitral tribunal may 
+    consider necessary in respect of the subject matter of the dispute, with or without an 
+    ancillary order requiring the provision of appropriate security in connection with such a 
+    measure; or 
+    e) Order any party to provide security in respect of any claim or any amount in dispute; or 
+    f) Order a claimant to provide security for costs. 
+    e) The arbitral tribunal or a party with the approval of the arbitral tribunal may seek assistance 
+    from the High Court in the exercise of any power conferred on the arbitral tribunal under 
+    subsection (1). 
+    f) If a request is made under subsection (2) the High Court shall have, for the purposes of the 
+    arbitral proceedings, the same power to make an order for the doing of anything which the 
+    arbitral tribunal is empowered to order under subsection (1) as it would have in civil 
+    proceedings before that Court, but the arbitral proceedings shall continue notwithstanding 
+    that a request has been made and is being considered by the High Court. 
     
-    Such application may be by the arbitral tribunal or a party with the approval of the tribunal.
-    
-    Once such application is made the court may execute the request.
-    
-    There is discretion for the court to apply the rules of evidence.
-74. Court assistance in taking evidence
-    The arbitral tribunal, or a party with the approval of the arbitral tribunal, may request from the High 
-    Court assistance in taking evidence, and the High Court may execute the request within its competence 
-    and according to its rules on taking evidence. 
-    THE ROLE OF THE COURTS AFTER THE ARBITRATION PROCEEDINGS 
-75. Appeals on a Question of Law Arising in Domestic Arbitration 
-    
-    Vide Section 39 of the Act-Parties in a domestic arbitration may agree to have appeals on 
-    question of law arising in the course of the arbitration or in the award being subjected to an 
-    appeal to the High Court. 
-76. Questions of law arising in domestic arbitration
-77. Where in the case of a domestic arbitration, the parties have agreed that— 
-    a) an application by any party may be made to a court to determine any question of law 
-    arising in the course of the arbitration; or 
-    b) an appeal by any party may be made to a court on any question of law arising out of the 
-    award,such application or appeal, as the case may be, may be made to the High Court 
-    Page100
+    Interim reliefs (provisional and conservatory) are concerned with the requirement of a party for 
+    immediate and temporary protection of rights or property pending a decision on the merits by 
+    the Arbitral Tribunal. 
+    Page121
     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-78. On an application or appeal being made to it under subsection (1) the High Court shall—
-    a) determine the question of law arising 
-    b) confirm, vary or set aside the arbitral award or remit the matter to the arbitral tribunal 
-    for re-consideration or, where another arbitral tribunal has been appointed, to that 
-    arbitral tribunal for consideration. 
-79. Notwithstanding sections 10 and 35 an appeal shall lie to the Court of Appeal against a decision 
-    of the High Court under subsection (2)— 
-    a) if the parties have so agreed that an appeal shall lie prior to the delivery of the arbitral 
-    award; or 
-    b) the Court of Appeal, being of the opinion that a point of law of general importance is 
-    involved the determination of which will substantially affect the rights of one or more of 
-    the parties, grants leave to appeal, and on such appeal the Court of Appeal may exercise 
-    any of the powers which the High Court could have exercised under subsection (2). 
-80. An application or appeal under this section shall be made within the time limit and in the 
-    manner prescribed by the Rules of Court applicable, as the case may be, in the High Court or the 
-    Court of Appeal. 
-81. When an arbitral award has been varied on appeal under this section, the award so varied shall 
-    have effect as if it were the award of the arbitral tribunal concerned.
     
-    The court may either determine the question of law arising or confirm ,vary or set aside the 
-    arbitral award or remit the matter to the arbitral tribunal for re-consideration or where another 
-    tribunal has been appointed to the arbitral tribunal for consideration. 
+    They may include a number of objectives including: 
+71. To preserve or create a state of facts or of law which will secure effective execution of 
+    the Arbitral award. 
+72. To stabilize the relationship between the parties for the duration of the proceeding. 
+73. Measures relating to evidence may be directed to preserve the evidence. 
+    WHO MAY GRANT THE INTERIM RELIEF 
     
-    Unlike under the English Arbitration Act where an appeal to the High Court is as of right under 
-    Kenyan law parties wishing to reserve their rights to appeal on a question of law must do so 
-    expressly in the arbitration agreement. 
+    Application for interim relief can only be directed to the tribunal once it has been appointed; the 
+    court may grant the relied under Section 7 of the Act.
     
-    An appeal to the Court on a point of law is not a review of the entire award as contemplated by 
-    Section 35.The Court’s jurisdiction is limited to consideration of the issue of law raised and must 
-    accept the facts as found by the arbitrator . 
+    However the court will not likely grant interim measures which should be more properly be 
+    sought from the Arbitral Tribunal.
     
-    When an arbitral award has been varied on appeal the award so varied shall have effect as if it 
-    were the award of the arbitral tribunal concerned. 
-82. Setting Aside the Award 
-83. Application for setting aside arbitral award
-84. Recourse to the High Court against an arbitral award may be made only by an application for 
-    setting aside the award under subsections (2) and (3). 
-85. An arbitral award may be set aside by the High Court only if— 
-    a) the party making the application furnishes proof— 
-    i. that a party to the arbitration agreement was under some incapacity; or 
-    ii. the arbitration agreement is not valid under the law to which the parties have 
-    subjected it or, failing any indication of that law, the laws of Kenya; or 
-    iii. the party making the application was not given proper notice of the 
-    appointment of an arbitrator or of the arbitral proceedings or was otherwise 
-    unable to present his case; or 
-    iv. the arbitral award deals with a dispute not contemplated by or not falling within 
-    the terms of the reference to arbitration or contains decisions on matters 
-    beyond the scope of the reference to arbitration, provided that if the decisions 
-    Page101
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    on matters referred to arbitration can be separated from those not so referred, 
-    only that part of the arbitral award which contains decisions on matters not 
-    referred to arbitration may be set aside; or 
-    v. the composition of the arbitral tribunal or the arbitral procedure was not in 
-    accordance with the agreement of the parties, unless that agreement was in 
-    conflict with a provision of this Act from which the parties cannot derogate; or 
-    failing such agreement, was not in accordance with this Act; or 
-    vi. the making of the award was induced or affected by fraud, bribery, undue 
-    influence or corruption; 
-    b) the High Court finds that— 
-    i. the subject-matter of the dispute is not capable of settlement by arbitration 
-    under the law of Kenya; or 
-    ii. the award is in conflict with the public policy of Kenya. 
-86. An application for setting aside the arbitral award may not be made after 3 months have 
-    elapsed from the date on which the party making that application had received the arbitral 
-    award, or if a request had been made under section 34 from the date on which that request had 
-    been disposed of by the arbitral award. 
-87. The High Court, when required to set aside an arbitral award, may, where appropriate and if so 
-    requested by a party suspend the proceedings to set aside the arbitral award for such period of 
-    time determined by it in order to give the arbitral tribunal an opportunity to resume the arbitral 
-    proceedings or to take such other action as in the opinion of the arbitral tribunal will eliminate 
-    the grounds for setting aside the arbitral award. 
+    The court is reminded of Section 10 of the Act which provides that the court should not 
+    intervene except as provide for by the Act.
+74. Extent of court intervention
+    Except as provided in this Act, no court shall intervene in matters governed by this Act. 
     
-    Vide Section 35 of the Act-The Court may on application of the party set aside an arbitration 
-    award where the parties demonstrates that
-    i. A party to the arbitration agreement was under some incapacity
-    ii. The arbitration agreement is not valid under the law to which the parties have subjected 
-    it or failing any indication of the law the law of Kenya (An arbitral award may be asset 
-    aside where the High Court finds that the dispute is incapable of settlement by 
-    arbitration under the law of Kenya. The Court will also set aside an award that is in 
-    conflict with Kenya’s Public policy).See the following two cases:
+    Section 7 of the Act does not regulate the interim measures that can be provided (no specific 
+    list)
+    
+    The approaches of Kenyan Courts have tended to approach this area akin to injunctive relief. 
+    See the following Three Cases 
     CASE
-    Christ For All Nations vs. Apollo Insurance Co Ltd \[2001] KLR 483
-    The court discussed the defence of public policy against the enforcement of an arbitral awards. It held 
-    that an award might conflict with Kenya’s public policy if it was either 
-    a) Inconsistent with the Constitution or other laws of Kenya whether written or unwritten. 
-    b) Inimical to the national interest of Kenya 
-    c) Contrary to justice and morality 
-    The court held that the second category included the interest of national defence and security, good 
-    diplomatic relations with friendly nations and the economic prosperity of Kenya. The third category 
-    includes considerations whether the award was induced by corruption or fraud or was founded on a 
-    contract contrary to public morals. 
+    Don-wood vs. Kenya Pipeline Ltd (HCCC 104 OF 2004)-Ojwang JB 
+    In which decisions it was held in order to succeed the applicant has to show he has a prima facie case 
+    with a possibility of success pending the determination of issue in accordance with the agreement. 
+    See also Mugoya Construction and Engineering vs. NSSF (Ransley J)
     CASE
-    Glencore Grain Ltd vs. Grain Millers Ltd \[2002] KLR 1
-    The court held that the enforcement of an arbitral award which awarded compensation for a contract 
-    the performance of which would have released onto the Kenyan market maize which had been certified 
-    Page102
+    CMC Holding Ltd vs. Jaguar,LandRover Export Limited \[2013] eKLR
+    Where the court stated “ The orders are not automatic the purpose of interim measures of protection is 
+    to ensure that the subject matter will be in the same state as it was at the commencement or during the 
+    arbitral proceedings. 
+    CASE 
+    Safaricom Ltd vs. Ocean View Beach Hotel Ltd \[CA No 327 of 2009](Nyamu J)
+    The court stated the essentials to be taken into account in issuing the interim measures would be 
+75. The existence of an arbitration agreement. 
+76. Whether the subject matter of the Arbitral Agreement is under threat. 
+77. In the special circumstance which is the appropriate measure of protection after the assessment 
+    of the merits of application. 
+78. For what period must the measure be given especially if requested before the commencement 
+    of the arbitration so as to avoid encroaching in the tribunal’s decision making powers. 
+    Page122
     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    as unfit for human consumption was contrary to public policy.
-    iii. The party making the application was not given proper notice of the appointment of an 
-    arbitrator or the arbitral proceedings or was otherwise unable to present his case.
-    iv. The arbitral award deals with a dispute not contemplated by or failing within the terms 
-    of reference to arbitration or contains decisions on matters beyond the scope of the 
-    reference to arbitration, provided that if the decisions on matters referred to arbitration 
-    can be separated from those not so referred only that part of the arbitral award which 
-    contains decisions on matters not referred to arbitration may be set aside.
-    v. The composition of the arbitral tribunal or the arbitral procedure was not in accordance 
-    with the agreement of the parties, unless that agreement was in conflict with the 
-    provision of the Act from which the parties cannot derogate; or failing such agreement 
-    was not in accordance with the Act.
-    vi. The High Court finds that
-    a) The subject matter of the dispute is not capable of settlement by arbitration 
-    under the Kenyan law.
-    b) The award is in conflict with public policy of Kenya.
     
-    An application for setting aside the arbitral award may not be made after 3 months have 
-    elapsed from the date on which the party making that application had received the arbitral 
-    award or if a request had been made under section 36 from the date on which that request had 
-    been disposed of by the arbitral award.
-88. Recognition and Enforcement of Awards 
+    Interim measures by their nature are not defined and questions have been asked if they stretch 
+    to security of cost.
     
-    Subject to Section 35 and 37 of the Act an arbitral award irrespective of the state in which it 
-    was made shall be recognized as binding and upon application in writing to the High Court shall 
-    be enforced as such. The party shall furnish the court with the duly signed original authenticated 
-    copy of the award to the court.
+    See Coppee Lavalin vs. Ken Ren Chemicals (In Liquidation) \[1994] Vol 2 AER 449
     CASE
-    Kundan Singh Construction Ltd vs. Kenya Ports Authority \[HCCC No.794 of 2003]
-    An application for recognition and enforcement of an arbitral award was struck out for failure to comply 
-    with Section 36 (2) of the Arbitration Act. The Court found that there was not a duly authenticated 
-    original arbitral award or a duly certified copy of it. Rather the court found that was not the court’s 
-    record were photocopies of the arbitral award and arbitration agreement contrary to the requirements 
-    of section 36 (2) of the Act which could only be waived upon application which had not been made. 
-89. Refusal of Recognition or Enforcement of the Arbitral Award. 
+    Coppee Lavalin vs. Ken Ren Chemicals (In Liquidation) \[1994] Vol 2 AER 449
+    INTERIM MEASURES OF THE TRIBUNAL 
     
-    See Section 37 of the Act 
-90. Grounds for refusal of recognition or enforcement
-91. The recognition or enforcement of an arbitral award, irrespective of the state in which it was 
-    made, may be refused only— 
-    a) at the request of the party against whom it is invoked, if that party furnishes to the High 
-    Page103
+    Section 18 of the Act gives the arbitral tribunal at the request of a party the power to order any 
+    party to make interim orders of protection in respect of the subject matter of the dispute.
+    
+    The tribunal’s power is more limited than that of the court under Section 7.
+    
+    The Tribunal’s power may be excluded in the agreement of the parties.
+    
+    The tribunal would also seek the powers or assistance of the High Court to enforce the Interim 
+    measures .See Section 18 (2) of the Act. 
+    
+    The arbitrator can not order interim measures to 3rd parties (parties who are not subject/party 
+    to the arbitration).
+    
+    Even where measures are directed to a party it is necessary for the applicant to consider 
+    whether the tribunal will be able to ensure compliance if the matter is urgent and if voluntary 
+    compliance is uncertain the party may be advised to proceed to court directly.
+    
+    The tribunal power may be limited by the agreement of the parties.
+    
+    Some institutional arbitration rules give the tribunal powers to grant specific reliefs’ e.g. 
+    CIArb.Rules provide that the arbitrator has jurisdiction to grant injunctive relief and 
+    conservancy orders, orders for the protection, storage, sale and disposal of any property and 
+    provide for security of cost.
+    Page123
     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    Court proof that—
-    i. a party to the arbitration agreement was under some incapacity; or 
-    ii. the arbitration agreement is not valid under the law to which the parties have 
-    subjected it or, failing any indication of that law, under the law of the state 
-    where the arbitral award was made; 
-    iii. the party against whom the arbitral award is invoked was not given proper 
-    notice of the appointment of an arbitrator or of the arbitral proceedings or was 
-    otherwise unable to present his case; or 
-    iv. the arbitral award deals with a dispute not contemplated by or not falling within 
-    the terms of the reference to arbitration, or it contains decisions on matters 
-    beyond the scope of the reference to arbitration, provided that if the decisions 
-    on matters referred to arbitration can be separated from those not so referred, 
-    that part of the arbitral award which contains decisions on matters referred to 
-    arbitration may be recognized and enforced; or 
-    v. the composition of the arbitral tribunal or the arbitral procedure was not in 
-    accordance with the agreement of the parties or,failing any agreement by the 
-    parties, was not in accordance with the law of the state where the arbitration 
-    took place; or 
-    vi. the arbitral award has not yet become binding on the parties or has been set 
-    aside or suspended by a court of the state in which, or under the law of which, 
-    that arbitral award was made; or 
-    vii. the making of the arbitral award was induced or affected by fraud, bribery, 
-    corruption or undue influence or 
-    b) if the High Court finds that— 
-    i. the subject-matter of the dispute is not capable of settlement by arbitration 
-    under the law of Kenya; or 
-    ii. the recognition or enforcement of the arbitral award would be contrary to the 
-    public policy of Kenya. 
-92. If an application for the setting aside or suspension of an arbitral award has been made to a 
-    court referred to in subsection (1) (a) (vi), the High Court may, if it considers it proper, adjourn 
-    its decision and may also, on the application of the party, claiming recognition or enforcement 
-    of the arbitral award, order the other party to provide appropriate security. 
+    THE AWARD –BY GEOFFREY IMENDE AND WANJIRU NGIGE 
+    Definition 
     
-    The recognition or enforcement of arbitral award irrespective of the state in which it was made 
-    may be refused only At the request of the party against whom it is invoked if that party 
-    furnishes to the High Court proof that:
-    I. A party to the arbitration agreement was under some incapacity 
-    II. The arbitration agreement is not valid under the law to which the parties have subjected 
-    it or failing any indication of that law, the law of the state where the arbitral award was 
-    made. 
-    III. The party against whom the arbitral award is invoked was not given proper notice of the 
-    appointment of an arbitrator or of the arbitral proceedings or was otherwise unable to 
-    present his case
-    IV. The arbitral award deals with a dispute not contemplated by or not falling within the 
-    terms of reference to arbitration or contains decisions on matters beyond the scope of 
-    the reference to arbitration provided that if the decisions on matters relent to 
-    arbitration can be separated from those not so referred that part of the arbitral award 
-    Page104
+    Section 3 (1) of The Arbitration Act 1995 defines an Arbitral Award as “any award of an arbitral 
+    tribunal and includes an interim arbitral award”. 
+    
+    The above definition is quite unclear Russell defines an award as the “final determination of a 
+    particular issue or claim in the arbitration.” 
+    Distinction between Award and Orders for Directions
+    
+    An award (whether interim or final) is different from Orders and Directions issued by the 
+    arbitrators (commonly referred to as orders for direction) which address the procedure by 
+    which the Tribunal will be guided under Section 20 (2) of the Arbitration of the Act.
+79. Determination of rules of procedure
+80. Subject to the provisions of this Act, the parties are free to agree on the procedure to be 
+    followed by the arbitral tribunal in the conduct of the proceedings. 
+81. Failing an agreement under subsection (1), the arbitral tribunal may conduct the arbitration in 
+    the manner it considers appropriate, having regard to the desirability of avoiding unnecessary 
+    delay or expense while at the same time affording the parties a fair and reasonable 
+    opportunity to present their cases. 
+82. The power of the arbitral tribunal under subsection (2) includes the power to determine the 
+    admissibility, relevance, materiality and weight of any evidence and to determine at what point 
+    an argument or submission in respect of any matter has been fairly and adequately put or made.
+83. Every witness giving evidence and every person appearing before an arbitral tribunal shall have 
+    at least the same privileges and immunities as witnesses and advocates in proceedings before a 
+    court. 
+84. The tribunal may direct that a party or witness shall be examined on oath or affirmation and 
+    may for that purpose administer or take the necessary oath or affirmation. 
+    
+    Thus matters to do with procedure ,timetables and appearances before the arbitrator are 
+    addressed by Orders For Directions whereas determinations of jurisdiction and or the applicable 
+    substantive law would be addressed by an interim award (e.g. matters covered by section 17 of 
+    the Arbitration Act would be determined in an Interim Award as these matters go to substance 
+    rather than procedure). 
+    
+    The distinction is necessary because while parties may have recourse to the courts where there 
+    is an Award, whether Final or Interim the courts may not intervene where the issue is solely 
+    procedural (See Section 10 which limits the courts intervention to the instances provide by the 
+    Act. 
+    CATEGORIES OF AWARDS 
+85. FINAL AWARDS 
+    
+    All awards may be said to be final in that (subject to the possibility of challenge in the 
+    court) they dispose of one or more of the issues in dispute between parties and are 
+    enforceable.
+    
+    However the term “Final Award” is customarily reserved for an award that finally 
+    determines all issues between the parties.
+    
+    Final Awards are said to be “final” in three senses
+    Page124
     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    which contains decisions on matters referred to arbitration may be recognized and 
-    enforced.
-    V. The composition of the arbitral tribunal or the arbitral procedure was not in accordance 
-    with the agreement of the parties or failing any agreement by the parties, was not in 
-    accordance with the law of the state where the arbitration took place.
-    VI. The arbitral award has not yet become binding on the parties or has been set aside or 
-    suspended by the court of the state in which or under the law of which that arbitral 
-    award was made
-    VII. If the High Court finds that:
-    a) The subject matter of the dispute is not capable of settlement by arbitration 
-    under the law of Kenya or
-    b) The recognition or enforcement of the arbitral award would be contrary to the 
-    public policy of Kenya.
+    a) Firstly an Award is said to be final if it determines all the issues in the arbitration 
+    or determines all issues not previously dealt with in prior awards.
+    b) Secondly an Award is final in that it is binding on the parties.
+    c) Subject to certain exceptions the delivery of the final award renders the arbitral 
+    tribunal functus officio.
     
-    If an application for the setting aside or suspension of an arbitral award has been made to a 
-    court referred to in subsection (1) (a) (vi) the High Court may if it considers it proper adjourn its 
-    decision and may also on application of the party claiming recognition or enforcement of the 
-    arbitral award order the other party to provide appropriate security.
+    Section 32 A of the Act contains express provision as to the finality and binding nature 
+    of the arbitral award as follows: Except as otherwise agreed by the parties an arbitral 
+    award is final and binding upon the parties to it and no recourse is available against the 
+    award otherwise than in the manner provided by this Act.
     
-    The criteria observed by Courts in setting aside the award of the arbitral tribunal under Section 
-    35 of the Act and refusing to recognize or to enforce the award under Section 37 of the Act have 
-    been spelt in two leading Court of Appeal decisions
+    See the case of Rashid Moledina and Company Ltd vs. Hoima Ginners Ltd which set out 
+    the court’s approach to an arbitration award:
     CASE
-    Safaricom Limited vs. Ocean view Beach Hotel Limited and 2 Others \[2010] eKLR
-    Safaricom Ltd (applicant) entered into a lease agreement with Ocean View Beach Hotel (1ST Respondent) 
-    over LR No.4709 Section 1 Mainland North, Mombasa for 9 years and 11 months. 
-    The Lease Agreement had an arbitration clause. The lease would enable the applicant to erect on the 
-    suit land tower antennae, a dish communication business. The 1st respondent ultimately refused to sign 
-    the lease agreement because the 2nd respondent (Salim Sultan Moloo) was a charge over the suit land 
-    and refused to consent to the lease. The 2nd respondent issued a notice to vacate to the applicant. 
-    There was also a 3rd Respondent (one Alsai (K) Ltd) which claimed to have a registered lease over the 
-    suit land and demanded that the applicant remove its communication tower and other apparatus from 
-    the suit land. 
-    The 2nd and 3rd respondents were not parties to the arbitration. Pending arbitration the applicant sought 
-    preservatory orders (an injunction) from the High Court under Section 7 of the Arbitration Act. 
-    The Court of Appeal Held that pursuant to section 39 (3) of the Arbitration Act; appeal lies to the Court 
-    of Appeal when parties so agree and High Court grants leave to appeal to the Court of Appeal or the 
-    Court of Appeal grants special leave to appeal. The jurisdiction of the Court of Appeal is circumscribed to
-    determining questions of law arising in the course of arbitration and/or to confirm, vary or set aside 
-    arbitral award or remit the matter to arbitral tribunal for reconsideration. 
-    In absence of an agreement by the parties to apply to High Court any matter arising from the arbitration 
-    or to appeal to High Court or the Court of Appeal, neither the High Court nor the Court of Appeal has the 
-    jurisdiction to entertain the Application or the Appeal. The agreement to appeal against the arbitral 
-    Page105
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    award or to make an application to the High Court must be contained in the arbitration agreement itself.
-    CASE
-    Anne Mumbi Hinga vs. Victoria Njoki Gathara \[2009] eKLR
-    The vendor (respondent) vide an agreement dated 14th January 1998,agreed with the appellant to sell 
-    the suit property to the appellant for Ksh.1.5M.The appellant paid Ksh 230,000 on execution of the 
-    agreement and the balance of Ksh.1,270,000 was to be paid within 60 days of execution of the sale 
-    agreement. Parties disagreed on the manner of the payment of the balance of the purchase price and 
-    because the sale agreement had an arbitration clause, vide the arbitration, the Chairman of the Law 
-    Society appointed a sole arbitrator. 
-    After hearing and giving notice to the parties, the arbitrator made and published his award on 19th
-    October 1999.The arbitrator found that the respondent had fully complied with the terms of the sale 
-    agreement and that the appellant was in breach. After reading of the final award the arbitrator 
-    forwarded copies of the award to the advocates for the parties and served the appellant with the notice 
-    of filing the award in court. 
-    The crux of the appeal was that the appellant had been notified of the date of the reading of the award 
-    and that its advocate was not notified of the making of the award, Further the appellant contended that 
-    a copy of the award was not availed to them. The appellant therefore sought to have the award struck 
-    out or not to be enforced or recognized. The High Court dismissed the appeal dismissed the appeal and 
-    found as a matter of fact both the notice of the making of the award and the application were duly 
-    served as required. The appellant appealed to the Court of Appeal. 
-    The Court of appeal held that the power of the High Court over an arbitral tribunal is exclusively 
-    circumscribed in Section 35 and 37 of the Arbitration Act. 
-    The Court further stated that Section 35 of the Arbitration Act bars any challenge of the arbitral award 
-    even for a valid reason after 3 months from the date of delivery of the award…………Thus any 
-    intervention by the Court of Appeal against the arbitral proceedings or the award can only be valid with 
-    prior consent of the parties to the arbitration pursuant to section 39 (2) of the Arbitration .Even where 
-    such consent is in existence the consent can only be on questions of law and nothing else. An appeal to 
-    the Court of Appeal must be with leave of the High Court or special leave of the Court of Appeal. In 
-    absence of all the foregoing preconditions to appealing to the Court of Appeal an appeal to the Court of 
-    Appeal is improper and incompetent. 
-    While commenting on the concept of finality of arbitral process, the Court of Appeal held that 
-    permitting enhanced court review of arbitral awards opens the door to the “full bore” evidentiary 
-    appeals that render informal arbitration merely a prelude to a more cumbersome and time consuming 
-    judicial review process. Thus judicial review of the arbitral awards should be limited to specific grounds 
-    listed in the statute. The appeal was thus struck out. 
-    Page106
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    COURT SUPERVISED ARBITRATION COURT ORDERED ARBITRATION UNDER ORDER 46, CIVIL 
-    PROCEDURE CODE 
+    Rashid Moledina and Company Ltd vs. Hoima Ginners Ltd
+    The court set out the approach to an arbitral award it stated 
+    i. “Generally speaking the courts will be slow to interfere with the award in an arbitration having 
+    regard to the fact that the parties to the dispute have chosen their method of settling their 
+    dispute and have agreed to be bound by the arbitrator’s decision ,but the courts will do so 
+    whenever this becomes necessary in the interests of justice and will act if it is shown as it is 
+    alleged in this case, that the arbitration in arriving at their decision have done so on wrong 
+    understanding or interpretation of the law”. 
     
-    Arbitration proceedings under Order 46 of the Civil Procedure Code are regarded as a court 
-    supervised process.
+    Courts are generally reluctant to interfere with an Award outside the ambit of Section 35 and 37 
+    of the Act. 
     
-    Thus the court is able to intervene to a greater extent than is provided for by the Arbitration Act.
-    ORDER 46:ARBITRATION UNDER ORDER OF A COURT AND OTHER ALTERNATIVE DISPUTE RESOLUTION
-    \[Order 46, rule 1.] Parties to a suit may apply for arbitration. 
-93. Where in any suit all the parties interested who are not under disability agree that any matter in 
-    difference between them in such suit shall be referred to arbitration, they may,at any time 
-    before judgment is pronounced, apply to the court for an order of reference. 
-    \[Order 46, rule 2.] Appointment of arbitrator. 
-94. The arbitrator shall be appointed in such manner as may be agreed upon between the parties. 
-    \[Order 46, rule 3.] Form of order. 
-95. (1) The court shall, by order, refer to the arbitrator the matter in difference which he is required 
-    to determine, and shall fix such time as it thinks reasonable for the making of the award, and 
-    shall specify such time in the order. 
-    (2) Where a matter is referred to arbitration, the court shall not, save in the manner and to the 
-    extent provided in this Order, deal with such matter in the suit. 
-    \[Order 46, rule 4.] Provisions where two or more arbitrators. 
-96. (1) Where the reference is to two or more arbitrators provision shall be made in theorder for a 
-    difference of opinion among the arbitrators — 
-    a) by the appointment of an umpire; or 
-    b) by declaring that, if the majority of the arbitrators agree, the decision of the majority 
-    shall prevail; or 
-    c) by empowering the arbitrators to appoint an umpire; or 
-    d) otherwise as may be agreed between the parties, or, if they cannot agree, as the 
-    courtmay determine. 
-    (2) Where an umpire is appointed, the court shall fix such time as it thinks reasonable for the 
-    making of his award in case he is required to act. 
-    \[Order 46, rule 5.] Power to appoint arbitrator. 
-97. (1) In any of the following cases, namely — 
-    a) where the parties cannot agree within thirty days with respect to the appointment of an 
-    arbitrator, or the person appointed refuses to accept the office of arbitrator; or 
-    b) where the arbitrator or umpire— 
-    i. dies; or 
-    ii. refuses or neglects to act or becomes incapable of acting; or 
-    iii. leaves Kenya in circumstances showing that he will probably not return at an 
-    Page107
-    ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-    THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-    early date; or
-    c) where the arbitrators are empowered by the order of reference to appoint an umpire 
-    and fail to do so, any party may serve the other or the arbitrators as the case may be 
-    with a written notice to appoint an arbitrator or umpire. 
-    (2) If, within seven clear days after such notice has been served or such further time as the court 
-    may in each case allow, no arbitrator or no umpire is appointed, as the case may be, the court 
-    may, on application by the party who gave the notice, and after giving the other party an 
-    opportunity of being heard, appoint an arbitrator or umpire, or make an order superseding the 
-    arbitration, and in such case shall proceed with the suit. 
-    \[Order 46, rule 6.] Power of arbitrator or umpire appointed by court. 
-98. Every arbitrator or umpire appointed under rule 4 or rule 5 shall have the like powers as if his 
-    name had been inserted in the order of reference. 
-    \[Order 46, rule 7.] Summoning witnesses and default. 
-99. (1) The court shall issue the same processes to the parties and witnesses whom the arbitrator or 
-    umpire desires to examine as the court may issue in suits tried before it. 
-    (2) Persons not attending in accordance with such process or making any other default, or 
-    refusing to give their evidence, or are guilty of any contempt to the arbitrator or umpire during 
-    the investigation of the matters referred, shall be subject to the like disadvantages, penalties, 
-    and punishments, by order of the court on the representation of the arbitrator or umpire, as 
-    they would incur for the 111cc offences in suits tried before the court. 
-    \[Order 46, rule 8.] Extension of time for making award. 
-100. (1) The parties may, by filing an agreement in writing, extend the time for the making of the 
-     award, whether or not at the date of the agreement time has expired, and whether or not an 
-     award has been made since the expiry of the time allowed. 
-     (2) On application made by a party, arbitrator or umpire on notice, the court may either extend 
-     the time for the making of the award, whether or not at the date of the application time has 
-     expired, and whether or not an award has been made since the expiry of the time allowed, or 
-     make an order superseding the arbitration in which case it shall proceed with the suit. 
-     \[Order 46, rule 9.] Where umpire may arbitrate in lieu of arbitrators. 
-101. Where an umpire has been appointed he may enter on the reference in the place of the 
-     arbitrators — 
-     a) if they have allowed the appointed time to expire without making an award, or 
-     b) if they have delivered to the court or to the umpire a notice in writing stating that they 
-     cannot agree. 
-     \[Order 46, rule 10.] Award to be signed, dated and filed. 
-102. Where an award in a suit has been made, the persons who made it shall sign it, date it and cause 
-     it to be filed in court within fourteen days together with any depositions and documents which 
-     have been taken and proved before them. 
-     Page108
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-     \[Order 46, rule 11.] Time for reading award may be fixed.
-103. (1) The registrar shall within fourteen days of filing of the award notify the parties of such filing 
-     and the notice shall specify a date and time for reading the award. 
-     (2) The award shall be read within thirty days of the notice. 
-     (3) On the date and at the time fixed by the notice the award shall be read by the registrar to 
-     such of the parties as are present. 
-     \[Order 46, rule 12.] Statement of special case by arbitrators or umpire. 
-104. Upon any reference by an order of the court, the arbitrator or umpire may, and shall if so 
-     directed by the court, state the award as to the whole or any part thereof in the form of a 
-     special case for the opinion of the court, and the court shall deliver its opinion thereon, and shall 
-     order such opinion to be added to and form part of the award. 
-     \[Order 46, rule 13.] Costs of arbitration. 
-105. The court may make such order as it thinks fit in respect of the costs of an arbitration save to 
-     the extent to which an award of costs has been properly made by the arbitrator. 
-     \[Order 46, rule 14.] Power to modify or correct award. 
-106. The court may modify or correct an award— 
-     a) where it appears that a part of the award is upon a matter not referred to arbitration 
-     and such part can be separated from the other part and does not affect the decision on 
-     the matter referred; 
-     b) where the award is imperfect in form, or contains an obvious error which can be 
-     amended without affecting such decision; or 
-     c) where the award contains a clerical mistake or an error arising from an accidental slip or 
-     omission. 
-     \[Order 46, rule 15.] Power to remit for reconsideration. 
-107. (1) The court may remit an award, or any other matter referred to arbitration, for 
-     reconsideration by the same arbitrator or umpire upon such terms as it thinks fit 
-     a) where the award has left undetermined any of the matters referred to arbitration, or 
-     where it determines any matter not referred to arbitration, unless such matter can be 
-     separated without affecting the determination of the matters referred; 
-     b) where the award is so indefinite as to be incapable of taking effect; or 
-     c) where an objection to the legality of the award is apparent on the face of it. 
-     (2) The order remitting the award shall state the time within which it shall be reconsidered, and 
-     rule 8 shall apply to such reconsideration as it applies to an award. 
-     \[Order 46, rule 16.] Grounds for setting aside award. 
-108. (1) The court may set aside an award on the following grounds only — 
-     a) corruption or misconduct of the arbitrator or umpire; or 
-     b) that either party has fraudulently concealed any matter which he ought to have 
-     Page109
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-     disclosed, or has wilfully misled or deceived the arbitrator or umpire.
-     (2) An Application under this rule shall be served on the arbitrator or umpire. 
-     (3) Where an award is set aside under this rule the court shall supersede the arbitration and 
-     shall proceed with the suit. 
-     \[Order 46, rule 17.] Time for application. 
-109. An application may be made under rules 13, 14, 15 and 16 within thirty days of receipt by the 
-     applicant of notice of the filing of the award under rule 10 or, where a date for reading the 
-     award has been fixed by the court under rule 11 within thirty days of that date. 
-     \[Order 46, rule 18.] Judgment on award. 
-110. (1) The court shall on request by any party with due notice to other parties enter judgment 
-     according to the award — 
-     a) when no application has been made within the time allowed by rule 17; or 
-     b) when an application under rules 13, 14 or 16 has been heard and determined and no 
-     other application has been made within the time allowed by rule 17; or 
-     c) when an application under rules 14, 15 and 16 has been heard and refused and no leave 
-     to appeal against such refusal has been granted within fourteen days of that refusal. 
-     (2) Upon the judgment so entered a decree shall follow and no appeal shall lie from such decree 
-     except in so far as the decree is in excess of, or not in accordance with the award. 
-     (3) Order 49, rule 2 shall apply to the entry of judgment under sub-rule (1). 
-     \[Order 46, rule 19.] Forms. 
-111. Form Nos. 28 to 32 of Appendix A shall be used for the respective purposes therein mentioned. 
-     \[Order 46, rule 20.] Alternative dispute resolution. 
-112. (1) Nothing under this order may be construed as precluding the court from adopting and 
-     implementing, of its own motion or at the request of the parties, any other appropriate means 
-     of dispute resolution (including mediation) for the attainment of the overriding objective 
-     envisaged under sections 1A and lB of the Act. 
-     (2) The court may adopt an alternative dispute resolution and shall make such orders or issue 
-     such directions as may be necessary to facilitate such means of dispute resolution. 
-     (3) Where a court mandated mediation adopted pursuant to this rule fails, the court shall 
-     forthwith set the matter down for hearing and determination in accordance with the Rules. 
-     
-     From Order 46 of the Civil Procedure Rules above the Court is empowered to do the following 
-     under Court Supervised arbitration 
-113. Appoint of the arbitrator upon agreement of the parties 
-114. Appointment of arbitrator in the following circumstances 
-     a) Where the parties can not agree within reasonable time 
-     b) Where the arbitrator or umpire 
-     i. Dies 
-     ii. Refuses or Neglects or incapable of acting 
-     Page110
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-     iii. Leaves Kenya and may not return 
-115. Appointment of two or more arbitrators or umpire 
-116. Summon witnesses is the arbitrator requests for assistance 
-117. Extension of the time for making award if requested in writing by the parties 
-118. Fixing of the time for making the award. 
-119. Statement of special case by arbitrator or umpire 
-120. Make orders for cost 
-121. Modify or correct the award 
-     a) Where the award appears to be for matters not referred to arbitration 
-     b) The award is in imperfect form 
-     c) Where the award contains clerical mistakes and omissions 
-122. Remit the award for reconsideration 
-     a) Where the award has left undetermined any matters referred to arbitration. 
-     b) Where the award is indefinite as to be incapable of taking effect. 
-     c) Where an objection to the legality of the award is apparent on the face of it. 
-123. Set aside the award 
-     a) Due to corruption or misconduct of the arbitrator or umpire 
-     b) Either party fraudulently concealed any matter which he ought to have disclosed or has 
-     willfully misled or deceived the arbitrator. 
-124. Enter judgment according to the award 
-     a) When no application has been made within 30 days of receipt by the applicant of notice of 
-     the filing of the award. 
-     b) When an application to determine the cost of arbitration, set aside an award or remit an 
-     award for reconsideration has been heard and determined and no other application has 
-     been within 30 days of receipt by the applicant of notice of the filing of the award. 
-     c) When every application to determine the cost of arbitration, set aside an award or remit an 
-     award for reconsideration has been heard and refused and no leave to appeal against any 
-     such refusal has been granted within 14 days of the refusal. 
-     
-     Upon the judgment so entered a decree shall follow and no appeal shall lie from such decree 
-     except in so far as the decree is in excess of or not in accordance with the award. 
-     Page111
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-     CLASS NOTES 
-     
-     The process of Arbitration is within the party’s’ power.
-     
-     The Arbitral Tribunal must ensure that his appointment is proper and prima facie he has 
-     jurisdiction over the process.
-     
-     He can do this by checking or if any of the parties raises any doubt then the arbitrator should:
-     i. Have the challenge formulated clearly in writing.
-     ii. He could ask the partys’ to clearly agree to confer jurisdiction upon him or her.
-     iii. If they don’t agree the arbitrator can make a ruling on his jurisdiction.
-     JURISDICTION OF THE ARBITRAL TRIBUNAL 
-     a) CHECKING JURISDICTION 
-     
-     If the arbitrator is chosen by the party’s he will check the agreement and other documents.
-     
-     If the appointment is by a 3rd party e.g Institution the arbitrator should ensure that the terms of 
-     the Arbitration Agreement are correct.
-     
-     The arbitrator should check whether there are time limits and whether the appointment is 
-     within the time limit. This is done by looking at the relevant statute and the limitation of actions 
-     statute or the arbitration statute).Normally state bodies have a shorter time limit than other 
-     bodies or private institutions.
-     
-     The arbitrator will check whether there are any special terms on the scope or authority on the 
-     agreement.
-     
-     It is highly desirable that any issue of jurisdiction is dealt with in the earliest time possible.
-     b) CONTESTING JURISDICTION 
-     
-     The jurisdiction of the arbitral tribunal can be contested on several grounds
-     i. The agreement is invalid
-     ii. The subject matter is arbitrable or not (The issue of arbitrability)
-     iii. Whether the tribunal meets the minimum qualification 
-     iv. Whether the dispute is within the scope of arbitration agreement. 
-     v. Whether there is a dispute at all to be arbitrated. 
-     vi. Conflict of interest with regard to the tribunal or any member of the tribunal. 
-     PRINCIPLES OF JURISDICTION 
-     
-     Two principles that come out of the arbitral tribunal when dealing with the issue of jurisdiction 
-     are
-125. SEPARABILITY 
-     
-     It may be stated for the purpose of determining the jurisdiction the arbitration agreement is a 
-     separate and independent of the underlying agreement.
-     
-     The arbitration agreement can be separated from the main agreement and separated from the 
-     main contract.
-126. KOMPENTENZ-KOMPENTENZ 
-     
-     This is based on the German word for the same principle.
-     
-     The arbitral tribunal has power to rule on its own jurisdiction.
-     
-     Section 17 (1) of the Arbitration Act provides that the Arbitral Tribunal may rule on its own
-     jurisdiction including a ruling on any objection with regard to the existence or validity of the 
-     Arbitration Agreement .
-     Page112
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-127. Competence of arbitral tribunal to rule on its jurisdiction
-128. The arbitral tribunal may rule on its own jurisdiction, including ruling on any objections with 
-     respect to the existence or validity of the arbitration agreement, and for that purpose— 
-     c) an arbitration clause which forms part of a contract shall be treated as an agreement 
-     independent of the other terms of the contract; and 
-     d) a decision by the arbitral tribunal that the contract is null and void shall not itself invalidate 
-     the arbitration clause. 
-129. A plea that the arbitral tribunal does not have jurisdiction shall be raised not later than the 
-     submission of the statement of defence, however, a party is not precluded from raising such a 
-     plea because he has appointed, or participated in the appointment of, an arbitrator. 
-130. A plea that the arbitral tribunal is exceeding the scope of its authority shall be raised as soon as 
-     the matter alleged to be beyond the scope of its authority is raised during the arbitral 
-     proceedings. 
-131. The arbitral tribunal may, in either of the cases referred to in subsection (2) or (3) admit a later 
-     plea if it considers the delay justified. 
-132. The arbitral tribunal may rule on a plea referred to in subsections (2) and (3) either as a 
-     preliminary question or in an arbitration award on the merits. 
-133. Where the arbitral tribunal rules as a preliminary question that it has jurisdiction, any party 
-     aggrieved by such ruling may apply to the High Court, within 30 days after having received 
-     notice of that ruling, to decide the matter. 
-134. The decision of the High Court shall be final and shall not be subject to appeal. 
-135. While an application under subsection (6) is pending before the High Court the parties may 
-     commence, continue and conclude arbitral proceedings, but no award in such proceedings 
-     shall take effect until the application is decided and such award shall be void if the application 
-     is successful. 
-     
-     Hence Section 17 (1) for that purpose
-     a) An arbitration clause which forms part of a contract shall be treated as an independent 
-     agreement of other terms of the contract 
-     b) A decision by the Arbitral Tribunal that the contract is null and void shall not in itself invalidates 
-     the Arbitration clause. See the following cases 
-     CASE
-     Kenya Telkom Limited vs. Kamconsult Limited \[2001] \[2] EALR (Ringera J)
-     CASE
-     Safaricom Ltd vs. Oceanview Beach Hotel Ltd \[2010] eKLR (Nyamu JJ)
-     APPROACH OF TRIBUNAL ON ISSUE OF JURISDICTION 
-     
-     There are two options
-136. It can make an immediate determination (after hearing the concerned parties)
-137. It may defer the decision on jurisdiction and make it during the award itself while determining 
-     all aspects of the dispute.
-     Page113
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-     ASPECTS OF DETERMINATION 
-     
-     What aspects will go into determination 
-138. Nature of Objection –can it be determined on a preliminary point or must it wait until merits 
-     have been heard.
-139. The Arbitral Tribunal may direct itself to the decision in Mukisa Biscuits vs. West End Ltd \[1969] 
-     EA 696
-     CASE
-     Mukisa Biscuits vs. West End Ltd \[1969] EA 696
-     The court offered the definition of preliminary objection as “A preliminary objection consists of a point 
-     of law which has been pleaded which arises by clear implication out of the pleadings and which if argued 
-     as a preliminary objection may dispose of the suit”. 
-     
-     The tribunal must establish whether the objection is bona fide or a waste of time. 
-     
-     If the objection requires an evidentiary hearing it is perhaps better dealt with as part of the 
-     award itself. 
-     
-     Section 17 (6) of the Act (see above) provides that an aggrieved party can only challenge the 
-     ruling of the Tribunal once they have received notice of the ruling by an application of the High 
-     Court within 30 days. 
-     
-     Section 17 (8) of the Act (see above) provides that when an application to the High Court is 
-     pending the Arbitral Tribunal may continue with the proceeding and make the final award. 
-     
-     Rule 3 of The Arbitration Rules provide that the application under section 17 of the Arbitration 
-     Act shall be made via originating summons. 
-     
-     However the Arbitral Tribunal would want to have in mind the Court of Appeal decision in 
-     Owners of Motor Vessel Lillian S vs. Caltex Oil Kenya Limited \[1986] 289 \[Vol 1] EARL pg 305
-     CASE
-     Owners of Motor Vessel Lillian S vs. Caltex Oil Kenya Limited \[1986] 289 \[Vol 1] EARL pg 305
-     In this case the court famously stated that jurisdiction is everything without it a court has no power to
-     make one more step. Where a court has no jurisdiction there will be no basis of continuing with the 
-     proceeding pending other evidence. 
-     THE ARBITRATION PROCESS 
-     
-     See Barnstein-Various Methods 
-140. Call a preliminary meeting of the parties at a venue convenient to the parties. It would be 
-     practical for the arbitrator to choose the venue in the correspondence.
-141. The letter should include agenda for the meeting (The appointing authority).
-142. In the preliminary meeting the first thing is
-     a. Introduction of the parties (They are properly identified and their representatives)
-     b. Introduction of the tribunal and the tribunal qualifications if any.
-     c. The assumption should not be made that the people are familiar with the Arbitration 
-     process.
-     d. Aspects of procedure will be dealt with i.e. what procedure will be adopted.e.g 
-     document only, look and sniff, expert etc But the arbitrator has the final power on the 
-     procedure (See Section 20 of the Act)
-     Page114
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-143. Determination of rules of procedure
-144. Subject to the provisions of this Act, the parties are free to agree on the procedure to be 
-     followed by the arbitral tribunal in the conduct of the proceedings. 
-145. Failing an agreement under subsection (1), the arbitral tribunal may conduct the arbitration in 
-     the manner it considers appropriate, having regard to the desirability of avoiding unnecessary 
-     delay or expense while at the same time affording the parties a fair and reasonable opportunity 
-     to present their cases. 
-146. The power of the arbitral tribunal under subsection (2) includes the power to determine the 
-     admissibility, relevance, materiality and weight of any evidence and to determine at what point 
-     an argument or submission in respect of any matter has been fairly and adequately put or made.
-147. Every witness giving evidence and every person appearing before an arbitral tribunal shall have 
-     at least the same privileges and immunities as witnesses and advocates in proceedings before a 
-     court. 
-148. The tribunal may direct that a party or witness shall be examined on oath or affirmation and 
-     may for that purpose administer or take the necessary oath or affirmation. 
-     e. History of the dispute will be narrated (Makes the arbitrator to appreciate the issues).
-     f. Disclosure for any interest by the Tribunal (See Section 13 of the Act).This is a 
-     continuous duty.
-149. Grounds for challenge
-150. When a person is approached in connection with his possible appointment as an arbitrator, he 
-     shall disclose any circumstances likely to give rise to justifiable doubts as to his impartiality or 
-     independence. 
-151. From the time of his appointment and throughout the arbitral proceedings, an arbitrator shall 
-     without delay discloses any such circumstances to the parties unless the parties have already 
-     been informed of them by him. 
-152. An arbitrator may be challenged only if circumstances exist that give rise to justifiable doubts as 
-     to his impartiality and independence, or if he does not possess qualifications agreed to by the 
-     parties or if he is physically or mentally incapable of conducting the proceedings or there are 
-     justifiable doubts as to his capacity to do so. 
-153. A party may challenge an arbitrator appointed by him, or in whose appointment that party has 
-     participated, only for reasons of which he becomes aware after the appointment. 
-     g. Questions of the Tribunal’s Jurisdiction are handled.
-     h. Choice of Law (If it is an International Tribunal)
-     i. What are the Issues and how are the issues going to be determined (Are the parties 
-     going to frame the issues or they are going to plead their issues, the question of 
-     whether the issues can be reduced to the pertinent ones can also be addressed).
-     j. Aspects and issue of confidentiality (What is to be done with all the documents 
-     exchanged).
-     k. Issue of Transcripts, how the transcript is going to be taken or who is going to pay for 
-     the verbatim transcripts? Arbitration instituted under court guidance under order 45 
-     of the Civil Procedure Rules; the tribunal must file its award together with materials in 
-     support of the award. In other decisions the tribunal can file the award only.
-     l. Questions of exhibits and evidence and how they are going to be handled.
-     Page115
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-     m. Time-tabling (Schedule) for the hearing-mostly done in the afternoon.
-     n. Witness statements-How are these to be taken? Are there witnesses out of the courts 
-     jurisdiction?
-     o. Questions of fees (and deposits to be paid) and agreements of other administrative 
-     matters.(What happens when one of the parties refuses to pay.(Check the CIArb 
-     Rules)
-     p. Issues of cost i.e should they be awarded or not?
-     q. The question of award –The type of award to be given (In the past the practice was 
-     not to give a reasoned award but currently due to limitation of court interference 
-     reasoned awards can be practical).
-154. Communication between the parties all the communication must be copied to all the parties 
-     and the parties can not engage in exparte communication with the arbitrator.
-155. Tribunal would give an order for directions which would capture on what has been agreed on 
-     the preliminary meetings e.g (Statement of claim should be served in X number of days ,the 
-     reply should be fixed in X number of days and reply to dfence to be further filed in so may days 
-     etc).How are the witness statements to be handled and issues of arbitration fees.
-     ARBITRAL TRIBUNAL POWERS 
-     
-     The arbitral tribunal powers stem from the Arbitration Agreement/Statute /Common Law on 
-     arbitration/ Customs of the Trade.
-     
-     See Nyaoga’s Article
-     ARBITRAL PROCEEDINGS 
-     
-     The basic format is that if lawyers are involved it will take the court process format where there 
-     will be written submissions then the arbitrators retires to make the award (He should stick to 
-     the time limits though).
-     
-     Section 6,7 and 18 of the Arbitration Act basically deals with
-     a. The fact that arbitration is a voluntary process
-     b. Arbitration Agreement (Arbitration clause)
-     c. The question that if one of the party, the arbitration clause notwithstanding files the 
-     matter in court. What is the defendant’s cause of action? And what the court can do?
-156. Stay of legal proceedings
-157. A court before which proceedings are brought in a matter which is the subject of an arbitration 
-     agreement shall, if a party so applies not later than the time when that party enters appearance 
-     or otherwise acknowledges the claim against which the stay of proceedings is sought, stay the 
-     proceedings and refer the parties to arbitration unless it finds— 
-     c. That the arbitration agreement is null and void, inoperative or incapable of being 
-     performed; or 
-     d. That there is not in fact any dispute between the parties with regard to the matters 
-     agreed to be referred to arbitration. 
-158. Proceedings before the court shall not be continued after an application under subsection (1) 
-     has been made and the matter remains undetermined. 
-159. If the court declines to stay legal proceedings, any provision of the arbitration agreement to the 
-     effect that an award is a condition precedent to the bringing of legal proceedings in respect of 
-     any matter is of no effect in relation to those proceedings. 
-     Page116
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-160. Interim measures by court
-161. It is not incompatible with an arbitration agreement for a party to request from the High Court, 
-     before or during arbitral proceedings, an interim measure of protection and for the High Court 
-     to grant that measure. 
-162. Where a party applies to the High Court for an injunction or other interim order and the arbitral 
-     tribunal has already ruled on any matter relevant to the application, the High Court shall treat 
-     the ruling or any finding of fact made in the course of the ruling as conclusive for the purposes 
-     of the application. 
-163. Power of arbitral tribunal
-164. Unless the parties otherwise agree, an arbitral tribunal may, on the application of a party— 
-     a. Order any party to take such interim measure of protection as the arbitral tribunal may 
-     consider necessary in respect of the subject matter of the dispute, with or without an 
-     ancillary order requiring the provision of appropriate security in connection with such a 
-     measure; or 
-     b. Order any party to provide security in respect of any claim or any amount in dispute; or 
-     c. Order a claimant to provide security for costs. 
-165. The arbitral tribunal or a party with the approval of the arbitral tribunal may seek assistance 
-     from the High Court in the exercise of any power conferred on the arbitral tribunal under 
-     subsection (1). 
-166. If a request is made under subsection (2) the High Court shall have, for the purposes of the 
-     arbitral proceedings, the same power to make an order for the doing of anything which the 
-     arbitral tribunal is empowered to order under subsection (1) as it would have in civil 
-     proceedings before that Court, but the arbitral proceedings shall continue notwithstanding that 
-     a request has been made and is being considered by the High Court. 
-     STAY PROCEEDINGS 
-     
-     The courts play a supportive role on the arbitration process.
-     
-     It is in this spirit that Section 6 of the Arbitration Act provides for the stay of legal proceedings if 
-     one disregards the arbitration process and goes to court.
-     
-     The other party would have a choice of whether to proceed in court or to apply for a stay of 
-     proceedings and have the matter referred to arbitration (It is a conscious choice between the 
-     advantages and disadvantages of arbitration).
-     
-     The court will stay the proceedings 
-     i. Unless it is found that the Arbitration Agreement is null and void or inoperative or 
-     incapable of being performed. See Section 6 (1) (a) 
-     ii. Or there is infact no dispute between the parties with regard to matters agreed to be 
-     referred to arbitration.(For example is a mere refusal or inability to pay a debt a 
-     dispute?)
-     
-     The arbitration clause is specific to issues, if the issues are not specified one can go to court 
-     despite the arbitration clause. The requirements are specified under Section 6 of the Act. 
-     TIMING OF THE APPLICATION 
-     
-     The defendant is supposed to make the stay proceeding immediately before the filing of any 
-     pleading.
-     
-     Any participation in the litigation will defeat the purpose of the stay.
-     
-     It must be made no later than when the parties enter appearance or acknowledges the claim.
-     
-     A dispute is considered a difference of opinion.
-     Page117
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-     
-     Once the application for stay is made the court before which the proceedings are made will 
-     automatically stay the proceedings pending the hearing of the application.
-     
-     Once the application is heard the court will determine whether to stay the proceedings and 
-     refer the matter to arbitration or whether to proceed with the matter in court. (It is the policy of 
-     the law to avoid concurrent proceedings in two different for a).
-     
-     Once the parties have agreed to settle the matter through arbitration rather than the court; that 
-     choice can not be brushed aside.
-     
-     See the following two cases 
-     CASE
-     Job Omino vs. Lalji Patel & Company \[CA 119 OF 1997]
-     CASE
-     Niazsons Kenya Limited vs. China Road & Bridge Co-operation Kenya \[2001] (Vol 2) EALR 502
-     Where the court held that for a court to grant stay of proceeding under Section 6 The court has to 
-     consider three facts
-167. Whether the applicant has taken any steps in the proceedings other than the steps allowed by 
-     the section. 
-168. Whether there are any legal impediments on the validity, operation or performance of the 
-     arbitration agreement. 
-169. Whether the suit indeed refers to a matter agreed to be referred. 
-     
-     The provision is older than the current provisions of the Act. See the words of Madan J in Agip 
-     Kenya Limited vs.Kibutu \[CA 43 of 1981]
-     CASE
-     Agip Kenya Limited vs.Kibutu \[CA 43 of 1981]
-     “The only way in which an application for stay to enforce an arbitration clause can be made is by way of 
-     notice of motion supported by affidavit; it cannot be disguised as a point of law contained in the 
-     pleadings as the application must be made before any step is taken in the suit. It cannot be incorporated
-     in pleadings, delivery of which constitutes a step in the proceedings”. 
-     
-     Under Rule 2 of the Arbitration Rules 1997 it was required that the application for stay be made
-     by Chamber Summons but changes to the Civil Procedure statutes has made it possible to effect 
-     the same using or by notice of motion. 
-     CONSTITUTING THE ARBITRAL TRIBUNAL 
-     
-     It is entirely upon the parties.
-     
-     One could have a sole arbitrator; third party arbitrator can be nominated in the agreement in 
-     practice it is not prudent to mention a specific person.
-     
-     An arbitrator can be selected by the parties.
-     
-     A better method is to have an institution or having a neutral party selecting the arbitrator.
-     
-     Suppose the institution refuses to select an arbitrator what happens? (See case law)
-     
-     The institution can also start interpreting arbitration agreement e.g by stating that there is no 
-     dispute for arbitration.
-     
-     It is also good practice to have a pedigree (The problem is that they might not have the time).
-     Page118
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-     
-     In some instances each of the parties may appoint an arbitrator and the two arbitrators would 
-     select a third one,the third arbitrator may act as an umpire between the two.
-     
-     If there is failure to appoint-Section 12 (4) of the Arbitration Act provides for a remedy.
-     12(4)-If the party in default does not, within fourteen days after notice under subsection (3) has been 
-     given— 
-     a) make the required appointment; and 
-     b) notify the other party that he has done so, the other party may appoint his arbitrator as sole 
-     arbitraor, and the award of that arbitrator shall be binding on both parties as if he had been so 
-     appointed by agreement. 
-     
-     The party making the appointment will give notice to the other party;if there is default after 14 
-     days of notice .The other party may appoint a sole arbitrator.
-     
-     The party in default may challenge the appointment in the High Court but the court will only 
-     allow the challenge if it is satisfied that there is/was a good cause for the failure or refusal to 
-     appoint the arbitrator.
-     
-     The arbitrator has been appointed Section 13 of the Act requires the arbitrator to disclose any 
-     conflict interest or Interest he may have in the dispute.
-170. Grounds for challenge
-171. When a person is approached in connection with his possible appointment as an arbitrator, he 
-     shall disclose any circumstances likely to give rise to justifiable doubts as to his impartiality or 
-     independence. 
-172. From the time of his appointment and throughout the arbitral proceedings, an arbitrator shall 
-     without delay discloses any such circumstances to the parties unless the parties have already 
-     been informed of them by him. 
-173. An arbitrator may be challenged only if circumstances exist that give rise to justifiable doubts as 
-     to his impartiality and independence, or if he does not possess qualifications agreed to by the 
-     parties or if he is physically or mentally incapable of conducting the proceedings or there are 
-     justifiable doubts as to his capacity to do so. 
-174. A party may challenge an arbitrator appointed by him, or in whose appointment that party has 
-     participated, only for reasons of which he becomes aware after the appointment. 
-     
-     If the interest is such that he may not be neutral then he nust or should decline such 
-     appointment.
-     
-     According to Barnstein the test to be applied is “would a reasonable man in the position of the 
-     other party with the party’s experience of trade and knowledge of the circumstance think that 
-     there was a real risk the arbitrator could not or would not fairly determine the issue”.
-     
-     Sections 11-13 of the Arbitration Act Deals with selection and choice of the arbitrator.
-      PART III – COMPOSITION AND JURISDICTION OF ARBITRAL TRIBUNAL
-175. Determination of number of arbitrators
-176. The parties are free to determine the number of arbitrators. 
-177. Failing such determination, the number of arbitrators shall be one. 
-     Page119
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-178. Where an arbitration agreement provides that the reference shall be to two arbitrators, then, 
-     unless a contrary intention is expressed in the agreement, the agreement is deemed to include a 
-     provision that the two arbitrators shall appoint a third arbitrator immediately after they are 
-     themselves appointed. 
-179. Appointment of Arbitrators
-180. No person shall be precluded by reason of that person’s nationality from acting as an arbitrator, 
-     unless otherwise agreed by the parties. 
-181. The parties are free to agree on a procedure of appointing the arbitrator or arbitrators and any 
-     chairman and failing such agreement— 
-     a) in an arbitration with three arbitrators, each party shall appoint one arbitrator and the 
-     two arbitrators so appointed shall appoint the arbitrator;
-     b) in an arbitration with two arbitrators, each party shall appoint one arbitrator; and 
-     c) in an arbitration with one arbitrator, the parties shall agree on the arbitrator to be 
-     appointed. 
-182. Unless the parties otherwise agree, where each of two parties to an arbitration agreement is to 
-     appoint an arbitrator and one party (“the party in default”)— 
-     a) has indicated that he is unwilling to do so; 
-     b) fails to do so within the time allowed under the arbitration agreement; or 
-     c) fails to do so within fourteen days (where the arbitration agreement does not limit the 
-     time within which an arbitrator must be appointed by a party), the other party, having 
-     duly appointed an arbitrator, may give notice in writing to the party in default that he 
-     proposes to appoint his arbitrator to act as sole arbitrator. 
-183. If the party in default does not, within fourteen days after notice under subsection (3) has been 
-     given— 
-     a) make the required appointment; and 
-     b) notify the other party that he has done so, the other party may appoint his arbitrator as 
-     sole arbitrator, and the award of that arbitrator shall be binding on both parties as if he 
-     had been so appointed by agreement. 
-184. Where a sole arbitrator has been appointed under subsection (4), the party in default may, upon 
-     notice to the other party, apply to the High Court within fourteen days to have the appointment 
-     set aside. 
-185. The High Court may grant an application under subsection (5) only if it is satisfied that there was 
-     good cause for the failure or refusal of the party in default to appoint his arbitrator in due time.
-186. The High Court, if it grants an application under subsection (5), may, by consent of the parties or 
-     on the application of either party, appoint a sole arbitrator. 
-187. A decision of the High Court in respect of a matter under this section shall be final and not be 
-     subject to appeal. 
-188. The High Court in appointing an arbitrator shall have due regard to any qualifications required of 
-     an arbitrator by the agreement of the parties and to such considerations as are likely to secure 
-     the appointment of an independent and impartial arbitrator and, in the case of a sole or third 
-     arbitrator, shall take into account the advisability of appointing an arbitrator of a nationality 
-     other than those of the parties. 
-189. Grounds for challenge
-190. When a person is approached in connection with his possible appointment as an arbitrator, he 
-     shall disclose any circumstances likely to give rise to justifiable doubts as to his impartiality or 
-     independence. 
-     Page120
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-191. From the time of his appointment and throughout the arbitral proceedings, an arbitrator shall 
-     without delay discloses any such circumstances to the parties unless the parties have already 
-     been informed of them by him. 
-192. An arbitrator may be challenged only if circumstances exist that give rise to justifiable doubts as 
-     to his impartiality and independence, or if he does not possess qualifications agreed to by the 
-     parties or if he is physically or mentally incapable of conducting the proceedings or there are 
-     justifiable doubts as to his capacity to do so. A party may challenge an arbitrator appointed by 
-     him, or in whose appointment that party has participated, only for reasons of which he becomes 
-     aware after the appointment. 
-     INTERIM MEASURES OF PROTECTION OF THE SUBJECT MATTER 
-     
-     How do you protect the subject matter? Before the appointment of arbitrators and after they 
-     have been appointed.
-     
-     The protection is needed to prevent against wastage and deterioration of evidence.
-     
-     Section 7 of the Act empowers the court to grant interim orders to the parties before or during 
-     the Arbitral proceedings.
-     
-     Section 18 (1) of the Act grants the Arbitral Tribunal similar powers but in respect to the subject 
-     matter of the dispute.
-193. Interim measures by court
-194. It is not incompatible with an arbitration agreement for a party to request from the High Court, 
-     before or during arbitral proceedings, an interim measure of protection and for the High Court 
-     to grant that measure. 
-195. Where a party applies to the High Court for an injunction or other interim order and the arbitral 
-     tribunal has already ruled on any matter relevant to the application, the High Court shall treat 
-     the ruling or any finding of fact made in the course of the ruling as conclusive for the purposes 
-     of the application. 
-196. Power of arbitral tribunal
-     d) Unless the parties otherwise agree, an arbitral tribunal may, on the application of a party— 
-     d) Order any party to take such interim measure of protection as the arbitral tribunal may 
-     consider necessary in respect of the subject matter of the dispute, with or without an 
-     ancillary order requiring the provision of appropriate security in connection with such a 
-     measure; or 
-     e) Order any party to provide security in respect of any claim or any amount in dispute; or 
-     f) Order a claimant to provide security for costs. 
-     e) The arbitral tribunal or a party with the approval of the arbitral tribunal may seek assistance 
-     from the High Court in the exercise of any power conferred on the arbitral tribunal under 
-     subsection (1). 
-     f) If a request is made under subsection (2) the High Court shall have, for the purposes of the 
-     arbitral proceedings, the same power to make an order for the doing of anything which the 
-     arbitral tribunal is empowered to order under subsection (1) as it would have in civil 
-     proceedings before that Court, but the arbitral proceedings shall continue notwithstanding 
-     that a request has been made and is being considered by the High Court. 
-     
-     Interim reliefs (provisional and conservatory) are concerned with the requirement of a party for 
-     immediate and temporary protection of rights or property pending a decision on the merits by 
-     the Arbitral Tribunal. 
-     Page121
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-     
-     They may include a number of objectives including: 
-197. To preserve or create a state of facts or of law which will secure effective execution of 
-     the Arbitral award. 
-198. To stabilize the relationship between the parties for the duration of the proceeding. 
-199. Measures relating to evidence may be directed to preserve the evidence. 
-     WHO MAY GRANT THE INTERIM RELIEF 
-     
-     Application for interim relief can only be directed to the tribunal once it has been appointed; the 
-     court may grant the relied under Section 7 of the Act.
-     
-     However the court will not likely grant interim measures which should be more properly be 
-     sought from the Arbitral Tribunal.
-     
-     The court is reminded of Section 10 of the Act which provides that the court should not 
-     intervene except as provide for by the Act.
-200. Extent of court intervention
-     Except as provided in this Act, no court shall intervene in matters governed by this Act. 
-     
-     Section 7 of the Act does not regulate the interim measures that can be provided (no specific 
-     list)
-     
-     The approaches of Kenyan Courts have tended to approach this area akin to injunctive relief. 
-     See the following Three Cases 
-     CASE
-     Don-wood vs. Kenya Pipeline Ltd (HCCC 104 OF 2004)-Ojwang JB 
-     In which decisions it was held in order to succeed the applicant has to show he has a prima facie case 
-     with a possibility of success pending the determination of issue in accordance with the agreement. 
-     See also Mugoya Construction and Engineering vs. NSSF (Ransley J)
-     CASE
-     CMC Holding Ltd vs. Jaguar,LandRover Export Limited \[2013] eKLR
-     Where the court stated “ The orders are not automatic the purpose of interim measures of protection is 
-     to ensure that the subject matter will be in the same state as it was at the commencement or during the 
-     arbitral proceedings. 
-     CASE 
-     Safaricom Ltd vs. Ocean View Beach Hotel Ltd \[CA No 327 of 2009](Nyamu J)
-     The court stated the essentials to be taken into account in issuing the interim measures would be 
-201. The existence of an arbitration agreement. 
-202. Whether the subject matter of the Arbitral Agreement is under threat. 
-203. In the special circumstance which is the appropriate measure of protection after the assessment 
-     of the merits of application. 
-204. For what period must the measure be given especially if requested before the commencement 
-     of the arbitration so as to avoid encroaching in the tribunal’s decision making powers. 
-     Page122
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-     
-     Interim measures by their nature are not defined and questions have been asked if they stretch 
-     to security of cost.
-     
-     See Coppee Lavalin vs. Ken Ren Chemicals (In Liquidation) \[1994] Vol 2 AER 449
-     CASE
-     Coppee Lavalin vs. Ken Ren Chemicals (In Liquidation) \[1994] Vol 2 AER 449
-     INTERIM MEASURES OF THE TRIBUNAL 
-     
-     Section 18 of the Act gives the arbitral tribunal at the request of a party the power to order any 
-     party to make interim orders of protection in respect of the subject matter of the dispute.
-     
-     The tribunal’s power is more limited than that of the court under Section 7.
-     
-     The Tribunal’s power may be excluded in the agreement of the parties.
-     
-     The tribunal would also seek the powers or assistance of the High Court to enforce the Interim 
-     measures .See Section 18 (2) of the Act. 
-     
-     The arbitrator can not order interim measures to 3rd parties (parties who are not subject/party 
-     to the arbitration).
-     
-     Even where measures are directed to a party it is necessary for the applicant to consider 
-     whether the tribunal will be able to ensure compliance if the matter is urgent and if voluntary 
-     compliance is uncertain the party may be advised to proceed to court directly.
-     
-     The tribunal power may be limited by the agreement of the parties.
-     
-     Some institutional arbitration rules give the tribunal powers to grant specific reliefs’ e.g. 
-     CIArb.Rules provide that the arbitrator has jurisdiction to grant injunctive relief and 
-     conservancy orders, orders for the protection, storage, sale and disposal of any property and 
-     provide for security of cost.
-     Page123
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-     THE AWARD –BY GEOFFREY IMENDE AND WANJIRU NGIGE 
-     Definition 
-     
-     Section 3 (1) of The Arbitration Act 1995 defines an Arbitral Award as “any award of an arbitral 
-     tribunal and includes an interim arbitral award”. 
-     
-     The above definition is quite unclear Russell defines an award as the “final determination of a 
-     particular issue or claim in the arbitration.” 
-     Distinction between Award and Orders for Directions
-     
-     An award (whether interim or final) is different from Orders and Directions issued by the 
-     arbitrators (commonly referred to as orders for direction) which address the procedure by 
-     which the Tribunal will be guided under Section 20 (2) of the Arbitration of the Act.
-205. Determination of rules of procedure
-206. Subject to the provisions of this Act, the parties are free to agree on the procedure to be 
-     followed by the arbitral tribunal in the conduct of the proceedings. 
-207. Failing an agreement under subsection (1), the arbitral tribunal may conduct the arbitration in 
-     the manner it considers appropriate, having regard to the desirability of avoiding unnecessary 
-     delay or expense while at the same time affording the parties a fair and reasonable 
-     opportunity to present their cases. 
-208. The power of the arbitral tribunal under subsection (2) includes the power to determine the 
-     admissibility, relevance, materiality and weight of any evidence and to determine at what point 
-     an argument or submission in respect of any matter has been fairly and adequately put or made.
-209. Every witness giving evidence and every person appearing before an arbitral tribunal shall have 
-     at least the same privileges and immunities as witnesses and advocates in proceedings before a 
-     court. 
-210. The tribunal may direct that a party or witness shall be examined on oath or affirmation and 
-     may for that purpose administer or take the necessary oath or affirmation. 
-     
-     Thus matters to do with procedure ,timetables and appearances before the arbitrator are 
-     addressed by Orders For Directions whereas determinations of jurisdiction and or the applicable 
-     substantive law would be addressed by an interim award (e.g. matters covered by section 17 of 
-     the Arbitration Act would be determined in an Interim Award as these matters go to substance 
-     rather than procedure). 
-     
-     The distinction is necessary because while parties may have recourse to the courts where there 
-     is an Award, whether Final or Interim the courts may not intervene where the issue is solely 
-     procedural (See Section 10 which limits the courts intervention to the instances provide by the 
-     Act. 
-     CATEGORIES OF AWARDS 
-211. FINAL AWARDS 
-     
-     All awards may be said to be final in that (subject to the possibility of challenge in the 
-     court) they dispose of one or more of the issues in dispute between parties and are 
-     enforceable.
-     
-     However the term “Final Award” is customarily reserved for an award that finally 
-     determines all issues between the parties.
-     
-     Final Awards are said to be “final” in three senses
-     Page124
-     ALTERNATIVE DISPUTE RESOLUTION-GPR 312 
-     THESE NOTES HAVE BEEN COMPILED BY JOSEPH MCDONALD PHOTOCOPYING IS PROHIBITED 
-     a) Firstly an Award is said to be final if it determines all the issues in the arbitration 
-     or determines all issues not previously dealt with in prior awards.
-     b) Secondly an Award is final in that it is binding on the parties.
-     c) Subject to certain exceptions the delivery of the final award renders the arbitral 
-     tribunal functus officio.
-     
-     Section 32 A of the Act contains express provision as to the finality and binding nature 
-     of the arbitral award as follows: Except as otherwise agreed by the parties an arbitral 
-     award is final and binding upon the parties to it and no recourse is available against the 
-     award otherwise than in the manner provided by this Act.
-     
-     See the case of Rashid Moledina and Company Ltd vs. Hoima Ginners Ltd which set out 
-     the court’s approach to an arbitration award:
-     CASE
-     Rashid Moledina and Company Ltd vs. Hoima Ginners Ltd
-     The court set out the approach to an arbitral award it stated 
-     i. “Generally speaking the courts will be slow to interfere with the award in an arbitration having 
-     regard to the fact that the parties to the dispute have chosen their method of settling their 
-     dispute and have agreed to be bound by the arbitrator’s decision ,but the courts will do so 
-     whenever this becomes necessary in the interests of justice and will act if it is shown as it is 
-     alleged in this case, that the arbitration in arriving at their decision have done so on wrong 
-     understanding or interpretation of the law”. 
-     
-     Courts are generally reluctant to interfere with an Award outside the ambit of Section 35 and 37 
-     of the Act. 
-     
-     Subject to certain exceptions the delivery of a Final Award renders the arbitral tribunal functus 
-     officio.See Section 33 of the Act.
-212. Termination of arbitral proceedings
-213. The arbitral proceedings shall be terminated by the final arbitral award or by an order of the 
-     arbitral tribunal under subsection (2). 
-214. The arbitral tribunal shall issue an order for the termination of the arbitral proceedings where— 
-     a)the claimant withdraws his claim, unless the respondent objects to the order and the arbitral 
-     tribunal recognizes a legitimate interest on his part in obtaining a final settlement of the the 
-     b)parties agree on the termination of the arbitral proceedings; or 
-      c) the arbitral tribunal finds that the continuation of the proceedings has for any other reason 
-     become unnecessary or impossible. 
-215. Subject to sections 34 and 35, the mandate of the arbitral tribunal shall terminate upon the 
-     termination of the arbitral proceedings.
+    Subject to certain exceptions the delivery of a Final Award renders the arbitral tribunal functus 
+    officio.See Section 33 of the Act.
+86. Termination of arbitral proceedings
+87. The arbitral proceedings shall be terminated by the final arbitral award or by an order of the 
+    arbitral tribunal under subsection (2). 
+88. The arbitral tribunal shall issue an order for the termination of the arbitral proceedings where— 
+    a)the claimant withdraws his claim, unless the respondent objects to the order and the arbitral 
+    tribunal recognizes a legitimate interest on his part in obtaining a final settlement of the the 
+    b)parties agree on the termination of the arbitral proceedings; or 
+     c) the arbitral tribunal finds that the continuation of the proceedings has for any other reason 
+    become unnecessary or impossible. 
+89. Subject to sections 34 and 35, the mandate of the arbitral tribunal shall terminate upon the 
+    termination of the arbitral proceedings.
 
 EXCEPTIONS TO THE GENERAL RULE 
 
