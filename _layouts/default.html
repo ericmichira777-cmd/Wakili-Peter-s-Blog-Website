@@ -4,14 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ page.title | default: site.title }}</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="icon"
       type="image/png"
       href="{{ '/assets/clj-favicon.png' | relative_url }}">
     <link rel="stylesheet" href="{{'/assets/post.css' | relative_url }}" title="" type="" />
+<style>
+.hide{display:none;}
+</style>
 </head>
 <body>
 
     {{ content }}
 
+<button id="top" class="hide" style="border: none;width:50px; height: 50px; background:rgba(0,0,0,0.5);border-radius: 50px; position: fixed;bottom: 45px;right: 45px; z-index: 100; padding: 3px;">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+<script>
+const topBtn = document.getElementById("top");
+window.addEventListener("scroll", function(){
+if (window.scrollY > 300){
+topBtn.classList.remove("hide");
+}else{topBtn.classList.add("hide");}
+};
+topBtn.addEventListener("click", function (){
+window.scrollTo({top: 0, behavior: "smooth"});
+});
+</script>
 </body>
+
 </html>
