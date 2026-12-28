@@ -2,7 +2,7 @@
 title: CRIMINAL LAW
 date: 2026-12-27T04:32:00.000+03:00
 read_time: 45
-image: j
+image: /uploads/criminal-law_-chuka-legal-journal-1-.png
 author: WRITTEN BY MWAI SAMUEL
 category: notes
 ---
