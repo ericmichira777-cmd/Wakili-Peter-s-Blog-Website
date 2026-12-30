@@ -9,9 +9,9 @@ permalink: /archives/
   flex-shrink: 0; font-size: 14px;
   border: 1px solid #e6e6e6; border-radius: 999px;
   padding: 8px 16px; background: #fff;
-  transition: background .15s ease, border-color .15s ease;
+  transition: background .15s ease, border .15s ease;
 }
-.chip:hover { border-color: #242424; background: #f7f4ed); }
+.chip:hover { border: 1.7px solid #242424; background: #f7f4ed); }
 .chip.active { background: #f7f4ed; border-color: #242424; }
 </style>
 
@@ -27,12 +27,14 @@ permalink: /archives/
     </p>
 
  <hr />
-    <div class="archive-filters" style="display:flex; position:sticky; top:0;gap:5%;border-bottom: 1px solid #212222;background: #eee; padding:8px;flex-wrap:wrap; margin: 0;width:100%;">
+    <div class="archive-filters" style="display:flex; position:sticky; top:0;gap:6%;border-bottom: 1px solid #212222;background: #eee; padding:8px;width:100%; margin: 0;overflow-x: auto;">
 
     <button class="chip" onclick="filterPosts('all')">All</button>
     <button class="chip" onclick="filterPosts('notes')">Notes</button>
     <button class="chip" onclick="filterPosts('blogs')">Blogs</button>
     <button class="chip" onclick="filterPosts('news')">News</button>
+    <button class="chip" onclick="filterPosts('moot')">Moot</button>
+    <button class="chip" onclick="filterPosts('questions')">Revision Quizes</button>
 
 </div>
 <hr />
