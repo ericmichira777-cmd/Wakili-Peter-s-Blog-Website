@@ -4,7 +4,7 @@ date: 2026-12-29T04:23:00.000+03:00
 read_time: 5
 image: /uploads/13th-edition-all-kenyan-moot-court-competition-1-.png
 author: AKMCC
-category: Blogs
+category: moot
 ---
 **THE ALL-KENYAN MOOT COURT COMPETITION (AKMCC) 13
 TH EDITION** 
