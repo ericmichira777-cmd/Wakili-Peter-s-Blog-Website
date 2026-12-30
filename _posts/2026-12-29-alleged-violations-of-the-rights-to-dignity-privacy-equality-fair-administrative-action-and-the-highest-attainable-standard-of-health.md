@@ -5,7 +5,7 @@ date: 2026-12-29T04:37:00.000+03:00
 read_time: 2
 image: /uploads/chuka-moot.jpg
 author: Chuka Moot Society
-category: Blogs
+category: moot
 ---
 **REPUBLIC OF AZANIA**
 
